@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 1443,
+   "corridas": 1444,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-11-30",
-   "ultimaCorrida": "2026-11-30T17:38:48.858Z",
+   "ultimaCorrida": "2026-11-30T18:08:52.199Z",
    "resumen": "💵 Dólar hoy (10:40 hs)\n• Oficial: compra $1575 · venta $1625\n• Blue: compra $1675 · venta $1695\n• Bolsa: compra $1647.9 · venta $1661.9\n• Contado con liquidación: compra $1748.3 · venta $1751.3\n• Mayorista: compra $1596",
    "informe": "data/informes/dolar/2026-11-30-1040.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1727.63,
      "tarjeta": 2112.5
     },
-    "ultimoChequeo": "2026-11-30T17:38:48.858Z",
+    "ultimoChequeo": "2026-11-30T18:08:52.199Z",
     "resumenFecha": "2026-11-30",
     "hist": {
      "2026-10-30": {
@@ -321,10 +321,10 @@
      "2026-11-30": {
       "oficial": 1630,
       "blue": 1680,
-      "bolsa": 1657,
-      "contadoconliqui": 1753,
-      "mayorista": 1607,
-      "cripto": 1750.07,
+      "bolsa": 1655.3,
+      "contadoconliqui": 1749.1,
+      "mayorista": 1610,
+      "cripto": 1750.01,
       "tarjeta": 2119
      }
     },
@@ -5789,13 +5789,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-11-30",
-   "ultimaCorrida": "2026-11-30T17:34:18.342Z",
+   "ultimaCorrida": "2026-11-30T18:04:14.896Z",
    "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: parado · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
     "celu": {
-     "t": 1796060058342,
+     "t": 1796061854896,
      "redes_hoy": {
       "publicaciones": 0,
       "historias": 0,
@@ -6356,7 +6356,7 @@
   },
   "vencimientos": {
    "estado": "listo",
-   "corridas": 245,
+   "corridas": 246,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -6365,12 +6365,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-11-30T15:09:47.243Z",
-   "resumen": "🧾 Vencimientos e impuestos\n\n• Vencimientos ARCA diciembre 2026: qué se paga, cuándo y dónde (calcularsueldo.com.ar)\n  https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVkZCaVlELVJ0RU5OVDFHX0dvd3FBMHRJTjdIM3ljWUxaaEFo",
-   "informe": "data/informes/vencimientos/2026-11-30-1209.md",
+   "ultimaCorrida": "2026-11-30T18:08:52.199Z",
+   "resumen": "🧾 Vencimientos e impuestos\n\n• Villa Carlos Paz prorrogó la moratoria con quitas de hasta el 95% en intereses (El Diario de Carlos Paz)\n  https://www.eldiariodecarlospaz.com.ar/sociedad/2026/11/30/villa-carlos-paz-prorro",
+   "informe": "data/informes/vencimientos/2026-11-30-1508.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "villa carlos paz prorrogó la moratoria con quitas de hasta el 95% en intereses",
      "vencimientos arca diciembre 2026: qué se paga, cuándo y dónde",
      "arca extendió hasta el 18 de diciembre la vigencia de las garantías para operadores de com",
      "fernando luciani destaca una alternativa de crédito para pymes",
@@ -6904,14 +6905,8 @@
      "arca modifica la emisión de facturas del monotributo social desde noviembre",
      "monotributistas con cuotas impagas: cómo consultar el saldo en arca y financiar la deuda s"
     ],
-    "ultimoChequeo": "2026-11-30T15:09:47.243Z",
+    "ultimoChequeo": "2026-11-30T18:08:52.199Z",
     "semana": [
-     {
-      "titulo": "Córdoba le dará a la industria automotriz la rebaja impositiva que reclama hace años",
-      "link": "https://www.infobae.com/economia/2026/11/22/cordoba-le-dara-a-la-industria-automotriz-la-rebaja-impositiva-que-reclama-hace-anos/",
-      "fuente": "Infobae",
-      "t": 1795362464024
-     },
      {
       "titulo": "Axel Kicillof recibió más fondos de Nación, pero la recaudación propia sigue en baja",
       "link": "https://realpolitik.com.ar/nota/75377/axel-kicillof-recibio-mas-fondos-de-nacion-pero-la-recaudacion-propia-sigue-en-baja/",
@@ -7619,13 +7614,19 @@
       "link": "https://www.rosario3.com/ecos365/",
       "fuente": "Rosario3",
       "t": 1796051393246
+     },
+     {
+      "titulo": "Villa Carlos Paz prorrogó la moratoria con quitas de hasta el 95% en intereses",
+      "link": "https://www.eldiariodecarlospaz.com.ar/sociedad/2026/11/30/villa-carlos-paz-prorrogo-la-moratoria-con-quitas-de-hasta-el-95-en-intereses-265538.html",
+      "fuente": "El Diario de Carlos Paz",
+      "t": 1796062141688
      }
     ]
    }
   },
   "tarifas": {
    "estado": "listo",
-   "corridas": 246,
+   "corridas": 247,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -7634,12 +7635,18 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-11-30T15:09:47.243Z",
-   "resumen": "🧾 Aumentos de servicios\n\n• Aumentos de diciembre 2026: cuánto suben transporte, tarifas y prepagas (HOY ROJAS)\n  https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiWW4tSGcxQl91SElsUkF5ZWNDNnJvMW5RQVdZOTY4SUdCZ2d2Qnpva",
-   "informe": "data/informes/tarifas/2026-11-30-1209.md",
+   "ultimaCorrida": "2026-11-30T18:08:52.199Z",
+   "resumen": "🧾 Aumentos de servicios\n\n• Investigan un robo en una vivienda de barrio Jardines del Valle (Telefe Córdoba)\n  https://news.google.com/rss/articles/CBMisAFBVV95cUxQbkl3WERiTnZRckxnR2xUSTFwYlRSQlFUZG9BQTIxdnhiWkMxaUZhaXhW",
+   "informe": "data/informes/tarifas/2026-11-30-1508.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "investigan un robo en una vivienda de barrio jardines del valle",
+     "diciembre llega con nuevos aumentos a córdoba: qué servicios suben y cuáles mantienen sus ",
+     "colectivos, alquileres, prepagas: los otros aumentos que llegan en diciembre",
+     "diciembre llega con nuevos aumentos: transporte, prepagas, colegios y servicios en la prov",
+     "una mujer de 69 años fue atropellada por un móvil policial en córdoba",
+     "subsidios a la luz y al gas en diciembre: cómo impacta en córdoba la nueva resolución de m",
      "aumentos de diciembre 2026: cuánto suben transporte, tarifas y prepagas",
      "diciembre llega con aumentos: los gastos que golpearán el bolsillo desde este martes",
      "el centro de córdoba frenó su recuperación comercial: la vacancia subió en noviembre y lle",
@@ -8233,52 +8240,10 @@
      "la inflación mayorista se desaceleró en octubre y milei lo celebró: \"fuerte caída\"",
      "millones de dólares en juego: cuáles son las provincias mejor rankeadas para recibir inver",
      "río grande incorporó 323 nuevos equipos ortopédicos para fortalecer el banco de ayudas téc",
-     "las empresas que más venden en la argentina, ejercicio 2010",
-     "clima en caba: cómo seguirá el tiempo este martes 17 de noviembre",
-     "clima en córdoba: cómo seguirá el tiempo este martes 17 de noviembre",
-     "buscan desesperadamente a dos hermanas de 11 y 12 años desaparecidas en córdoba",
-     "córdoba rosa: apross brindó 34.890 oportunidades de prevención y cuidado",
-     "dinero turbio",
-     "el impacto negativo de los pagos en negro a los docentes, dispuestos por decretos del gobi"
+     "las empresas que más venden en la argentina, ejercicio 2010"
     ],
-    "ultimoChequeo": "2026-11-30T15:09:47.243Z",
+    "ultimoChequeo": "2026-11-30T18:08:52.199Z",
     "semana": [
-     {
-      "titulo": "Paritaria con aumento: cuánto gana el personal de la Policía Federal Argentina en noviembre 2026",
-      "link": "https://www.lanacion.com.ar/economia/paritaria-con-aumento-cuanto-gana-el-personal-de-la-policia-federal-argentina-en-noviembre-2026-nid18112026/",
-      "fuente": "LA NACION",
-      "t": 1795495748376
-     },
-     {
-      "titulo": "Fin de semana largo de noviembre: cinco destinos para descansar y disfrutar antes de diciembre",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSFhmWkJmQ2t3cEM4dzhBMXJ1TVpsOC1YZzFwbkxFdWZXeEZhQWk1aVVZZnFpUmR2amtMWTFUX0wxY2NYSU9IM1VwczJ4bDNUMGhvdHlJOTI4TDVoaTZKdFNQUUZYMEh6ZGROaXN1ejlRbWd0enNwdDZSSzk4eWg3SGNoSHlLLWpBM1dYbzRxaE1HUXdla0pWWmJnVjRsbTNLWDNPNDFOMGl0elNYY2U4N2hfTHVBSW1pUkE?oc=5",
-      "fuente": "La Voz del Interior",
-      "t": 1795495748376
-     },
-     {
-      "titulo": "Prepagas: la Corte Suprema declaró inconstitucional la desregulación de las cuotas",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXAtNEZudUc5RXpRVzNBYU1TazAtQXVhUm1KSkhXUTRiXzdxNnN2V2ZrUTZfTDdWb0VULTZOeUUyRFNCcmRoNTl1YVBtZkpxZTZZM3ZDSnJfcFl1SkNyVkRvc2hicVc4Y200R3pWVnhwNnRrMjY4RDB6dFBBeWVDbHp0TGFJdXlYVzlxMi1YUWlpZkthN1dzWDhyQXRwWUdFSjBjNXdpTDJEVEE4YXlKQlVSRUl1UTNldU5KcXpqYTYtQQ?oc=5",
-      "fuente": "NewsDigitales",
-      "t": 1795495748376
-     },
-     {
-      "titulo": "Prestadores de discapacidad suspenden tratamientos: el Gobierno anuncia aumentos, pero los profesionales no cobran",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOS21vaFMtSVVYU1ozTTdFQ1d0THlZYkxITmx2RndjVXk1dzZBMVZxU3BfMUZKSmthVjVJd1lPNXZJNnBOc1JyaTFhUWhicVQwaHJmRlkxSi05RGNFSExuMFFvSE1vc1BsRW5Vc0pzOFVRNTRsc0Fyd3B0MHpiOWtDV2hMd016MDMxbFNKa2EzRWl6dGZNUHI4R0gwNllhNlA4eFd2SkhXRHRrQXl0aVZDaC1oZ0NDSHVJZ3RqS0VKbDg5aXByeGJhcksyQjRNSEFuRnFuN2lUVnRRQQ?oc=5",
-      "fuente": "https://diariolapluma.com.ar/",
-      "t": 1795495748376
-     },
-     {
-      "titulo": "Clima en Córdoba: cómo estará el tiempo este martes 24 de noviembre",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMElFWlNBMHJyOWptaURYcjdCV3gwZUloYWZ1Tm5tYk9MaXNreVBKNnhmYjdGLXhkc2dpNEdzbkJlNEUxMVBBb25YX19lRUZaVFpEY1JfcWg2UFZidHVmWDFpMlExN0YxUk9nbXJ5ZTlKTUlJa0JIT3ZaRXU3RWg5Wnc1dFExRzBobUhkSm5BMDU4cjliTWg2dkswQWNKd2dJSkVNYmRXWG1La1d1WGpGTtIBtgFBVV95cUxQSUJ0aUQ4NnZLcTVpak1ENlduR0lnOE1pejZBS3N3Y0F1RVU5VnpwRTItaEFhVk4yRTBJNFFZUmZDdWRSYW5VbjBkczFuOVFMS29VYlFoTVh3SXQta0JFT3pUZDdDR0RIUEo1dUtHRTNzbXNOT1BmQ2I3OURXbnRBdEZCejQ3MEFMWWNBelNTeTlJbFM1SmoxTXNrOWZUVkdmdmZadjdOU3pZeWQ5UzNTOTZrU2NZUQ?oc=5",
-      "fuente": "Cadena 3 Argentina",
-      "t": 1795506463821
-     },
-     {
-      "titulo": "Tortilla y masa aumentan un peso por kilogramo en Córdoba - El Sol de Córdoba",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHk1dWFkSUZfazRKZXh0RGdEM0R6dEItd1BaSDY5RE5ucl9Da0wzQXlCU3pSTlZXN2FNMi15VzN4cmtWbWpHMWF0YmVWNVhsX3p5VlAyb0g0cDlUSElCUEIyel9ZMHA4VGlhbGtsWHRfTlRjd0JPXzBXT2dRYWpYay1aNi1xVEhJMkxqZjRTV2R4R0tLNHQ4YTRJZk0waWd6YXhNUlQzdVg5RUlzdlE?oc=5",
-      "fuente": "El Sol de México",
-      "t": 1795506463821
-     },
      {
       "titulo": "Las prepagas deberán pedir autorización al Gobierno antes de aplicar un aumento",
       "link": "https://www.eldiariodelarepublica.com/nota/2026-11-19-17-40-0-las-prepagas-deberan-pedir-autorizacion-al-gobierno-antes-de-aplicar-un-aumento",
@@ -10042,6 +10007,42 @@
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMkE2OFp5bzlJdXpybGF1V1ZTNGNUZXJXM1dLa1cyQ0ljdGVyRXZpdFhTaE5ZTVJqNXZsN0xadEtrTXlxZkFoTXk0NlhZR3NqNXFVb3FzWFVjTTJlZU5Yekp5MWJ1aEtjLWRJaVo4VlhFanFMOUhrd0dnMG5jTEY5YkF3V0hUS0JDWkdLY09aWU1rZTREelU5R0F4bnBoSXhPQkdKY1hLZERFdzlTYmo3eG9GUlRPb2JOTDhHbE9OdFl1T2ZSSmtxZw?oc=5",
       "fuente": "Página|12",
       "t": 1796051396324
+     },
+     {
+      "titulo": "Investigan un robo en una vivienda de barrio Jardines del Valle",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbkl3WERiTnZRckxnR2xUSTFwYlRSQlFUZG9BQTIxdnhiWkMxaUZhaXhWZVNtRTl6Q1dDOXg2cE5QSlhlRnotanBMVUE1TUVnVFpmRjBwUi1iQmFZaVBwSVhIemlaQUJkODdibWw3cFlmWm9YcHhzTS1uUkVXdEtyR0ZncFczR19zYXdNbTRrOVhHWU9CNmM3Rmd5VUhWZW96UHhBMHVETjR5ZTI3MHV4ZA?oc=5",
+      "fuente": "Telefe Córdoba",
+      "t": 1796062145209
+     },
+     {
+      "titulo": "Diciembre llega con nuevos aumentos a Córdoba: qué servicios suben y cuáles mantienen sus precios",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0pUQm1fRWdqRV80SGY4dTJ5RXBQbGJ5d2dXVlJ0SHNkVUpYWnZzSWxkU1F2ZklzckFDeGloX3h6c1RNSmt3WXRqdnBlVlJlMjE2ZXBiRWk4dlhGVU9XSzNCTXFzaTdEbGdZRTVJQ3lxWnZpWWJFVXFJVVd4dXNFLVFTNFpFMzJqZ0V4M3d5RFpYcGUyWnBQYmJUcUpyQlA5MUVQVmFxVnA1T3gtc1Rsdg?oc=5",
+      "fuente": "Vía País",
+      "t": 1796062145209
+     },
+     {
+      "titulo": "Colectivos, alquileres, prepagas: los otros aumentos que llegan en diciembre",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFAwQzdYT1dTNjc1QjFpZ3k2NFN6di1QYjJ5eExLazhuQ3N3Xzh4LUdZamZfWUl4SktTZFByRWR0WVEzVW1TLXdkMmZaX0NRZUVsUmVIaXNfUjdDS1hRNWp3YVYzSHRUYmlaUGlGUmROejFwLUtXRUUxREMtSk5zeWVodkR2Rkx5TW91Si0weEFmemU5VUt6X0ZyN3JFVW9wTVNKUUxyRFJNMUtUYkZmdmdmRmVPUQ?oc=5",
+      "fuente": "InfoRegión",
+      "t": 1796062145209
+     },
+     {
+      "titulo": "Diciembre llega con nuevos aumentos: transporte, prepagas, colegios y servicios en la Provincia de Buenos Aires",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVDZoUFdaX2poSFQyMGhzLWdVS201YWRCT2V1X0RXdVRKRGh1bjBKVVlNdW9MUnBxMWVUQVhaY1lwMGxMaXRhcXU5MnhBNm5wZjJCQ0ZPSU5QX3p6eC11S2lrNUhqMDBScXBMcWRDMndJaERzYXNmWHk3QkgtSkYyYndHdVVOOEJRVmlNLW00QmM1MURpR29uMkd6Uk5qSGhOZjJodVdEN3ZFREpJSE9XcVkzSFkzUXdvZl9ZNjBsalFPdlA3dHRxamxmTXhCMzdRU0xJVV9sSUVfdTRJeVE?oc=5",
+      "fuente": "LU22 Radio Tandil",
+      "t": 1796062145209
+     },
+     {
+      "titulo": "Una mujer de 69 años fue atropellada por un móvil policial en Córdoba",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSVUzRENtN2x3THQ3X0lGTjE0NmV1OWlvbnpPN1ZnblJwSHlnSV9rR3JFMTJnck9aX0ZUWVVveU0wSlB6UzF0SGsxSFE1RVlkcVN2SHYteDBvNDRIay1JbHJpWWRiVFhCTUFTc2M5bS1wenRCbThTMWpVdkVzY3Ffa2E4WTI4czRIRnIxRVNTWmNxVjd1ajFiVUZVU1NiS2gyU25nY2p0bGRpM3UxbnhKSlRGc09JN0xu?oc=5",
+      "fuente": "Telefe Córdoba",
+      "t": 1796062145209
+     },
+     {
+      "titulo": "Subsidios a la luz y al gas en diciembre: cómo impacta en Córdoba la nueva resolución de Milei",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdnZsdGlHeXRBRjA1ZGlkdjJlaXgxUTMzSndlcm8xc1kta0xDU1ZUSFNfSVNocXQydk53Mkx5MVlhSXNhNms3ek4xXzlyUnRId01lbnZYRlZRdjF4Q09mQjdkdWtmVGFWSkY5aXZITW44ZWpRaGdHZF9mdjVNUWw3NExTWDN5c3VpdVIwZmdHVlc5alUzT3ZhazdMVXVEbmFQUWZtQ0NzZWN3bE9Ld1JTR0JUUUpMQjZOUGc?oc=5",
+      "fuente": "La Voz del Interior",
+      "t": 1796062145209
      }
     ]
    }
@@ -10099,7 +10100,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 1443,
+   "corridas": 1444,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10108,7 +10109,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-11-30T17:38:48.858Z",
+   "ultimaCorrida": "2026-11-30T18:08:52.199Z",
    "resumen": "✅ Volvió: https://bosio-central.uwuubuntu83.workers.dev/",
    "informe": "data/informes/paginas/2026-10-29-2353.md",
    "pausado": false,
@@ -10118,7 +10119,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-11-30T17:38:48.858Z",
+    "ultimoChequeo": "2026-11-30T18:08:52.199Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-01": {
@@ -10529,16 +10530,16 @@
      },
      "2026-11-30": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       29,
-       29
+       30,
+       30
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       29,
-       29
+       30,
+       30
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       29,
-       29
+       30,
+       30
       ]
      }
     }
@@ -10565,7 +10566,7 @@
   },
   "precio_mmo": {
    "estado": "listo",
-   "corridas": 244,
+   "corridas": 245,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10574,12 +10575,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-11-30T15:09:47.243Z",
-   "resumen": "🧱 Valor m² del Colegio de MMO\n\n• Dejó Colombia, construyó una casa sustentable de 20 m² en cinco meses y ayuda a vecinos que sueñan con tener un techo propio en Córdoba (Canal26)\n  https://news.google.com/rss/articles/C",
-   "informe": "data/informes/precio_mmo/2026-11-29-0814.md",
+   "ultimaCorrida": "2026-11-30T18:08:52.199Z",
+   "resumen": "🧱 Valor m² del Colegio de MMO\n\n• Valores matrícula y Habilitación 2027 + beneficio por pago anticipado (tecnicoscba.com.ar)\n  https://tecnicoscba.com.ar/2026/11/30/valores-matricula-y-habilitacion-2027-beneficio-por-pag",
+   "informe": "data/informes/precio_mmo/2026-11-30-1508.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "valores matrícula y habilitación 2027 + beneficio por pago anticipado",
      "dejó colombia, construyó una casa sustentable de 20 m² en cinco meses y ayuda a vecinos qu",
      "impuestos y cargas previsionales representan casi la mitad del costo de obra",
      "¿construir de cero o comprar terminado? cuánto cuesta hoy el metro cuadrado en río cuarto",
@@ -10692,26 +10694,8 @@
      "construir en córdoba cuesta más de un millón de pesos por metro cuadrado",
      "el costo de construir se desacelera en córdoba: aumentó un 1,2% en septiembre y el metro c"
     ],
-    "ultimoChequeo": "2026-11-30T15:09:47.243Z",
+    "ultimoChequeo": "2026-11-30T18:08:52.199Z",
     "semana": [
-     {
-      "titulo": "Hasta septiembre de 2026, los costos de la construcción en seco aumentaron menos que la obra tradicional",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWTdfWnEybVYtQVcyM1lSV0VnVVNZUlk3MVVrUGVOTHl6bzV5Q3gzWlhiRTBhY0UyQmNEQWJCU09oY1FIQjhhTWtfX1lScDdpN0dzdzlyWXlDcV9KYXJ1U2hHT0xfbUQ5OXA4cFNqQ3dmY2lfNkJONE1nOVlNbzYyRExxalpxMk14Q0JsdV90dHlhWmhJazZvYkQzVnplVWJ5VUxTa1ZQM1lhMmRoMk41NUJpTWttalVNSVZoOGV5cmFmaEpiOG5NNHEtYTRWQQ?oc=5",
-      "fuente": "La Voz del Interior",
-      "t": 1795285020186
-     },
-     {
-      "titulo": "Cuánto cuesta construir una casa de 70 m2 y 100 m2 en el Gran Rosario",
-      "link": "https://puntobiz.com.ar/economia/cuanto-cuesta-construir-una-casa-de-70-y-100-m2-en-el-gran-rosario-20261118900",
-      "fuente": "Punto Biz",
-      "t": 1795329967452
-     },
-     {
-      "titulo": "Tiene 48 años, dejó el conurbano y construyó una casa de barro y botellas recicladas de 16 m2 en las montañas de Córdoba",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSmU4WHJjZ0dxX2tGRVo3d3R2OER3Q2FudEtTdGJwSnRsRHpfVm5vQVNlaTRic1dHaWlMZ04wUW5wSG9nQUZHTTBmYlB6cFZKbG1HT0tIeXVxOENieVp0VE4xeGdUSVMzdjRfNS1OTUxTb0RPb3Y1dHMzUzBVcWJRcmhUTnQ3V0VIdERJdEpGVVF1QUtzSDBwZzhYclA4NFFOMEJWZUJJMTk4YURaZkMxSUlpYV9UVWx5WmRtdUZlQmNwT2taQmkwVjAwSEVFaEwwZ1Q4SHg1ZlhSR1piUXpLU3ZhSdIB9wFBVV95cUxQcG9oa1dhRWFmR3lJZDMxSUNKNzF2U1FKR0ZROTBvSDNRNlJMTG9mOU9zS2V4WlVTUjVUTzVsbDE2UzE2RENjcy1vNXhPWldGeTlqU0Z0Z3JZNzlCVXM2ZVlZVHNYVkJHVGRnekdRVzBzWml3akFMaW9FSTZmMExxaF9LNU0yNjNMWTFtSllvWUduOUVJRjJYNHY4RjU1bTZoWFpVeWJoSzVXcVM5a0xNdy1KMW1na2E5RUpoNVBCWHZkTy1UZjg0YVVBRlY2eVBQS1p4QkhRZldxdDRac2tXZ085dWIzdVZ0OHIxRkdJUm8xR0o5SFlJ?oc=5",
-      "fuente": "TN",
-      "t": 1795351714065
-     },
      {
       "titulo": "Inmobiliario argentino: m² a US$2.493 y crédito en alza",
       "link": "https://ecosistemastartup.com/inmobiliario-argentino-m%C2%B2-a-us2-493-y-credito-en-alza/",
@@ -10765,6 +10749,12 @@
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPN0Nyb0dzaXhCMTJuaGpkME10ZzZXangzSnlKbG9ELVdEalNrclBfcVRERmpFcVNZQ1M5em5RbFhlMGMzUHlJOThVYVhnUlVRU3FqMzFXb1VwWXZHMW5MVW9Remh1WWFldzNzVmRMWmhKVUJpbFRjdzFMNlgzS2RwOWhjVVg0LUFKbmpwUEtmemtXczRWS19xVG45VmtWcWU3MzFveF8xM1pBbGpPZndCb3pEQkJNVU5CTm9hWjhyM1VKSHZ2eUYyVU11Qm9zcXpvWXF0V2FEQmNCenk2ZDFCSXFYOU1GcnlrSU5KNGVFekVUZGN6d1U0eWM2SU9PeWtwalcwNGVSWGo?oc=5",
       "fuente": "Canal26",
       "t": 1795950885678
+     },
+     {
+      "titulo": "Valores matrícula y Habilitación 2027 + beneficio por pago anticipado",
+      "link": "https://tecnicoscba.com.ar/2026/11/30/valores-matricula-y-habilitacion-2027-beneficio-por-pago-anticipado/",
+      "fuente": "tecnicoscba.com.ar",
+      "t": 1796062139388
      }
     ]
    }
@@ -19907,7 +19897,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 1425,
+   "corridas": 1426,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -19916,13 +19906,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-11-30T17:38:48.858Z",
+   "ultimaCorrida": "2026-11-30T18:08:52.199Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-11-30",
-    "ultimoChequeo": "2026-11-30T17:38:48.858Z"
+    "ultimoChequeo": "2026-11-30T18:08:52.199Z"
    }
   },
   "feriados": {
@@ -20114,6 +20104,31 @@
   }
  },
  "log": [
+  {
+   "t": "2026-11-30T18:08:52.199Z",
+   "quien": "Aumentos de servicios",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-11-30T18:08:52.199Z",
+   "quien": "Vencimientos e impuestos",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-11-30T18:08:52.199Z",
+   "quien": "Valor m² del Colegio de MMO",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-11-30T18:08:52.199Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-11-30T18:08:52.199Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-11-30T17:38:48.858Z",
    "quien": "Mundo: salud y ciencia",
@@ -21588,38 +21603,10 @@
    "t": "2026-11-28T22:56:58.231Z",
    "quien": "Oficina",
    "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-11-28T22:26:35.747Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-11-28T22:26:35.747Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-11-28T21:56:44.018Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-11-28T21:56:44.018Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-11-28T21:27:43.726Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
   }
  ],
  "pendientes": [],
  "mensajes": {
-  "2319": "precio_mmo",
-  "2320": "noticias_vm",
-  "2321": "noticias_vm",
   "2322": "noticias_ar",
   "2323": "noticias_ar",
   "2324": "tarifas",
@@ -22116,7 +22103,10 @@
   "2956": "mundo_tecnologia",
   "2957": "mundo_tecnologia",
   "2958": "mundo_salud",
-  "2959": "mundo_salud"
+  "2959": "mundo_salud",
+  "2960": "precio_mmo",
+  "2961": "vencimientos",
+  "2962": "tarifas"
  },
  "tgOffset": 196508532,
  "hechos": {
@@ -22134,7 +22124,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-11-30T17:38:48.858Z",
+ "actualizado": "2026-11-30T18:08:52.199Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
