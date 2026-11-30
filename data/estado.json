@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 1431,
+   "corridas": 1432,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-11-29",
-   "ultimaCorrida": "2026-11-30T11:40:35.232Z",
+   "ultimaCorrida": "2026-11-30T12:10:56.217Z",
    "resumen": "💵 Dólar hoy (10:44 hs)\n• Oficial: compra $1575 · venta $1625\n• Blue: compra $1675 · venta $1695\n• Bolsa: compra $1647.9 · venta $1661.9\n• Contado con liquidación: compra $1748.3 · venta $1751.3\n• Mayorista: compra $1596",
    "informe": "data/informes/dolar/2026-11-29-1044.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1735.33,
      "tarjeta": 2112.5
     },
-    "ultimoChequeo": "2026-11-30T11:40:35.232Z",
+    "ultimoChequeo": "2026-11-30T12:10:56.217Z",
     "resumenFecha": "2026-11-29",
     "hist": {
      "2026-10-30": {
@@ -324,7 +324,7 @@
       "bolsa": 1661.9,
       "contadoconliqui": 1751.3,
       "mayorista": 1605,
-      "cripto": 1735.33,
+      "cripto": 1726.95,
       "tarjeta": 2112.5
      }
     },
@@ -5898,13 +5898,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-11-30",
-   "ultimaCorrida": "2026-11-30T11:38:44.656Z",
+   "ultimaCorrida": "2026-11-30T12:09:31.105Z",
    "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: parado · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
     "celu": {
-     "t": 1796038724656,
+     "t": 1796040571105,
      "redes_hoy": {
       "publicaciones": 0,
       "historias": 0,
@@ -6465,7 +6465,7 @@
   },
   "vencimientos": {
    "estado": "listo",
-   "corridas": 243,
+   "corridas": 244,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -6474,12 +6474,16 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-11-30T09:10:52.190Z",
-   "resumen": "🧾 Vencimientos e impuestos\n\n• Monotributo: cómo será la jubilación con el aporte de diciembre 2026 (iProfesional)\n  https://news.google.com/rss/articles/CBMiswFBVV95cUxNR2p6NDhCSkxtcVUzSXIzQV9hMVZZYlBScVVyczZiY0xLYVY5ME",
-   "informe": "data/informes/vencimientos/2026-11-30-0610.md",
+   "ultimaCorrida": "2026-11-30T12:10:56.217Z",
+   "resumen": "🧾 Vencimientos e impuestos\n\n• El “RIGI de las pymes” suma empresas, pero las inversiones no despegan: quiénes lo aprovechan (El Cronista)\n  https://www.cronista.com/economia-politica/el-rigi-de-las-pymes-suma-empresas-p",
+   "informe": "data/informes/vencimientos/2026-11-30-0910.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "el “rigi de las pymes” suma empresas, pero las inversiones no despegan: quiénes lo aprovec",
+     "el fmi tratará la tercera revisión del acuerdo con la argentina para destrabar un desembol",
+     "arca premia a algunos contribuyentes y devuelve una cuota del monotributo: quiénes acceden",
+     "el fmi tratará la tercera revisión del acuerdo con argentina para liberar usd 900 millones",
      "monotributo: cómo será la jubilación con el aporte de diciembre 2026",
      "el aporte jubilatorio del monotributo llega a $158.049 en diciembre según la categoría",
      "el sector agropecuario argentino transita los últimos días de noviembre con diversas persp",
@@ -7004,7 +7008,7 @@
      "arca modifica la emisión de facturas del monotributo social desde noviembre",
      "monotributistas con cuotas impagas: cómo consultar el saldo en arca y financiar la deuda s"
     ],
-    "ultimoChequeo": "2026-11-30T09:10:52.190Z",
+    "ultimoChequeo": "2026-11-30T12:10:56.217Z",
     "semana": [
      {
       "titulo": "El deporte tiene una nueva forma de financiarse en Entre Ríos. ¿Podrán aprovecharla todos los clubes?",
@@ -7671,13 +7675,37 @@
       "link": "https://www.rosario3.com/ecos365/",
       "fuente": "Rosario3",
       "t": 1796029860842
+     },
+     {
+      "titulo": "El “RIGI de las pymes” suma empresas, pero las inversiones no despegan: quiénes lo aprovechan",
+      "link": "https://www.cronista.com/economia-politica/el-rigi-de-las-pymes-suma-empresas-pero-las-inversiones-no-despegan-quienes-lo-aprovechan/",
+      "fuente": "El Cronista",
+      "t": 1796040664781
+     },
+     {
+      "titulo": "El FMI tratará la tercera revisión del acuerdo con la Argentina para destrabar un desembolso de USD 900 millones",
+      "link": "https://www.infobae.com/economia/2026/11/30/el-fmi-tratara-la-tercera-revision-del-acuerdo-con-la-argentina-y-puede-destrabar-un-desembolso-de-usd-900-millones/",
+      "fuente": "Infobae",
+      "t": 1796040664781
+     },
+     {
+      "titulo": "ARCA premia a algunos contribuyentes y devuelve una cuota del monotributo: quiénes acceden el reintegro",
+      "link": "https://www.lmneuquen.com/pais/arca-premia-algunos-contribuyentes-y-devuelve-una-cuota-del-monotributo-quienes-acceden-el-reintegro-n1262601",
+      "fuente": "LMNeuquén",
+      "t": 1796040664781
+     },
+     {
+      "titulo": "El FMI tratará la tercera revisión del acuerdo con Argentina para liberar USD 900 millones",
+      "link": "https://holasalta.com/post/el-fmi-tratara-la-tercera-revision-del-acuerdo-con-argentina-para-liberar-usd-900-millones/",
+      "fuente": "holasalta",
+      "t": 1796040664781
      }
     ]
    }
   },
   "tarifas": {
    "estado": "listo",
-   "corridas": 244,
+   "corridas": 245,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -7686,12 +7714,18 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-11-30T09:10:52.190Z",
-   "resumen": "🧾 Aumentos de servicios\n\n• UEPC negocia hasta un 55% y los gremios buscan blindarse ante el riesgo libertario en Córdoba (Alfil)\n  https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTU40S1BoUFlSOW1OMVNESmxDUllqVDJOZ2d",
-   "informe": "data/informes/tarifas/2026-11-30-0610.md",
+   "ultimaCorrida": "2026-11-30T12:10:56.217Z",
+   "resumen": "🧾 Aumentos de servicios\n\n• Córdoba propuso un bono de $270.000 para docentes y la UEPC definirá su respuesta el viernes (Radiocanal)\n  https://news.google.com/rss/articles/CBMizwFBVV95cUxOc092Z2ZlYVQtOXF2aUhYN3VsUjVFMWg",
+   "informe": "data/informes/tarifas/2026-11-30-0910.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "córdoba propuso un bono de $270.000 para docentes y la uepc definirá su respuesta el viern",
+     "córdoba anunciará una reducción de las multas de la policía caminera",
+     "aumentos en diciembre: uno por uno, los ajustes que llegarán en las facturas de los servic",
+     "paritaria docente en córdoba: la propuesta salarial del gobierno a la uepc",
+     "diciembre llega con aumentos: alquileres, colegios, prepagas, transporte, peajes, servicio",
+     "aumentó el costo del transporte urbano en córdoba",
      "uepc negocia hasta un 55% y los gremios buscan blindarse ante el riesgo libertario en córd",
      "postergaron para el año que viene el aumento de los impuestos a los combustibles que se tr",
      "el último mes del año llega con cinco aumentos confirmados que impactarán en los bolsillos",
@@ -8285,52 +8319,10 @@
      "los metalúrgicos mantienen los básicos en noviembre: cuándo se aplicarán las próximas suba",
      "la unmdp recibirá a especialistas internacionales para estudiar la acidificación marina",
      "los gastos fijos subieron 692% desde noviembre de 2023, casi el doble que la inflación: «e",
-     "el municipio inició obras de agua potable y cloacas en un sector del loteo botánico",
-     "fuerte crecimiento de la imagen positiva del papa león xiv en la argentina tras su visita",
-     "bruselas mejora dos décimas el crecimiento de españa al 2,6% pero con el ipc entre los peo",
-     "sanitas investigará el impacto de las zonas verdes en la contaminación y la salud de los c",
-     "huelga de trenes hoy 17 de noviembre, en directo: última hora de renfe, cercanías, ave, tr",
-     "córdoba: llaryora baja impuestos, refuerza la asistencia social y restringe la obra públic",
-     "radicales de córdoba volvieron a rechazar una alianza con la libertad avanza y acordaron u"
+     "el municipio inició obras de agua potable y cloacas en un sector del loteo botánico"
     ],
-    "ultimoChequeo": "2026-11-30T09:10:52.190Z",
+    "ultimoChequeo": "2026-11-30T12:10:56.217Z",
     "semana": [
-     {
-      "titulo": "Por la crisis económica y las bajas ventas, en los últimos 3 años cerró uno de cada cuatro kioscos en La Plata",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSzhpVHdZSUJMa28ta0lGR3U2dUQ4LW5wT1cyR1VwaWFvSXpsRFlRakJxSVFMU1VFR1JRX3pkcVhvQXhwQ21CdXlVSUlBeTlKU043THpwdnNxckdURGRka3lPOTMycjZTX3hxSWRRci1sZV9KNWl1WHJUQkxObFNfS0ljZFlkUmhUVURLTEwtMVNBZ2JHVmVDbFg4U2lvZ0czajM0UjhLdFk3Zk1WLVBFV2VyTGJOSXFiakM1dEhscWNxVmdnYkdMYVJac3B1MHUwVUtZMExhN0jSAd4BQVVfeXFMTTZtSEdCLWRSSFVNUFVWYzhmOWQ4Sk5XRFI1RldyczN2Vlhtdkt3Vm40RGxOTnhQVU1yUm81R1Q2OWFSa29QbW1zTFl3V3Q3TWwxU1U1b1pRSndSMW42Z2ZVMWF6SUh4Y3BaQjZUUUpKZDducC1Pc1FydkctRzdlNEVOczZwQmktMVRXQnZoc1M0ZU1QWHZqaGVyUWlNSlVRQ2E0aHZZX0FfMi10dnNCYl9HYXNGcnozdlFWNS1lNS1TUW9PTzV3OFptaTlzQzROZDIxZzVfVXRJMGM0WnNn?oc=5",
-      "fuente": "0221",
-      "t": 1795472777298
-     },
-     {
-      "titulo": "IMPORTANTE: LA CORTE SUPREMA FALLÓ SOBRE LOS AUMENTOS DE LAS PREPAGAS",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0tNakRXNmtmeWpHRkJpNGphaXh0OUI1ekpGTGlCNzhYa1RkOEJpVldDVDFKZ2FnSHJJNVdFbE1GX2tkS2FMa3FzU0ZvOS1pM1pIX21CdXhNWklsY2pzellFUU1ucndGSUY3dnZSd1NfbDZOdER5UG12cWNDQlFyRjJqZFozSHlGbFF2b3N6Mm5fTFpMVGY3YTBsbUptSEJpeTFKQ0lPYVFhaGtORk5pUE9Wa3g?oc=5",
-      "fuente": "Diario Cañada",
-      "t": 1795472777298
-     },
-     {
-      "titulo": "Darihuz cumple su sueño de ser comisario por un día",
-      "link": "https://laorquesta.mx/darihuz-cumple-su-sueno-de-ser-comisario-por-un-dia/",
-      "fuente": "La Orquesta",
-      "t": 1795472777298
-     },
-     {
-      "titulo": "La industria metalúrgica cayó 2,1% en octubre y utiliza menos de la mitad de su capacidad",
-      "link": "https://www.losprimeros.tv/economia/la-industria-metalurgica-cayo-2-1--en-octubre-y-utiliza-menos-de-la-mitad-de-su-capacidad-_a6b046639cd25aee28882569c",
-      "fuente": "Los Primeros TV",
-      "t": 1795472777298
-     },
-     {
-      "titulo": "Preocupa el aumento de femicidios en Córdoba: cuánto se registró en lo que va del año",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSzlWYzN0NXlJMXBOYmx3WDBwOXE5dVhWdkZxQ0ZQdjZraGxZckhYQ1prWnF3UHJVVnk1OWNidGdDcGJGVDNEU1huYkpIS21Cbm9nUnhpeVZMLWhrLWFiT3dQamJNUTBVWTdRQ2tPWVVHa1VXeHpIWUEwZTV1REctZnJ0cGxUV1V0WDF4NHphWG03bzY1QkdEc2tCSjRiOWRVV25TTlVKR3BhZjRNdTNWZXRQRHRrQQ?oc=5",
-      "fuente": "Carlos Paz Vivo",
-      "t": 1795484989088
-     },
-     {
-      "titulo": "Tortilla y masa aumentan un peso por kilogramo en Córdoba",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHk1dWFkSUZfazRKZXh0RGdEM0R6dEItd1BaSDY5RE5ucl9Da0wzQXlCU3pSTlZXN2FNMi15VzN4cmtWbWpHMWF0YmVWNVhsX3p5VlAyb0g0cDlUSElCUEIyel9ZMHA4VGlhbGtsWHRfTlRjd0JPXzBXT2dRYWpYay1aNi1xVEhJMkxqZjRTV2R4R0tLNHQ4YTRJZk0waWd6YXhNUlQzdVg5RUlzdlE?oc=5",
-      "fuente": "El Sol de México",
-      "t": 1795484989088
-     },
      {
       "titulo": "Clima en Córdoba: cómo seguirá el tiempo este lunes 23 de noviembre",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOGdBdkM0WDhWcGdTa2NoYXNNUGQzOUY0WGFWdE5BS0ltQ1JrbUtUYkFzUlo5WkN5emQxUTZ1RUQzUERlZ1F2SE51WGo1cUFGXzVWUWFCOHZvVWVWdDNPc2lqX1VETzVkRmxual90ckZqUUx5TnppNk5ZS29zQ3pqQVNoTllTNDlBazVmeEtrdkU3TVpjY19SbW1qR1NaMzhma1pEVUQxQlF5eGtYeXRIT9IBtgFBVV95cUxNYjU3UF9ReHRNd01DY1ZmanE3dUZzZmhkZWl4d0lhR2JlYTNFQmNhUUI0QkZlNzRKUUxlbEV1eTlyQnA0bnk0Y0gtOTFyQUQzTjZRSDlCajQxOG1kNVZZRmZseGpsZjhBRHB3R0MtWnR0dTFXZllmQmNvYXpPM2dBcDJmV0E2bVk3Szd3bUZqUHBjUEdFN3BMMFJDQVIyYktvcUZOVF9KT3RTbmFnaXB1M3pQV014QQ?oc=5",
@@ -10094,6 +10086,42 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWDNCSnZpaVRSX3QwZTd0ekVrenhGdkx3a0d6ckhEcmpFZFZ6cnBtMzR6dEhUTmF5Q0FwTDdqWUFDdlBDaEo4MzFITC1ybXJWV0t3TUtpdUNwY2ZxYWhBU1VMa1lWcGFLYmVjZ3FHcXE3MjNMLTlVdnRyZW9sU09PbXM0aXZZQ0ZQU25lX3MxdmxWWVV0N015X0FNV1hhX1pzVk9BYXNzWXVpSlVrUU9QT9IBtgFBVV95cUxPcWhUN2F0T015RTI5QkJsZHpxYi1PRkRNODkwd2QxM24wdVVoa21MaWlOckpoQm8wS0JSZW5pWGx4X3RWaTVOQ2N0T3lvdW0xa3pHS21OUDVCQmhiSktOSVQzX0NfWDVIN2Q3b3dKU0xTcEhqM0FmNGNEcG1Cc0I2Q1hkalFFMllXUmJOY2FfRzh2STQ0aVNXWU55b3oyN19DZjYyTXp3ZWMzei1WQVl6RFpzdENBQQ?oc=5",
       "fuente": "Cadena 3 Argentina",
       "t": 1796029863190
+     },
+     {
+      "titulo": "Córdoba propuso un bono de $270.000 para docentes y la UEPC definirá su respuesta el viernes",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc092Z2ZlYVQtOXF2aUhYN3VsUjVFMWgyZ21jMDBKdkVaREZYMTBjT0tudmZwT0JtSXZlaWI4X0d3TUZ6UHdReE9lNGcyZF9qcjItNkhnRUtyYy1HMlFIOVhScEJvUjN3MldlNnlvRjVwUFM1WlI2VXNuMXZEMWN3TDdTSkw2SWZ2eGNPeTI4dTd4TDEzcWxpd3FPZVowOVM1UmF0clYyb0ZfN3FzTGJpMUNiQUt5S3h4cHdOeTJlOG9Hc29wT2owUUMzRWEyUkk?oc=5",
+      "fuente": "Radiocanal",
+      "t": 1796040667117
+     },
+     {
+      "titulo": "Córdoba anunciará una reducción de las multas de la Policía Caminera",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTGRjTld1OUlDbGRMeDVOUkdTU1RWeFg4LVFURTIzb1NQVTdLdEtucVZJVTFkdGpPODN5akw4MDJUYmNoc2M3eTRrQmFtektSSUZLSjMyczhTLTRlVWVjLV8xbG5BbzM2Z010VE0zemdESXVyUlpuYzJCVGVqR2k4VU50TEZwTzRSMk5nRDR4bzRCc0RaU1B0dWktWGdsSDF2aXJVUg?oc=5",
+      "fuente": "Radio Estación 102.5",
+      "t": 1796040667117
+     },
+     {
+      "titulo": "Aumentos en diciembre: uno por uno, los ajustes que llegarán en las facturas de los servicios",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ0JBeVI2bXlPSzhrWTNrSlItV1NwWENQSG5ydndoQUxIX1BFVWlaS0MwSUpMTUE5YzhoNV9XNlhrZjlfbFBrX2x0ZlVvUXpFLTRpS2lCdU1yQ0dscTJpZ1VRWVUzUXkwa1Rwb1F6V0poZUV1UXVuRlZjRjRrWDJ3MklTbzhjLTNLWnYyUmJ1X2dGb1BKRTVaNTlMX2lab2F6Z3AwWVY2VUZZU1pBZVVWUWg4SDl2MUJiQ1hPb1c2RlZCQVFrdEVDMEJ0V3FFR1pjU3fSAewBQVVfeXFMTUVzMkVzTksxQWN5LWpUaVg4OG9aUFp4TDBVYlVkeGxPdjVYcW41ZktFZGEtQmsxSFM0clg3V24xVGNOX1JPR1Zzb1FhNUMzd0xxSTBVSmRmWlkyMnFueXNtWGJrdHNDMmRLaTlMRXgzSlh3WFFqY2thTXpBbThGYjA0SnQzVkpYV0pxMFdnbUl3Z2xMU2RBaUNCSVYwVC1nUENkVTJBUGhqWEhCQWoxWk5tUjRqZGZrcFB4OW5iZ1UzaTdaVEwtZG9tLW1VeG9XTVJ0RUVoWXlGUjEzTnFnX1FLclViTXpGdThod2k?oc=5",
+      "fuente": "Infobae",
+      "t": 1796040667117
+     },
+     {
+      "titulo": "Paritaria docente en Córdoba: la propuesta salarial del Gobierno a la UEPC",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSjM5a0kwSzQwaXdNTFZpUWt1WDJMWDVQS0hhbC15d3hkbFJjYVRTU3RCejNhMmhNXzVPclBqT0ZYZXQ4ejBOdTBJZndhQmMydlBPR2h1ZFhucnNUd1U4UmpNWk1nYWticlhaaXlFc25VSjZ1TjBvWlBXeWZQZ1ZCLVEtcEdrcnhDanNaRmFDQ0l3WTdCS1lGc2NOS1FyX3JjZDF3YWh1ek45c044NGlkRVBNeG1EWG8?oc=5",
+      "fuente": "Up San Francisco",
+      "t": 1796040667117
+     },
+     {
+      "titulo": "Diciembre llega con aumentos: alquileres, colegios, prepagas, transporte, peajes, servicios y más",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcVlwdC1xSjhsaVpPdXB5QnF3c1FxSzJVVmg4aGxhZ3pPZHpWOWR2b2hrT1FfdjdVVjNFWDV6M3RiRWRkY0E0dUUyb0hxWXRKM0lBdjlWcGtleUdxa1R6MWhfM0h0OWxoTVhyWUpHU3VrTi1sOTZid3NJWDU2YlctdzhXTUdqZC1zX19qWjJubnYzS2lRYkdRQnJ1WUEyanp5YWRlUmhNWklSc3FrVlNZSmhiTmZXQ3VHR204dU0zQXZRT2QyYmo5WHpZVTE4cmVxWG1Mc1VPNjhUcHVlZ05UWlA0eG3SAfgBQVVfeXFMTU1mRjFhR01Rbk1pY0lMdVJTSnVNSXdESHBqd2pyUkVpdnFnZG5seFJWRFJNVk0yTUVDbE5JclFMTGVvOHFLRzZ0eUtjTHR2SDRNdE9sTWR1NzBNSnc0bVhOam4yT19NMTZ4RDhmeHR4T01Ya2psU1dXSGJlVUpSWExIZm9pR2JtX2E2blpYY29lTTZQLTh6N3FRZG1IY1o5dVNVRXJ2MDQ1YXZDUGZrVlZJTVRzRVhSdmdsbGNwMURVN2hVa1ZGTVlzdEpKd1R0X1QzZ1dGalFPTm5yTHEyalJrVUxkXy1wbFIzY2lNaFpSemYzRDhBdng?oc=5",
+      "fuente": "eltrecetv",
+      "t": 1796040667117
+     },
+     {
+      "titulo": "Aumentó el costo del transporte urbano en Córdoba",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwRkVLOU03ME9QNExmWm01S0xxOUJ4VEp0U0R2WXpVUHBwUnpCeWNjYkJKU2k1NU9RQ09ZRV8yZ0ZIWjBURlN1aFpUcmdDS0xiVVJSY1YxaExpRVVVNnFsaF8wZnJOS1FzeEYyZHI3c003RFJQQndwaTVBM00?oc=5",
+      "fuente": "Canal C",
+      "t": 1796040667117
      }
     ]
    }
@@ -10151,7 +10179,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 1431,
+   "corridas": 1432,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10160,7 +10188,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-11-30T11:40:35.232Z",
+   "ultimaCorrida": "2026-11-30T12:10:56.217Z",
    "resumen": "✅ Volvió: https://bosio-central.uwuubuntu83.workers.dev/",
    "informe": "data/informes/paginas/2026-10-29-2353.md",
    "pausado": false,
@@ -10170,7 +10198,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-11-30T11:40:35.232Z",
+    "ultimoChequeo": "2026-11-30T12:10:56.217Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-01": {
@@ -10581,16 +10609,16 @@
      },
      "2026-11-30": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       17,
-       17
+       18,
+       18
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       17,
-       17
+       18,
+       18
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       17,
-       17
+       18,
+       18
       ]
      }
     }
@@ -10617,7 +10645,7 @@
   },
   "precio_mmo": {
    "estado": "listo",
-   "corridas": 242,
+   "corridas": 243,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10626,7 +10654,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-11-30T09:10:52.190Z",
+   "ultimaCorrida": "2026-11-30T12:10:56.217Z",
    "resumen": "🧱 Valor m² del Colegio de MMO\n\n• Dejó Colombia, construyó una casa sustentable de 20 m² en cinco meses y ayuda a vecinos que sueñan con tener un techo propio en Córdoba (Canal26)\n  https://news.google.com/rss/articles/C",
    "informe": "data/informes/precio_mmo/2026-11-29-0814.md",
    "pausado": false,
@@ -10744,7 +10772,7 @@
      "construir en córdoba cuesta más de un millón de pesos por metro cuadrado",
      "el costo de construir se desacelera en córdoba: aumentó un 1,2% en septiembre y el metro c"
     ],
-    "ultimoChequeo": "2026-11-30T09:10:52.190Z",
+    "ultimoChequeo": "2026-11-30T12:10:56.217Z",
     "semana": [
      {
       "titulo": "Hasta septiembre de 2026, los costos de la construcción en seco aumentaron menos que la obra tradicional",
@@ -17166,7 +17194,7 @@
   },
   "gastos_casa": {
    "estado": "listo",
-   "corridas": 31,
+   "corridas": 32,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -17174,18 +17202,20 @@
    "likes": 0,
    "dislikes": 0,
    "nivel": 1,
-   "ultimaFecha": "2026-11-29",
-   "ultimaCorrida": "2026-11-29T12:14:26.129Z",
+   "ultimaFecha": "2026-11-30",
+   "ultimaCorrida": "2026-11-30T12:10:56.217Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "horas": {
      "fecha": "2026-11-30",
-     "hechas": []
+     "hechas": [
+      "09:00"
+     ]
     },
     "instruido": true,
-    "ultimoChequeo": "2026-11-29T12:14:26.129Z"
+    "ultimoChequeo": "2026-11-30T12:10:56.217Z"
    }
   },
   "gastos_personales": {
@@ -19900,7 +19930,7 @@
   },
   "analista": {
    "estado": "listo",
-   "corridas": 4,
+   "corridas": 5,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -19908,17 +19938,19 @@
    "likes": 0,
    "dislikes": 0,
    "nivel": 1,
-   "ultimaFecha": "2026-11-23",
-   "ultimaCorrida": "2026-11-23T12:01:37.150Z",
-   "resumen": "🏠 Analista de inversiones · semana al 23/11\n• Oficial: $1600 · 7 días +1.6% · 30 días +2.6%\n• MEP: $1743.1 · 7 días +9.7% · 30 días +10.7%\n• CCL: $1806.2 · 7 días +7.3% · 30 días +8.9%\n• Blue: $1675 · 7 días +4.7% · 30 ",
-   "informe": "data/informes/analista/2026-11-23-0901.md",
+   "ultimaFecha": "2026-11-30",
+   "ultimaCorrida": "2026-11-30T12:10:56.217Z",
+   "resumen": "🏠 Analista de inversiones · semana al 30/11\n• Oficial: $1625 · 7 días +1.6% · 30 días +4.2%\n• MEP: $1661.9 · 7 días -4.7% · 30 días +5.5%\n• CCL: $1751.3 · 7 días -3.0% · 30 días +5.6%\n• Blue: $1695 · 7 días +1.2% · 30 d",
+   "informe": "data/informes/analista/2026-11-30-0910.md",
    "pausado": false,
    "memoria": {
     "horas": {
      "fecha": "2026-11-30",
-     "hechas": []
+     "hechas": [
+      "09:00"
+     ]
     },
-    "ultimoChequeo": "2026-11-23T12:01:37.150Z"
+    "ultimoChequeo": "2026-11-30T12:10:56.217Z"
    }
   },
   "jefe_obra": {
@@ -20044,7 +20076,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 1413,
+   "corridas": 1414,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -20053,13 +20085,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-11-30T11:40:35.232Z",
+   "ultimaCorrida": "2026-11-30T12:10:56.217Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-11-30",
-    "ultimoChequeo": "2026-11-30T11:40:35.232Z"
+    "ultimoChequeo": "2026-11-30T12:10:56.217Z"
    }
   },
   "feriados": {
@@ -20249,6 +20281,31 @@
   }
  },
  "log": [
+  {
+   "t": "2026-11-30T12:10:56.217Z",
+   "quien": "Aumentos de servicios",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-11-30T12:10:56.217Z",
+   "quien": "Vencimientos e impuestos",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-11-30T12:10:56.217Z",
+   "quien": "Analista de inversiones",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-11-30T12:10:56.217Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-11-30T12:10:56.217Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-11-30T11:40:35.232Z",
    "quien": "¿Qué comiste?",
@@ -21723,38 +21780,10 @@
    "t": "2026-11-28T15:17:36.693Z",
    "quien": "Oficina",
    "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-11-28T14:47:40.104Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-11-28T14:47:40.104Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-11-28T14:17:39.558Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-11-28T14:17:39.558Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-11-28T13:47:30.094Z",
-   "quien": "Aumentos de servicios",
-   "que": "entregó (sin IA)"
   }
  ],
  "pendientes": [],
  "mensajes": {
-  "2289": "noticias_vm",
-  "2290": "noticias_ar",
-  "2291": "noticias_ar",
   "2292": "mundo_economia",
   "2293": "mundo_economia",
   "2294": "mundo_tecnologia",
@@ -22251,7 +22280,10 @@
   "2927": "mundo_tecnologia",
   "2928": "mundo_tecnologia",
   "2929": "mundo_salud",
-  "2930": "comidas"
+  "2930": "comidas",
+  "2931": "analista",
+  "2932": "vencimientos",
+  "2933": "tarifas"
  },
  "tgOffset": 196508532,
  "hechos": {
@@ -22269,7 +22301,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-11-30T11:40:35.232Z",
+ "actualizado": "2026-11-30T12:10:56.217Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
