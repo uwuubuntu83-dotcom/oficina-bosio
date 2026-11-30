@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 1441,
+   "corridas": 1442,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-11-30",
-   "ultimaCorrida": "2026-11-30T16:39:51.200Z",
+   "ultimaCorrida": "2026-11-30T17:08:39.602Z",
    "resumen": "💵 Dólar hoy (10:40 hs)\n• Oficial: compra $1575 · venta $1625\n• Blue: compra $1675 · venta $1695\n• Bolsa: compra $1647.9 · venta $1661.9\n• Contado con liquidación: compra $1748.3 · venta $1751.3\n• Mayorista: compra $1596",
    "informe": "data/informes/dolar/2026-11-30-1040.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1727.63,
      "tarjeta": 2112.5
     },
-    "ultimoChequeo": "2026-11-30T16:39:51.200Z",
+    "ultimoChequeo": "2026-11-30T17:08:39.602Z",
     "resumenFecha": "2026-11-30",
     "hist": {
      "2026-10-30": {
@@ -321,10 +321,10 @@
      "2026-11-30": {
       "oficial": 1630,
       "blue": 1680,
-      "bolsa": 1656.8,
-      "contadoconliqui": 1750.4,
-      "mayorista": 1609,
-      "cripto": 1746.25,
+      "bolsa": 1657,
+      "contadoconliqui": 1753,
+      "mayorista": 1607,
+      "cripto": 1750.07,
       "tarjeta": 2119
      }
     },
@@ -5707,13 +5707,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-11-30",
-   "ultimaCorrida": "2026-11-30T16:37:41.519Z",
+   "ultimaCorrida": "2026-11-30T16:58:18.380Z",
    "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: parado · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
     "celu": {
-     "t": 1796056661519,
+     "t": 1796057898380,
      "redes_hoy": {
       "publicaciones": 0,
       "historias": 0,
@@ -10017,7 +10017,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 1441,
+   "corridas": 1442,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10026,7 +10026,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-11-30T16:39:51.200Z",
+   "ultimaCorrida": "2026-11-30T17:08:39.602Z",
    "resumen": "✅ Volvió: https://bosio-central.uwuubuntu83.workers.dev/",
    "informe": "data/informes/paginas/2026-10-29-2353.md",
    "pausado": false,
@@ -10036,7 +10036,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-11-30T16:39:51.200Z",
+    "ultimoChequeo": "2026-11-30T17:08:39.602Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-01": {
@@ -10447,16 +10447,16 @@
      },
      "2026-11-30": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       27,
-       27
+       28,
+       28
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       27,
-       27
+       28,
+       28
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       27,
-       27
+       28,
+       28
       ]
      }
     }
@@ -20224,7 +20224,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 1423,
+   "corridas": 1424,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -20233,13 +20233,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-11-30T16:39:51.200Z",
+   "ultimaCorrida": "2026-11-30T17:08:39.602Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-11-30",
-    "ultimoChequeo": "2026-11-30T16:39:51.200Z"
+    "ultimoChequeo": "2026-11-30T17:08:39.602Z"
    }
   },
   "feriados": {
@@ -20431,6 +20431,16 @@
   }
  },
  "log": [
+  {
+   "t": "2026-11-30T17:08:39.602Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-11-30T17:08:39.602Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-11-30T16:39:51.200Z",
    "quien": "Lo último en tecnología",
@@ -21920,16 +21930,6 @@
    "t": "2026-11-28T20:57:40.364Z",
    "quien": "Oficina",
    "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-11-28T20:27:39.791Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-11-28T20:27:39.791Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
   }
  ],
  "pendientes": [],
@@ -22451,7 +22451,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-11-30T16:39:51.200Z",
+ "actualizado": "2026-11-30T17:08:39.602Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
