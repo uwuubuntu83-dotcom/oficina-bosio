@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 1467,
+   "corridas": 1468,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-11-30",
-   "ultimaCorrida": "2026-12-01T05:38:39.762Z",
+   "ultimaCorrida": "2026-12-01T06:08:34.942Z",
    "resumen": "💵 Dólar hoy (10:40 hs)\n• Oficial: compra $1575 · venta $1625\n• Blue: compra $1675 · venta $1695\n• Bolsa: compra $1647.9 · venta $1661.9\n• Contado con liquidación: compra $1748.3 · venta $1751.3\n• Mayorista: compra $1596",
    "informe": "data/informes/dolar/2026-11-30-1040.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1742.44,
      "tarjeta": 2119
     },
-    "ultimoChequeo": "2026-12-01T05:38:39.762Z",
+    "ultimoChequeo": "2026-12-01T06:08:34.942Z",
     "resumenFecha": "2026-11-30",
     "hist": {
      "2026-10-30": {
@@ -5963,7 +5963,7 @@
    "modelo": "Google Gemini · gemini-3.6-flash"
   },
   "celular_bot": {
-   "estado": "falló",
+   "estado": "sin señal",
    "corridas": 1,
    "fallas": 0,
    "fallasSeguidas": 0,
@@ -5980,7 +5980,7 @@
    "nivel": 1,
    "ultimaFecha": "2026-12-01",
    "ultimaCorrida": "2026-12-01T05:19:09.251Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 20 min (revisá la depuración inalámbrica) · Bot de Instagram: parado · ",
+   "resumen": "📱 Celu bot · 🔴 no responde hace 49 min (revisá la depuración inalámbrica) · Bot de Instagram: parado · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
@@ -5997,7 +5997,7 @@
       "ultimas": []
      }
     },
-    "avisoSinSenal": "2026-11-30T21:52:25.849Z",
+    "avisoSinSenal": "2026-12-01T05:19:09.251Z",
     "diario": {
      "2026-10-30": {
       "publicaciones": 21,
@@ -6556,7 +6556,7 @@
   },
   "vencimientos": {
    "estado": "listo",
-   "corridas": 249,
+   "corridas": 250,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -6565,12 +6565,15 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-01T03:08:43.528Z",
-   "resumen": "🧾 Vencimientos e impuestos\n\n• “Nos están llevando camino a desaparecer”: productores tealeros de Misiones alertan por una zafra crítica (MisionesOnline)\n  https://misionesonline.net/2026/11/30/productores-tealeros-de-mi",
-   "informe": "data/informes/vencimientos/2026-12-01-0008.md",
+   "ultimaCorrida": "2026-12-01T06:08:34.942Z",
+   "resumen": "🧾 Vencimientos e impuestos\n\n• ARCA devolverá hasta $1,3 millones a monotributistas en 2027: quiénes pueden acceder (iProfesional)\n  https://www.iprofesional.com/impuestos/470577-monotributo-arca-devolvera-dinero-en-marz",
+   "informe": "data/informes/vencimientos/2026-12-01-0308.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "arca devolverá hasta $1,3 millones a monotributistas en 2027: quiénes pueden acceder",
+     "entra en vigencia el fondo de asistencia laboral: cómo funciona y qué cambia para las empr",
+     "comienza a regir el fal: cómo funcionará el nuevo fondo para despidos y cuál será su impac",
      "“nos están llevando camino a desaparecer”: productores tealeros de misiones alertan por un",
      "calendario de anses: cuándo cobran jubilados, beneficiarios de auh y planes sociales en di",
      "entra en vigencia el fal",
@@ -7114,20 +7117,8 @@
      "arca modifica la emisión de facturas del monotributo social desde noviembre",
      "monotributistas con cuotas impagas: cómo consultar el saldo en arca y financiar la deuda s"
     ],
-    "ultimoChequeo": "2026-12-01T03:08:43.528Z",
+    "ultimoChequeo": "2026-12-01T06:08:34.942Z",
     "semana": [
-     {
-      "titulo": "Multas formales: cómo aprovechar las reducciones que trae consigo Inocencia Fiscal II",
-      "link": "https://www.rionegro.com.ar/economia/multas-formales-como-aprovechar-las-reducciones-que-trae-consigo-inocencia-fiscal-ii/",
-      "fuente": "Diario Río Negro",
-      "t": 1795408502175
-     },
-     {
-      "titulo": "Tensión con el dólar: crece la brecha cambiaria y se estancan las reservas",
-      "link": "https://www.infobae.com/economia/2026/11/23/tension-con-el-dolar-crece-la-brecha-cambiaria-y-se-estancan-las-reservas/",
-      "fuente": "Infobae",
-      "t": 1795408502175
-     },
      {
       "titulo": "Opciones de Bitcoin vencen antes de la apertura de NYSE Arca en Black Friday",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTFNOaUpvdGd4V0ZBZkstekhlNkp5T3JOTU1wQWMyLXFDTV92aFN0RWpvb09lQklnS1hLajBMeFg5SWs3TnhKZWNnQldZTXM0ajVkdjZJMmR2YUxSM1R1QzBnVGk0Q1BmaHhYTUt3RE1TMG9IUlo3OUs4SzU3R3BMYjdrLU9wREtHSVEzUEQzbFowR1NUakhPNmp5ZlZMbDNhSzRrLU9jR1ZFbmFwaFYybWVxTG5CRHpfWDl5M2xleERjZ3lZ?oc=5",
@@ -7853,13 +7844,31 @@
       "link": "https://www.aimdigital.com.ar/economia/entra-en-vigencia-el-fal.htm",
       "fuente": "AIM Digital",
       "t": 1796094531744
+     },
+     {
+      "titulo": "ARCA devolverá hasta $1,3 millones a monotributistas en 2027: quiénes pueden acceder",
+      "link": "https://www.iprofesional.com/impuestos/470577-monotributo-arca-devolvera-dinero-en-marzo-de-2027-estos-son-los-requisitos-para-cobrar",
+      "fuente": "iProfesional",
+      "t": 1796105323164
+     },
+     {
+      "titulo": "Entra en vigencia el Fondo de Asistencia Laboral: cómo funciona y qué cambia para las empresas",
+      "link": "https://www.perfil.com/politica/entra-en-vigencia-el-fondo-de-asistencia-laboral-como-funciona-y-que-cambia-para-las-empresas-aoH9c3M8xZVI",
+      "fuente": "Perfil",
+      "t": 1796105323164
+     },
+     {
+      "titulo": "Comienza a regir el FAL: cómo funcionará el nuevo fondo para despidos y cuál será su impacto fiscal",
+      "link": "https://www.infobae.com/economia/2026/12/01/comienza-a-regir-el-fal-como-funcionara-el-nuevo-fondo-para-despidos-y-cual-sera-su-impacto-fiscal/",
+      "fuente": "Infobae",
+      "t": 1796105323164
      }
     ]
    }
   },
   "tarifas": {
    "estado": "listo",
-   "corridas": 250,
+   "corridas": 251,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -7868,12 +7877,18 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-01T03:08:43.528Z",
-   "resumen": "🧾 Aumentos de servicios\n\n• El Centro de Córdoba se frena: 412 locales vacíos y las galerías como \"el gran agujero negro\" (puntoapunto.com.ar)\n  https://news.google.com/rss/articles/CBMiugFBVV95cUxOV1h5TDNfX0R3NTVtV2hvcW",
-   "informe": "data/informes/tarifas/2026-12-01-0008.md",
+   "ultimaCorrida": "2026-12-01T06:08:34.942Z",
+   "resumen": "🧾 Aumentos de servicios\n\n• Sube costo de casetas en Veracruz; aquí los nuevos precios desde este 30 de noviembre (La Silla Rota)\n  https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbFVIT3UzZEYzOVdkczBrOTNfb2cyTjQxbEp",
+   "informe": "data/informes/tarifas/2026-12-01-0308.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "sube costo de casetas en veracruz; aquí los nuevos precios desde este 30 de noviembre",
+     "aumenta costo de casetas en veracruz; aquí los nuevos precios desde este 30 de noviembre",
+     "clima en caba: cómo estará el tiempo este martes 1 de diciembre",
+     "aumentan peajes en carreteras de méxico; esto cuesta viajar por veracruz",
+     "caseta de cuitláhuac sube a 52 pesos: así quedan las nuevas tarifas de peaje - el sol de c",
+     "cortes de luz en el amba tras el aumento de la temperatura a 35°c",
      "el centro de córdoba se frena: 412 locales vacíos y las galerías como \"el gran agujero neg",
      "entran en vigor este 30 de noviembre aumentos a las tarifas de casetas de peaje en las zon",
      "diciembre llega con aumentos en transporte, prepagas, peajes y colegios: cuánto costará ca",
@@ -8467,52 +8482,10 @@
      "avalúo de un lote para el metro de bogotá aumentó cerca del 6.000 %: ¿qué pasó?",
      "las empresas que más venden en la argentina, ejercicio 2016",
      "el botánico suma agua y cloacas en un sector que esperaba obras",
-     "proponen mecanismos de financiamiento del iupa",
-     "presupuesto 2027: con aumentos a discapacidad y ajuste en universidades, el gobierno logró",
-     "el papa y un país que no se pone de acuerdo",
-     "mano de obra noviembre 2026: cuánto cobran albañiles, oficiales y ayudantes, con valores p",
-     "qué pasa con las transferencias de dinero al caerse apple pay",
-     "paritaria docente en córdoba: el gobierno garantizará la canasta básica para el cargo de m",
-     "lima y callao batieron récords de calor en noviembre: la temperatura más alta fue en carab"
+     "proponen mecanismos de financiamiento del iupa"
     ],
-    "ultimoChequeo": "2026-12-01T03:08:43.528Z",
+    "ultimoChequeo": "2026-12-01T06:08:34.942Z",
     "semana": [
-     {
-      "titulo": "Clima en Córdoba: cómo seguirá el tiempo este martes 24 de noviembre",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObXR3VDljdlRkMktYZzhkY2lTZ0podlp4em94V1ZkcTBkeHNfMXZXVWc1dzZ3eHhKOG84NVFoMVBGRjFiUjNOakxPZm54NkxCd3BneU4yNVFZWFNydzRIR1VHRGN3YkxUYW9MVDVvcnNhRlYzTkRJV09iVmlFNy1IVm1BTWhlOHhfYkctN2lCeWtvZmZzZHV2ZVZXcVRYZUpLWl92QnoxX1BmYl9zSWl5VS130gG3AUFVX3lxTE1wY3NmMkFjSkhzb3cwQ3lZWHVpYTZHMGotMWFYN1lUc2NRcEx1ckRCNzNNRTJjZGIyLXA3a2wwLWhHRnhiQ2hIcHBnY3B4ZHBVVEhLNWZjMDJPTkFpR1VtS2pmTlFDNjMwZE5sVmtGc08zRUhiTm9NeXhMMXZDYmhkWm52SUR0MnM0UEZ4SkFnQTZNamRGWngzcDI5MmpDZEVieDZPRnFxME5YR3hxUkRySEUxWHEzVQ?oc=5",
-      "fuente": "Cadena 3 Argentina",
-      "t": 1795540881433
-     },
-     {
-      "titulo": "Córdoba registró dos casos de dengue importados",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWWgyQlo2dzIwVTdZbF8xZGRCRXg4Nm5sSmRaYmlhNDlGOUN5aUVta1dFd0lXcjFjZzNIUG9EbXhpVkt4UUpwRHQ0NTgzX1lMLVRobDlBcW5tM1NtZU5xR3J6MDB1YkxJaUdvSk5fWU0zZmJKYnR6Y1d3b1hBUFNGWk9CUkdlV0Y3WUhqUlJtZzN3NWg2aWZ6TWtFRWNzbXBxR3N3algwMWNVS0VoV1pIMVFrc1hzUXNLTWxIYzRRemlkQWhmRWdoLURhWQ?oc=5",
-      "fuente": "Data Diario",
-      "t": 1795540881433
-     },
-     {
-      "titulo": "Medicina prepaga. Apuntes sobre el fallo de la Corte",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbjZjNDNxVEROaTNZQmtwQ1BYbzZDVlVtVENOY25HZmtYVV81UV9BWnhnSmVRMGtOdEdQVHptV3FSdFhrMGtmWXlHRl8wWVNQUDdzRUJzUHJuX0FyeDZrZ2VhMHc1NFBsYk1fdzFPV0ctOWhrZVlEZkZHdkxQTEt6WjJTR0VJVGY2?oc=5",
-      "fuente": "Abogados.com.ar",
-      "t": 1795540881433
-     },
-     {
-      "titulo": "Temperaturas en Lima superarán los 32 grados y aún no inicia el verano",
-      "link": "https://www.atv.pe/noticia/temperaturas-lima-primavera/",
-      "fuente": "ATV",
-      "t": 1795540881433
-     },
-     {
-      "titulo": "Agustín Pecantet ganó en Córdoba y ahora sueña con organizar una gran competencia en Rafaela",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa2pCbWhJclB4dnNhUGNSVHNKcVFfTWNvTlgtclp2YWUwblBKWXpCdzZUb1hra2NTT01jakktcXlTRDNYVGZPZkZtcEpXOVBWMGpNREJUdEZNYXNMWUVabzhXRVFJV0lGajJuMnNDYlZmeXhhbHV3ZkxiN2F2WmU0WmpkUTF2RkM1T1VuZ1QzemswY2xRMm1jWFdqSENiVkFzMDdIeHVqQ3F5OWdVRFBoWnh5aGlqcnpXenVUQlUycmRYblpRSkU0?oc=5",
-      "fuente": "Radio Rafaela",
-      "t": 1795551609100
-     },
-     {
-      "titulo": "Martín Llaryora dispuso la unificación definitiva del régimen laboral de Salud",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQTdudE1BdUJfT09RbkluOUlSVktxTWktc2lXRkNieHlva2h5Vk9QSHItNVNUVmNTdktVMkxJT2sxUjVFbVJ1UXdLN2lOaXE0YkxtOHJiQ1FhdF9MWjF4NGxXYjZXdDY4ak00cDQzMlZVc0NKaml0dlMzR0RlcF9TaTNnbnlXVW1YX0ZlMEJGWGRHUGRKTF9ZR3NOZ1FqTFNnVVREUTZkVmRuYUFiOFJNWTRYaXgyaFNiQkRTQUFveU9yd1NPQ1FEVFY5WTIzbEd0dURkQg?oc=5",
-      "fuente": "Cba24n",
-      "t": 1795551609100
-     },
      {
       "titulo": "El dólar en Córdoba: cuánto a cotiza este martes 24 de noviembre",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVTNTYnpNMERiOVlDV2pab2t1SzcwQ0hlcnRPeXpSMDl2MjE2MWJ2UWotenc0dWw3bGdHVGpVaWx6d3FKeHp3alAyZ01hVnV6VE5OOTNwaF9fV0pCZndxUFlRVmZIeXo3R2d6QUs5akhXS2p0M1k0WUlnWFQ4dVE1cHFxYkd5eVZnYktkUE02M055MkJvdnlKMjQyZHl2cWNRdTVFLVRRTnFETDA?oc=5",
@@ -10276,6 +10249,42 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa2pHN0VwM3ZCTW95blpEWkFSdkg1WldSbE5UYk4zQmNfenE5NGZTaEtXY1k5bVd6b3NJOERac3FQNGpfcUhzLWo1eloyR3N5bFhka1Jyd3NqNjFOeU9Kd2l1d3l0M0I0THVwV2RrcmQxTlhwN2pKbkI1Yi1LQkUyRXhqVnV1cmNzMkxzS2FsLW5EMmt2N0pHLWQ1aEpXM3NsdEFlXzBlVlc4V3c5SEJBY0pRQndXa3JfTGNtQUhFbnrSAcYBQVVfeXFMTmhrSmFWYkQyZVpVU2ZBR2JUMWJ3VE9xRHB4bngwd2Q4elVMNmJBb1liMTl4anJWcDhkM2NGQUIyYkQ3MWdFNy1wQmgwSzk2RHhBWS1hUDNUeHZHNVJEMmg2YkRkZ2NFdzRZOWh0dWNmV2xOT3lDQnpRTGJpVzRXUEVLRjVnZ0ZaSlVjRjdwbl9lckRkdnMtSTJzWGUwNFNEVThzM0h1djI1WWtVLTMyYVI4TURFZTZYajB5VEJsX2N4aXB1ZHdR?oc=5",
       "fuente": "Cadena 3 Argentina",
       "t": 1796094534616
+     },
+     {
+      "titulo": "Sube costo de casetas en Veracruz; aquí los nuevos precios desde este 30 de noviembre",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbFVIT3UzZEYzOVdkczBrOTNfb2cyTjQxbEpQLVJSTEd0clhGTmE0NjhTUXl4ZXVQSFNMTWFyVWI0Z21xR0pld1RvX2VwRGFhSVdzY3k0U0c3MU1OZC1XMXRmcHhFczlwa3NfakRNZzlaR3ZTUUFuWVpCLXN0Mkl6YXk0ekdUYmt1cFdjdTBzMHVaOWZqWkt0aS1YaDhOWVJiNFg2TVdBODF1MjdRbXBSdWZNUUljcVRZd3NBOHFwYVB4Q1FsY3FDWm5MbjlOLVItYzJndXhuVXp0ekdJeDRaSjZGZw?oc=5",
+      "fuente": "La Silla Rota",
+      "t": 1796105325878
+     },
+     {
+      "titulo": "Aumenta costo de casetas en Veracruz; aquí los nuevos precios desde este 30 de noviembre",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY25Pc1ZoM2huMzBDMlJSTktSUXRlWVhzZFAxeExUUzFXR0pVaE5SYXgtTnRCVHpHWmJlR19xV2hEaTRZeVZ1QnZDdXJ1cFk2MW05Q0RwRkYtNjlQS3VnSUFadmZxYUNQTE5yYi01OTlDY3VxeldrNGpGTlFqejBnclJFWmhlRWJwOTBXbllTNEEzVWJ4eEtMclg5UHdIRU1EQWcwOUwwbUxDY1p1MGlhNmlEZmNVYzJLTXRDX0F4cGE1TVo1U0VSbUR0eXNHZw?oc=5",
+      "fuente": "La Silla Rota",
+      "t": 1796105325878
+     },
+     {
+      "titulo": "Clima en CABA: cómo estará el tiempo este martes 1 de diciembre",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMnNLY0IyLU80ajVoZnVCa3BIdE9wQWwyNTNNNGV0UkZFeldQeVl4VjNzWk5xbHlxS1BDN2UxU2dsdUE4dFdIY2Y4cUtKX1k1UmdzNVlYb0RPSm4tRW9WZlZWZ1JGLTM1SkJTaHZWR05Ud1ZqNTgtTlBUenBzZjhYNUhaTS1EbjBBMzR5SWNLbnVLczctUTVsV3ZCUERyUW1RcHhXenZNenBwU2dKeVFlcdIBsAFBVV95cUxNMnNLY0IyLU80ajVoZnVCa3BIdE9wQWwyNTNNNGV0UkZFeldQeVl4VjNzWk5xbHlxS1BDN2UxU2dsdUE4dFdIY2Y4cUtKX1k1UmdzNVlYb0RPSm4tRW9WZlZWZ1JGLTM1SkJTaHZWR05Ud1ZqNTgtTlBUenBzZjhYNUhaTS1EbjBBMzR5SWNLbnVLczctUTVsV3ZCUERyUW1RcHhXenZNenBwU2dKeVFlcQ?oc=5",
+      "fuente": "Cadena 3 Argentina",
+      "t": 1796105325878
+     },
+     {
+      "titulo": "Aumentan peajes en carreteras de México; esto cuesta viajar por Veracruz",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSklrUWloLUFHOFBNZVpFR25iZFNXelNNN1FkSUlBU0NaZzdDU3cwWHdsa3FLY0JHU0dtUG5acEhWeGs3enZMcG1rSW5yMWg1YUhrWnVUdE4tdHFYZERaUElueDhEVWpSWXc2QTJfYW0xZzkySnF0Yl9lakdLTGIzMV9VVlg0N0RfdF9MMXkxcG94ZGh6WThfdXlmaGFuemFDNDVISlVLSEluUnVZLWpCRFd1Yw?oc=5",
+      "fuente": "xeu.mx",
+      "t": 1796105325878
+     },
+     {
+      "titulo": "Caseta de Cuitláhuac sube a 52 pesos: así quedan las nuevas tarifas de peaje - El Sol de Córdoba",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQW1qS0t5RnRleFRpc2ZycXpNVTVrZUQyVmduTk9YM0dVeVBsQkZ1OWVhbnJjT0Y2a040V2wzdWgtMGJxYzZZS3ZBbzFFd2NWeWRhUEd6OXBQWDlzRDFscXRRd19sMnVvU2xHNTZnSE14TXQ0SVRac01VdlRXZ3RpWk9seFpnSmszWW5RclNwWWc4eXplNlZqUGIxRFVhbktqQ0FRM2RsRW9SVFl5Z3VreEstOGhYVXU3ZHJwWjh1bFlqUQ?oc=5",
+      "fuente": "El Sol de México",
+      "t": 1796105325878
+     },
+     {
+      "titulo": "Cortes de luz en el AMBA tras el aumento de la temperatura a 35°C",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWlrdnQ3QVFBLXhaTHhHUHExaHNEWm9TcXJYc05rYjBPOXhaOVphYlBpV1l4ZG5GblZNQnJHZGNpaC1xODBMX2pVVFAtc3lkdjNBYjZ3NnRVU1lmVW4yTWFsY196QTBfdnFrbnVCTFA3bmd2LU5aVFRrSGN3NV9nbmllY0x4MDdncXlhQWxSZ1BCLTJWaTRqck5NNkR0UkZVNG9zU1AxZTZNYWVLTDF4cEFBNEt0ZFnSAbcBQVVfeXFMTUlpa3Z0N0FRQS14Wkx4R1BxMWhzRFpvU3FyWHNOa2IwTzl4WjlaYWJQaVdZeGRuRm5WTUJyR2RjaWgtcTgwTF9qVVRQLXN5ZHYzQWI2dzZ0VVNZZlVuMk1hbGNfekEwX3Zxa251QkxQN25ndi1OWlRUa0hjdzVfZ25pZWNMeDA3Z3F5YUFsUmdQQi0yVmk0anJOTTZEdFJGVTRvc1NQMWU2TWFlS0wxeHBBQTRLdGRZ?oc=5",
+      "fuente": "Cadena 3 Argentina",
+      "t": 1796105325878
      }
     ]
    }
@@ -10333,7 +10342,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 1467,
+   "corridas": 1468,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10342,7 +10351,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-01T05:38:39.762Z",
+   "ultimaCorrida": "2026-12-01T06:08:34.942Z",
    "resumen": "✅ Volvió: https://bosio-central.uwuubuntu83.workers.dev/",
    "informe": "data/informes/paginas/2026-10-29-2353.md",
    "pausado": false,
@@ -10352,7 +10361,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-01T05:38:39.762Z",
+    "ultimoChequeo": "2026-12-01T06:08:34.942Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-02": {
@@ -10763,16 +10772,16 @@
      },
      "2026-12-01": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       6,
-       6
+       7,
+       7
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       6,
-       6
+       7,
+       7
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       6,
-       6
+       7,
+       7
       ]
      }
     }
@@ -10799,7 +10808,7 @@
   },
   "precio_mmo": {
    "estado": "listo",
-   "corridas": 248,
+   "corridas": 249,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10808,7 +10817,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-01T03:08:43.528Z",
+   "ultimaCorrida": "2026-12-01T06:08:34.942Z",
    "resumen": "🧱 Valor m² del Colegio de MMO\n\n• Valores matrícula y Habilitación 2027 + beneficio por pago anticipado (tecnicoscba.com.ar)\n  https://tecnicoscba.com.ar/2026/11/30/valores-matricula-y-habilitacion-2027-beneficio-por-pag",
    "informe": "data/informes/precio_mmo/2026-11-30-1508.md",
    "pausado": false,
@@ -10927,7 +10936,7 @@
      "construir en córdoba cuesta más de un millón de pesos por metro cuadrado",
      "el costo de construir se desacelera en córdoba: aumentó un 1,2% en septiembre y el metro c"
     ],
-    "ultimoChequeo": "2026-12-01T03:08:43.528Z",
+    "ultimoChequeo": "2026-12-01T06:08:34.942Z",
     "semana": [
      {
       "titulo": "Inmobiliario argentino: m² a US$2.493 y crédito en alza",
@@ -20662,7 +20671,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 1449,
+   "corridas": 1450,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -20671,13 +20680,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-01T05:38:39.762Z",
+   "ultimaCorrida": "2026-12-01T06:08:34.942Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-11-30",
-    "ultimoChequeo": "2026-12-01T05:38:39.762Z"
+    "ultimoChequeo": "2026-12-01T06:08:34.942Z"
    }
   },
   "feriados": {
@@ -20869,6 +20878,31 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-01T06:08:34.942Z",
+   "quien": "Aumentos de servicios",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-12-01T06:08:34.942Z",
+   "quien": "Vencimientos e impuestos",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-12-01T06:08:34.942Z",
+   "quien": "Mantenimiento",
+   "que": "Celular bot (Instagram) no da señales hace 49 min"
+  },
+  {
+   "t": "2026-12-01T06:08:34.942Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-01T06:08:34.942Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-01T05:38:39.762Z",
    "quien": "Mesa de entrada",
@@ -22343,37 +22377,10 @@
    "t": "2026-11-29T10:44:36.832Z",
    "quien": "Oficina",
    "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-11-29T10:14:35.274Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-11-29T10:14:35.274Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-11-29T09:44:38.251Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-11-29T09:44:38.251Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-11-29T09:14:41.526Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
   }
  ],
  "pendientes": [],
  "mensajes": {
-  "2351": "noticias_tec",
-  "2356": "licitaciones",
   "2357": "mundo_economia",
   "2358": "mundo_economia",
   "2359": "mundo_tecnologia",
@@ -22871,7 +22878,9 @@
   "2991": "vencimientos",
   "2992": "tarifas",
   "2993": "licitaciones",
-  "2994": "licitaciones"
+  "2994": "licitaciones",
+  "2997": "vencimientos",
+  "2998": "tarifas"
  },
  "tgOffset": 196508532,
  "hechos": {
@@ -22889,7 +22898,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-01T05:38:39.762Z",
+ "actualizado": "2026-12-01T06:08:34.942Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
