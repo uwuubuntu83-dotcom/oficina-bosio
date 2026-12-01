@@ -1384,7 +1384,7 @@
   },
   "gerente": {
    "estado": "esperando",
-   "resumen": "Mandó el parte del día",
+   "resumen": "Habló con vos",
    "ultimaCorrida": null
   },
   "terrenos": {
@@ -20234,6 +20234,26 @@
  },
  "log": [
   {
+   "t": "2026-12-01T18:18:00.731Z",
+   "quien": "Gerente general",
+   "que": "respondió"
+  },
+  {
+   "t": "2026-12-01T18:18:00.731Z",
+   "quien": "Jonathan",
+   "que": "mandó una orden por Telegram"
+  },
+  {
+   "t": "2026-12-01T18:18:00.731Z",
+   "quien": "Mesa de entrada",
+   "que": "llegaron 1 mensajes de Telegram"
+  },
+  {
+   "t": "2026-12-01T18:18:00.731Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
+  {
    "t": "2026-12-01T18:15:33.059Z",
    "quien": "Estado de mis páginas",
    "que": "entregó (sin IA)"
@@ -21712,26 +21732,6 @@
    "t": "2026-11-30T00:22:33.167Z",
    "quien": "Mesa de entrada",
    "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-11-30T00:22:33.167Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-11-29T23:52:43.898Z",
-   "quien": "Aumentos de servicios",
-   "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-11-29T23:52:43.898Z",
-   "quien": "Vencimientos e impuestos",
-   "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-11-29T23:52:43.898Z",
-   "quien": "Semáforo de salud",
-   "que": "entregó (sin IA)"
   }
  ],
  "pendientes": [],
@@ -22237,7 +22237,7 @@
   "3044": "tarifas",
   "3045": "paginas"
  },
- "tgOffset": 196508532,
+ "tgOffset": 196508533,
  "hechos": {
   "parte": "2026-11-30",
   "entrenamiento": "2026-11-30",
@@ -22248,12 +22248,14 @@
  },
  "consumo": {
   "fecha": "2026-12-01",
-  "consultas": 0,
+  "consultas": 1,
   "busquedas": 0,
-  "por": {}
+  "por": {
+   "cohere": 1
+  }
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-01T18:15:33.059Z",
+ "actualizado": "2026-12-01T18:18:00.731Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
@@ -22280,7 +22282,37 @@
  "ia": {
   "fecha": "2026-12-01",
   "agotado": {},
-  "huella": "bYGgOLG154bb71e4xMYw2k9maac9xEj4gWYuAxYAmg0=sVt3"
+  "huella": "bYGgOLG154bb71e4xMYw2k9maac9xEj4gWYuAxYAmg0=sVt3",
+  "vivos": {
+   "cohere": {
+    "fecha": "2026-12-01",
+    "ids": [
+     "c4ai-aya-expanse-32b",
+     "c4ai-aya-vision-32b",
+     "command-a-03-2025",
+     "command-a-plus-05-2026",
+     "command-a-reasoning-08-2025",
+     "command-a-translate-08-2025",
+     "command-a-vision-07-2025",
+     "command-r-08-2024",
+     "command-r-plus-08-2024",
+     "command-r7b-12-2024",
+     "command-r7b-arabic-02-2025",
+     "north-mini-code-1.0",
+     "north-small-translate-1.0",
+     "parse-v5.0",
+     "tiny-aya-earth",
+     "tiny-aya-fire",
+     "tiny-aya-global",
+     "tiny-aya-water"
+    ]
+   }
+  },
+  "ultimo": {
+   "prov": "Cohere",
+   "modelo": "command-a-03-2025",
+   "t": "2026-12-01T18:18:00.731Z"
+  }
  },
  "dueno": 1237559052,
  "pendientesCant": 0
