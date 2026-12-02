@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 1507,
+   "corridas": 1508,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-01",
-   "ultimaCorrida": "2026-12-02T01:48:53.095Z",
+   "ultimaCorrida": "2026-12-02T02:18:41.038Z",
    "resumen": "💵 Dólar hoy (10:45 hs)\n• Oficial: compra $1580 · venta $1630\n• Blue: compra $1660 · venta $1680\n• Bolsa: compra $1652.3 · venta $1668.4\n• Contado con liquidación: compra $1749.3 · venta $1752.6\n• Mayorista: compra $1601",
    "informe": "data/informes/dolar/2026-12-01-1045.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1731.41,
      "tarjeta": 2119
     },
-    "ultimoChequeo": "2026-12-02T01:48:53.095Z",
+    "ultimoChequeo": "2026-12-02T02:18:41.038Z",
     "resumenFecha": "2026-12-01",
     "hist": {
      "2026-10-30": {
@@ -5917,7 +5917,7 @@
    "nivel": 1,
    "ultimaFecha": "2026-12-01",
    "ultimaCorrida": "2026-12-01T18:14:44.647Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 454 min (revisá la depuración inalámbrica) · Bot de Instagram: parado · ",
+   "resumen": "📱 Celu bot · 🔴 no responde hace 484 min (revisá la depuración inalámbrica) · Bot de Instagram: parado · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
@@ -10382,7 +10382,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 1507,
+   "corridas": 1508,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10391,7 +10391,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-02T01:48:53.095Z",
+   "ultimaCorrida": "2026-12-02T02:18:41.038Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -10401,7 +10401,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-02T01:48:53.095Z",
+    "ultimoChequeo": "2026-12-02T02:18:41.038Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-02": {
@@ -10812,16 +10812,16 @@
      },
      "2026-12-01": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       46,
-       46
+       47,
+       47
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       45,
-       46
+       46,
+       47
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       46,
-       46
+       47,
+       47
       ]
      }
     }
@@ -20477,7 +20477,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 1489,
+   "corridas": 1490,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -20486,13 +20486,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-02T01:48:53.095Z",
+   "ultimaCorrida": "2026-12-02T02:18:41.038Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-01",
-    "ultimoChequeo": "2026-12-02T01:48:53.095Z"
+    "ultimoChequeo": "2026-12-02T02:18:41.038Z"
    }
   },
   "feriados": {
@@ -20684,6 +20684,16 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-02T02:18:41.038Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-02T02:18:41.038Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-02T01:48:53.095Z",
    "quien": "Mesa de entrada",
@@ -22173,16 +22183,6 @@
    "t": "2026-11-30T10:40:37.359Z",
    "quien": "Mesa de entrada",
    "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-11-30T10:40:37.359Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-11-30T10:10:38.438Z",
-   "quien": "Jefe de obra",
-   "que": "entregó (sin IA)"
   }
  ],
  "pendientes": [],
@@ -22691,7 +22691,7 @@
  "tgOffset": 196508534,
  "hechos": {
   "parte": "2026-12-01",
-  "entrenamiento": "2026-11-30",
+  "entrenamiento": "2026-12-01",
   "buzonAvisado": "2026-10-30T13:35:53.482Z",
   "celuAvisosOficina": "2026-10-30T21:27:53.966Z",
   "linkPin": "2026-10-31T19:12:57.175Z",
@@ -22707,7 +22707,7 @@
   }
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-02T01:48:53.095Z",
+ "actualizado": "2026-12-02T02:18:41.038Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
