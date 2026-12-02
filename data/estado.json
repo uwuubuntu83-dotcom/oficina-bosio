@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 1503,
+   "corridas": 1504,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-01",
-   "ultimaCorrida": "2026-12-01T23:48:27.347Z",
+   "ultimaCorrida": "2026-12-02T00:19:00.421Z",
    "resumen": "💵 Dólar hoy (10:45 hs)\n• Oficial: compra $1580 · venta $1630\n• Blue: compra $1660 · venta $1680\n• Bolsa: compra $1652.3 · venta $1668.4\n• Contado con liquidación: compra $1749.3 · venta $1752.6\n• Mayorista: compra $1601",
    "informe": "data/informes/dolar/2026-12-01-1045.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1731.41,
      "tarjeta": 2119
     },
-    "ultimoChequeo": "2026-12-01T23:48:27.347Z",
+    "ultimoChequeo": "2026-12-02T00:19:00.421Z",
     "resumenFecha": "2026-12-01",
     "hist": {
      "2026-10-30": {
@@ -5745,7 +5745,7 @@
    "nivel": 1,
    "ultimaFecha": "2026-12-01",
    "ultimaCorrida": "2026-12-01T18:14:44.647Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 334 min (revisá la depuración inalámbrica) · Bot de Instagram: parado · ",
+   "resumen": "📱 Celu bot · 🔴 no responde hace 364 min (revisá la depuración inalámbrica) · Bot de Instagram: parado · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
@@ -6321,7 +6321,7 @@
   },
   "vencimientos": {
    "estado": "listo",
-   "corridas": 255,
+   "corridas": 256,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -6330,12 +6330,18 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-01T21:19:31.823Z",
-   "resumen": "🧾 Vencimientos e impuestos\n\n• Vencimientos ARCA diciembre 2026: fechas y montos clave (Mundo Empresarial AR)\n  https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMXVKTm85VnUxTG1DYnFzakFJWU9aVHd5VDh6WEhKbVlwbmtRa1I0eGM",
-   "informe": "data/informes/vencimientos/2026-12-01-1819.md",
+   "ultimaCorrida": "2026-12-02T00:19:00.421Z",
+   "resumen": "🧾 Vencimientos e impuestos\n\n• ARCA: todos los impuestos que vencen en diciembre de 2026 (TN)\n  https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGhYQmgzVzhyU1BULWtsdGVLZGR4bk4xUEswZW1iME9XaE95cV8zbDBCX0hfdlhnYTlMd3g",
+   "informe": "data/informes/vencimientos/2026-12-01-2119.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "arca: todos los impuestos que vencen en diciembre de 2026",
+     "la recaudación subió más de 31% en noviembre, pero quedó por debajo de la inflación",
+     "fondo de asistencia laboral: validación del id fal y presentación de diciembre",
+     "hipotecas en argentina: 25 años después del corralito, la incertidumbre persiste",
+     "arca lanza el sgi para gestionar inversiones bajo el rimi",
+     "la recaudación tributaria creció 31,4% interanual en noviembre",
      "vencimientos arca diciembre 2026: fechas y montos clave",
      "fal: arca informó cómo declarar desde diciembre de 2026 y cuándo validar el id fal",
      "«el fal no es del trabajador, es un chanchito del empleador»: las claves, los riesgos y lo",
@@ -6901,7 +6907,7 @@
      "arca modifica la emisión de facturas del monotributo social desde noviembre",
      "monotributistas con cuotas impagas: cómo consultar el saldo en arca y financiar la deuda s"
     ],
-    "ultimoChequeo": "2026-12-01T21:19:31.823Z",
+    "ultimoChequeo": "2026-12-02T00:19:00.421Z",
     "semana": [
      {
       "titulo": "Las claves de la semana: Vencen obligaciones de Precios de Transferencia",
@@ -7688,13 +7694,49 @@
       "link": "https://eldoce.tv/actualidad/2026/12/01/hay-nuevos-topes-de-ingresos-en-las-asignaciones-familiares-de-anses-cuanto-se-cobra-en-diciembre/",
       "fuente": "ElDoce.tv",
       "t": 1796159977605
+     },
+     {
+      "titulo": "ARCA: todos los impuestos que vencen en diciembre de 2026",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGhYQmgzVzhyU1BULWtsdGVLZGR4bk4xUEswZW1iME9XaE95cV8zbDBCX0hfdlhnYTlMd3gyT3pmdm80dHVZYmJua01zZUswY0ZOY1JLQjRCUHlPSVB1YUZOMldmS2NUTExtWEdmSzVwQVNSWUNXWHBvQ3NsbHBkTmZCUE9ERGZyYW0wWDZ2VXNkT25rUUhyRHFOa9IBrwFBVV95cUxNUnNCWENGQkdSWW5VOFZJRkFMcDhfc1dCaHh3RGFHaWtNMDFQYS1PRjRBME93aFJDaUtaNmVRN2ZENWNTNVFTQ2V2NFc0SUhIRGw2R0MtcW95NkNlZWQzOWtDN3ctVXdldXVaTjZ2MzVrQ3FzX1N5V2szTXdZbktic0RPemdQOFBRekM0RThfRG03WHpHME5UTU5yQkJ4dU42WWJzay0yUGlZRFVDMEY0?oc=5",
+      "fuente": "TN",
+      "t": 1796170745882
+     },
+     {
+      "titulo": "La recaudación subió más de 31% en noviembre, pero quedó por debajo de la inflación",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSkVsZmhMS2t0UzVTRFByMmIwQWVkYzhzSmZGd1FWUFc4eXpTNUFnV25QdWFlWUs5MFBoRU8xQ2UxUkEzaWdfX3o2cFRSSXMwLUpnRGdPT0ZhQU55cmZ4eWxTcnhWQ3AxZHRjeVlINV9UNVVfSmVVMDVBdHExSEIxeEhrSlZfVVdLaHYzbWkxZjZnT3BfZXI5dnVPMmxhQnp0ekhIMWp3MjhIWUN1Y2t5WWE1Q0JSZTBWSlQ1OHdFNm1jVmdEbG44bmlIQjBRX0Fi0gHQAUFVX3lxTE1KRWxmaExLa3RTNVNEUHIyYjBBZWRjOHNKZkZ3UVZQVzh5elM1QWdXblB1YWVZSzkwUGhFTzFDZTFSQTNpZ19fejZwVFJJczAtSmdEZ09PRmFBTnlyZnh5bFNyeFZDcDFkdGN5WUg1X1Q1VV9KZVUwNUF0cTFIQjF4SGtKVl9VV0todjNtaTFmNmdPcF9lcjl2dU8ybGFCenR6SEgxancyOEhZQ3Vja3lZYTVDQlJlMFZKVDU4d0U2bWNWZ0RsbjhuaUhCMFFfQWI?oc=5",
+      "fuente": "TN",
+      "t": 1796170745882
+     },
+     {
+      "titulo": "Fondo de Asistencia Laboral: validación del ID FAL y presentación de diciembre",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPR1lQblVGYWlrRmpXNDNVbHZqa1NmMFlyTlRCWEhfV2pEaGFqUldFNkFmRlZ2RWUzNnlUYXY5bkRLWEdhOTF5WTFESWY2enFXbEFCSzJQSEV4QmM2WHRRNmxrSVVOWVh4MXkyNHByb3NmNHZZdE5MNmozenhISWhMMzhGdHF3bDFFLWJDRDZpRWJPd3JEOWYtdldzZHB4djFGc0o0b1B6OENaOXhKdmEtRFN4Y0pwZGJhZnprQTRhRG5HMHdfQUpwNlNMUkR4aHBvWW1sZjhzYktYR3ZJS2Vnd2lVSG5vNnVv?oc=5",
+      "fuente": "Errepar",
+      "t": 1796170745882
+     },
+     {
+      "titulo": "Hipotecas en Argentina: 25 años después del corralito, la incertidumbre persiste",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ1FLV3JERUd5Rm5aTlZubkQ0aEtuc0psNnZSZWhQQ095aWhYMExCeWJqTkFKUnJGTmVLam1UenZqU1JWNGdNVWszS2dZLUoyTnp6dG94c0NCMkNBWTVrbkJycFpKVS0zTVlONU1LMENWc0J6R1owV21zdEluVlVBVDVhLTZSUUMyaFE3TXpqUHJLQVpNTU5reHc5OUVBR2VaN3ZYTFFVZ3NuUjg?oc=5",
+      "fuente": "Mundo Empresarial AR",
+      "t": 1796170745882
+     },
+     {
+      "titulo": "ARCA lanza el SGI para gestionar inversiones bajo el RIMI",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTVBOT25zd1VxU0VxTHZPLXFUTVJDN0FVRjVxTUNCMW1pdFlVTUtlTWJ3cl9vMVF6QTd0Qld1bE5tbUhXQ3FCVDFSYmRIYWg3SDBwUUJiN0hxZ2wwUzNDcG1zVHZFRzBoUHpDZGpMbkN5OE01UENBT3hqYllfTmNQMlQwVmROTGIxazQzc1Q3UQ?oc=5",
+      "fuente": "Mundo Empresarial AR",
+      "t": 1796170745882
+     },
+     {
+      "titulo": "La recaudación tributaria creció 31,4% interanual en noviembre",
+      "link": "https://www.eldiarioweb.com/2026/12/la-recaudacion-tributaria-crecio-314-interanual-en-noviembre/",
+      "fuente": "El Diario",
+      "t": 1796170745882
      }
     ]
    }
   },
   "tarifas": {
    "estado": "listo",
-   "corridas": 256,
+   "corridas": 257,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -7703,12 +7745,18 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-01T21:19:31.823Z",
-   "resumen": "🧾 Aumentos de servicios\n\n• Salud. En lo que va del año, los medicamentos aumentaron un 30% (La Voz del Interior)\n  https://news.google.com/rss/articles/CBMikAFBVV95cUxPa0JDdDdKSUloNE0wU2hvX2pleVJSaWtyeHdSNURVdFhranJyT1R",
-   "informe": "data/informes/tarifas/2026-12-01-1819.md",
+   "ultimaCorrida": "2026-12-02T00:19:00.421Z",
+   "resumen": "🧾 Aumentos de servicios\n\n• Por segunda vez en el año, CAPUFE elevó tarifas de peaje en las carreteras (Al Calor Político)\n  https://news.google.com/rss/articles/CBMiygFBVV95cUxOakRQanJSMGVLOEJSOGJSS1IxY3doclg1NFhRNjA4dm",
+   "informe": "data/informes/tarifas/2026-12-01-2119.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "por segunda vez en el año, capufe elevó tarifas de peaje en las carreteras",
+     "capufe cierra 2026 con aumento en casetas de autopistas; nuevas tarifas ya están vigentes",
+     "la recaudación tributaria quedó por debajo de la inflación en noviembre: cuáles son los fa",
+     "así es voro, el restaurante de álvaro salazar en mallorca, flamante tres estrellas micheli",
+     "descuentos en las boletas de luz y gas en diciembre: cuáles son los requisitos y cómo hace",
+     "precios se disparan en lima: los 5 productos que más presionaron en un solo mes",
      "salud. en lo que va del año, los medicamentos aumentaron un 30%",
      "si vas a viajar en carretera, lleva más dinero porque subieron las casetas en 43 tramos ca",
      "córdoba: nueve de cada 10 hogares financiaron la compra de alimentos - el periódico",
@@ -8302,52 +8350,10 @@
      "sueldo de albañiles en noviembre 2026: cuánto cobran por hora según la categoría",
      "malestar en la medicina y la salud",
      "aumento salarial en las higueras",
-     "una huelga nacional movilizó a miles de personas en francia por reclamos salariales",
-     "el tráfico aéreo alcanzó un récord en octubre y córdoba sumó más vuelos internacionales",
-     "ate córdoba reclamó frente a la sede del gobierno provincial por su participación en la pa",
-     "economía argentina cerca de la recesión técnica tras aumento de la inflación y retroceso e",
-     "llenar el changuito ya cuesta más de $1.000.000 en nueve provincias",
-     "senamhi registra temperaturas superiores a 30°c en lima: carabayllo lidera y jesús maría a",
-     "salió el balance del sistema de flagrancia en córdoba: 4.448 detenidos en seis meses"
+     "una huelga nacional movilizó a miles de personas en francia por reclamos salariales"
     ],
-    "ultimoChequeo": "2026-12-01T21:19:31.823Z",
+    "ultimoChequeo": "2026-12-02T00:19:00.421Z",
     "semana": [
-     {
-      "titulo": "El EMAE confirmó la caída de la actividad y crece la discusión por el costo de feriados",
-      "link": "https://www.iprofesional.com/economia/469965-recesion-tecnica-economia-argentina-cuanto-pierde-feriados-largos-noviembre-2026",
-      "fuente": "iProfesional",
-      "t": 1795606757744
-     },
-     {
-      "titulo": "¡Hasta 12 horas sin agua! Sedapal confirma corte este jueves 26 de noviembre en 6 distritos de Lima: revisa AQUÍ si tu vivienda será afectada",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMjhYT0s0RVptRUFPd1h1TWMtS2ljV2NuREFNMmlhcl9ka3hCRS1LX2JLR0E0VEtWQkc1ZG1JcE1LUm8tR3RReW1yZndpdWFEUFczcUVGWnRoUEdPc3RQRmI5UnFOUExadHBEYUtZenJzandBZVpJbUVQVWExWDVLYTdjSXJwa2haaXA0bTBNZ3pvTVBwTE1KRDhtMXZuek5RN3pNQmtseVF6bDE3X2lDNlZBNEk5ZUJNUnlLVjRaS1pfZ1JZVWVVY0s4RVNjYnltMVk3S191akRUNlNOSlRXNHRpREU5c1ctOFpQbTRqV3JTVzZyb2hQZ1VRSHFaZXppQUp0T1c0eFJLUER1VFFhY3BpWDRNd9IBlgJBVV95cUxOMjhYT0s0RVptRUFPd1h1TWMtS2ljV2NuREFNMmlhcl9ka3hCRS1LX2JLR0E0VEtWQkc1ZG1JcE1LUm8tR3RReW1yZndpdWFEUFczcUVGWnRoUEdPc3RQRmI5UnFOUExadHBEYUtZenJzandBZVpJbUVQVWExWDVLYTdjSXJwa2haaXA0bTBNZ3pvTVBwTE1KRDhtMXZuek5RN3pNQmtseVF6bDE3X2lDNlZBNEk5ZUJNUnlLVjRaS1pfZ1JZVWVVY0s4RVNjYnltMVk3S191akRUNlNOSlRXNHRpREU5c1ctOFpQbTRqV3JTVzZyb2hQZ1VRSHFaZXppQUp0T1c0eFJLUER1VFFhY3BpWDRNdw?oc=5",
-      "fuente": "La República",
-      "t": 1795617743988
-     },
-     {
-      "titulo": "Aumentos en las prepagas: en qué se basó el fallo de la Corte Suprema y qué pasa con las próximas cuotas",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT1JoYkdaYjljekhSZE9PZ254Y2EzX2VxYjFUVXVaOVpZNm82OFh5VDNuWWVOQ3N4QVRVMmpnVC16NEVaajU5MGVZWS1DRVBTbUhaaUhoU2ZCR2dzWTR4X1p3OVlwaXhwWm1qN1JWLVJiTkZvWXpPQXVmc1ZzWnZ4VmczVURnZTRpLWxPVnhfNlNCQ1BkZkJfMnRjNUh6VWV0U1pLNVB3bkIwVV9qSnVuUElheW5tYXVmUDZ6WG5ONXp3NDRycDlQMkdOaVo?oc=5",
-      "fuente": "el1.com.ar",
-      "t": 1795617743988
-     },
-     {
-      "titulo": "Prepagas: el 67% de los afiliados pide límites a los aumentos de las cuotas",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUFE1d1pJeW1UNzNlT18wV1BUSmZZNWYzRE9BT1hnVTNRQ3U4VUJrUF9RSGdrNjlvVGZzRnYzQWF6SlNyUGRLQjdFMno1NElKVi0xS0VFalJYQW81RGdPMWZZbjRtWEtfaThxT1pOX1VSYUtyQ2pEaUhxRm4xTkJfa2UxcXB2b2dTU3BOLThJd3liM004V2hGdWhoTGNaVHNDRy1XY1pjZWN5Qm9xV2Eya3F3cjlYd9IBuwFBVV95cUxPcFpuZHVjQjJYb3JHMkVhVTRENVZzZWxlZUNOWmdvQVZHendISnRGNXFxVFQ0MDlEdVNEVTBWOGstdVoyNzk0T1dXWkpDbGxZdHp5YVplRUtTN0FsMzVTWU05c3lNdFR2SllERk9IZVEzR1pIbXR4czRPQnk5eWpWdDZoVWNyODJEYVFWVU5hcUpmVnhwNUVUdDE4WjF5OElLbVlyWHhfN0NVUWhyMEQ4N2ZfanVza0w1Sl9V?oc=5",
-      "fuente": "iProfesional",
-      "t": 1795617743988
-     },
-     {
-      "titulo": "ANSES no atenderá al público este viernes 27 de noviembre por el Día del Trabajador Previsional",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVDRXZGl1eWd2ZVFpN1pBMm5nTkpNeXNxN3J3bFJnS3lvRkVyemhKdE9fNkptX2MyemZUWnB1Q0tPVk9zd0ZJSXVQX3NCajBDRGQ1dXgzTG5DU05LRmFLa0NBc29EeHJEOEkzWDExYXRNRTBzWmgzaFcwMGZ4SU9MYTNGQVpheHkzSkVjWDdIN0NmYkJ1WXo3YVd3T0UzWU9EZF9fenl6MmtpWUFVUVdEY1hldWRWMkVObk5uZTV1V1NvRkJyTThNZTFFdTE2VVowa2YxRVpVYUVSeEc3U1JRb2xtNUpjUlNxeDFZ?oc=5",
-      "fuente": "Cba24n",
-      "t": 1795617743988
-     },
-     {
-      "titulo": "Calor en Córdoba: la máxima llegará a 29° este miércoles antes de un cambio en el tiempo",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUm1JX2l1TzhsVHdKYWlYN2s3LWZJck9GZEhDXzM2c3dFZWkxWG1vOFdjcHBEdkZoRkxVRmY0OExJa1hqWmJxWU4xX2lvTkF5bmpfdTd5MmVvSERCWERKcmdZdWI3MHhmemJ1Z3ZibmMza19zdDBaNUdSNTdLSlNoMHcxeS1ZTWpxOHFmMTExajZDd1V2Qmhib01sRU5rMHFrczJWT1RxcG1pQ3VlS3gxV1R0QW9jTnp6bExtNTMyR3YyQzB4TXlLY2V3?oc=5",
-      "fuente": "Perfil",
-      "t": 1795617743988
-     },
      {
       "titulo": "Una joven artista del CEIP Doctor Juan Espino Sánchez pone imagen a la Navidad de Ingenio",
       "link": "https://ingenio.es/una-joven-artista-del-ceip-doctor-juan-espino-sanchez-pone-imagen-a-la-navidad-de-ingenio/",
@@ -10111,6 +10117,42 @@
       "link": "https://www.pagina12.com.ar/2026/12/01/el-gobierno-autorizo-nuevos-incrementos-en-las-boletas-de-luz-y-gas-este-mes/",
       "fuente": "Página|12",
       "t": 1796159980221
+     },
+     {
+      "titulo": "Por segunda vez en el año, CAPUFE elevó tarifas de peaje en las carreteras",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOakRQanJSMGVLOEJSOGJSS1IxY3doclg1NFhRNjA4dm9PQjd5eVExdU0weW5iNG90R010NnRNaTRCVWtaR1l0S0JhWF9EUDFFMS1GZi15Yzl0R2hVd2tJY2FFY0dpLTRHdFdDYkRuZVBUd1Q2SDdIcmgxcE5PYlRwbm5pLWRTaVVGR3MybFhycXhwd0VYWDg4WTFLeXpjbnlaX3Z1MEJIVXZkYWZweHFXUU5SLVc1SExtS19qQXc4V3ctdnBBMGx6VU5B?oc=5",
+      "fuente": "Al Calor Político",
+      "t": 1796170748225
+     },
+     {
+      "titulo": "Capufe cierra 2026 con aumento en casetas de autopistas; nuevas tarifas ya están vigentes",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdHhQVm05c1ZJd2xTUUhOcXNhaEZIUHR5MnUtVjhuRUFRWmduU0pIMFRqVlI4WGw0OU5GT00zR1ZlNjc5eFdCeVprS2hfaklYRmkyeFhxdUNSZFFKb0hOTXRTbWIxaEI0RkhCX1EtbHNIOE1kZmFTRW5QRExtNFd0N3IyV3NmNFRja0p2V1N0Nk1PcXJRUWl2LXM5emdYUDdHbkd0ak52S2RtZXU0MlV0ZzE2UUg?oc=5",
+      "fuente": "Ahora Tabasco Noticias",
+      "t": 1796170748225
+     },
+     {
+      "titulo": "La recaudación tributaria quedó por debajo de la inflación en noviembre: cuáles son los factores que explican la baja",
+      "link": "https://www.infobae.com/economia/2026/12/01/la-recaudacion-tributaria-quedo-por-debajo-de-la-inflacion-en-noviembre-cuales-son-los-factores-que-explican-la-baja/",
+      "fuente": "Infobae",
+      "t": 1796170748225
+     },
+     {
+      "titulo": "Así es Voro, el restaurante de Álvaro Salazar en Mallorca, flamante tres estrellas Michelin de España",
+      "link": "https://www.vanitatis.elconfidencial.com/estilo/ocio/2026-12-01/nuevos-restaurantes-tres-estrellas-michelin-2027-espana_4476775/",
+      "fuente": "Vanitatis",
+      "t": 1796170748225
+     },
+     {
+      "titulo": "Descuentos en las boletas de luz y gas en diciembre: cuáles son los requisitos y cómo hacer el trámite",
+      "link": "https://www.lavoz.com.ar/servicios/descuentos-boletas-luz-gas-diciembre-requisitos-hacer-tramite_0_oSuKvXGyqs.html",
+      "fuente": "La Voz del Interior",
+      "t": 1796170748225
+     },
+     {
+      "titulo": "Precios se disparan en Lima: los 5 productos que más presionaron en un solo mes",
+      "link": "https://gestion.pe/economia/precios-se-disparan-en-lima-los-5-productos-que-mas-presionaron-en-un-solo-mes-noticia/",
+      "fuente": "Gestión",
+      "t": 1796170748225
      }
     ]
    }
@@ -10168,7 +10210,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 1503,
+   "corridas": 1504,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10177,7 +10219,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-01T23:48:27.347Z",
+   "ultimaCorrida": "2026-12-02T00:19:00.421Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -10187,7 +10229,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-01T23:48:27.347Z",
+    "ultimoChequeo": "2026-12-02T00:19:00.421Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-02": {
@@ -10598,16 +10640,16 @@
      },
      "2026-12-01": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       42,
-       42
+       43,
+       43
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       41,
-       42
+       42,
+       43
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       42,
-       42
+       43,
+       43
       ]
      }
     }
@@ -10615,7 +10657,7 @@
   },
   "salud_oficina": {
    "estado": "listo",
-   "corridas": 34,
+   "corridas": 35,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10623,18 +10665,18 @@
    "likes": 0,
    "dislikes": 0,
    "nivel": 1,
-   "ultimaFecha": "2026-11-30",
-   "ultimaCorrida": "2026-12-01T00:08:40.934Z",
-   "resumen": "🛠️ Salud de la oficina · 2026-11-30\nBots: 60 · trabajaron hoy: 11\n⏸ En pausa: Clima para la obra, Celular bot (Instagram). Para reactivar: «activar ID».\n📱 Celular bot (Instagram): última señal 30/11/2026, 06:52:25 (por",
-   "informe": "data/informes/salud_oficina/2026-11-30-2108.md",
+   "ultimaFecha": "2026-12-01",
+   "ultimaCorrida": "2026-12-02T00:19:00.421Z",
+   "resumen": "🛠️ Salud de la oficina · 2026-12-01\nBots: 60 · trabajaron hoy: 7\n⏸ En pausa: Clima para la obra, Celular bot (Instagram). Para reactivar: «activar ID».\n📱 Celular bot (Instagram): última señal 1/12/2026, 03:14:44 (por e",
+   "informe": "data/informes/salud_oficina/2026-12-01-2119.md",
    "pausado": false,
    "memoria": {
-    "ultimoChequeo": "2026-12-01T00:08:40.934Z"
+    "ultimoChequeo": "2026-12-02T00:19:00.421Z"
    }
   },
   "precio_mmo": {
    "estado": "listo",
-   "corridas": 254,
+   "corridas": 255,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10643,12 +10685,14 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-01T21:19:31.823Z",
-   "resumen": "🧱 Valor m² del Colegio de MMO\n\n• El índice de construcción en Oliva sube 4,08% en noviembre y la cuota de Reconstruir queda en $74.645,82 (eldiariodeoliva.com)\n  https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXV3",
-   "informe": "data/informes/precio_mmo/2026-12-01-1819.md",
+   "ultimaCorrida": "2026-12-02T00:19:00.421Z",
+   "resumen": "🧱 Valor m² del Colegio de MMO\n\n• Mauro Lunardi: “El metro cuadrado no es un commodity y el ladrillo sigue siendo el gran refugio” (InfoNegocios)\n  https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUTAxa3ZKaDBpOUY1bkN",
+   "informe": "data/informes/precio_mmo/2026-12-01-2119.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "mauro lunardi: “el metro cuadrado no es un commodity y el ladrillo sigue siendo el gran re",
+     "construir es cada vez más caro: $2,5 millones el metro cuadrado",
      "el índice de construcción en oliva sube 4,08% en noviembre y la cuota de reconstruir queda",
      "el mapa inmobiliario de córdoba: cuánto cuesta el metro cuadrado y dónde conviene invertir",
      "valores matrícula y habilitación 2027 + beneficio por pago anticipado",
@@ -10764,7 +10808,7 @@
      "construir en córdoba cuesta más de un millón de pesos por metro cuadrado",
      "el costo de construir se desacelera en córdoba: aumentó un 1,2% en septiembre y el metro c"
     ],
-    "ultimoChequeo": "2026-12-01T21:19:31.823Z",
+    "ultimoChequeo": "2026-12-02T00:19:00.421Z",
     "semana": [
      {
       "titulo": "La falta de mano de obra duplica el precio del metro cuadrado de las viviendas en Sevilla",
@@ -10831,6 +10875,18 @@
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXV3WDFQVW5zMDQ4Q1VTNzI3MGRjQVpqdy1RbkRaWWJ1ZGRxVjYxeU9oeVlmMkpvQU9vYXhxZmZpaUJxSVRuNVlrYk9UQ0JKVDJOYVpkVE1tcDgxZTVYZ2dpWFVlZEJSdzZZTVlhbVpBRUxhUFB0dEZaVXBuYTdsV09MX2IyaHR5WVVxbklRZVN3V19XNl9ESmwyWXJJNlBZQnBOZ1RaMHYxQ1lnN25jdXNsT2NhQnJWMjhvZzhFNllqalk0dmNnTnJrRFQxekxTMnBQWkNkRzc1U1o1SUIw?oc=5",
       "fuente": "eldiariodeoliva.com",
       "t": 1796159976240
+     },
+     {
+      "titulo": "Mauro Lunardi: “El metro cuadrado no es un commodity y el ladrillo sigue siendo el gran refugio”",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUTAxa3ZKaDBpOUY1bkNoTkhSd1RzQkxGdlFEdmxfT3Bwa3otUzgwbTVwV0d3TkJrQ1kzeDhRaDYwTW0zQTlUVGsxMG9LWWUtd3BuZm1HQ3RsUFg2eEJna05YVFJieXNGVTRrektPQ2N3ZHcxRDdvSUNoS2Q2OHVYTExaTjhQUURrQnJCZ0NLSWw3YzB5QWJOZU5Nc0dHX2tlbDF1dElEOEZwdE5TaGtsQmNKLXppVV9ZY3dWZm5DbkNSS2hrQm5yRHFHczg3YVZhUUHSAdIBQVVfeXFMTlEwMWt2SmgwaTlGNW5DaE5IUndUc0JMRnZRRHZsX09wcGt6LVM4MG01cFdHd05Ca0NZM3g4UWg2ME1tM0E5VFRrMTBvS1llLXdwbmZtR0N0bFBYNnhCZ2tOWFRSYnlzRlU0a3pLT0Njd2R3MUQ3b0lDaEtkNjh1WExMWk44UFFEa0JyQmdDS0lsN2MweUFiTmVOTXNHR19rZWwxdXRJRDhGcHROU2hrbEJjSi16aVVfWWN3VmZuQ25DUktoa0JuckRxR3M4N2FWYVFB?oc=5",
+      "fuente": "InfoNegocios",
+      "t": 1796170744574
+     },
+     {
+      "titulo": "Construir es cada vez más caro: $2,5 millones el metro cuadrado",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb1UxU0NlbHBLRGh0V3VjMXdNWjVRWWoxZFU2Mk1nQTdQNzhhRzE0ellpcmlWRWtaTWxvd2gtZkVKNEdKTTU0UmRCTER2VjBaeUU3ZWhDdlRRUW93QXNQRGNRVFhYSjNEa3NPMHp1MHc4V2xwS0kzN3dOYl9rNnFIa1FPY3hYUV96WjRaTEJsOTgtcFR2bjM4d1NXWnEwaXgxN2o3SXZ6aHN5cjJQZG9LUDRXT3RlaHM5MDhmYUZOQdIBxAFBVV95cUxOeWNFMFRLN3VhT1I3YWRtdmFTZW9OSXdvTG5wd1ZEdDg3TjZHNmVOcVM4aVlOVE83UFJLVnFSYjRQRXF0QTZPWklGZHVyemFGNWpLYTRBdnZrWjVycUUyNzBtb01nNUxXejVPTmgyS3otWENoQnhHVEhyNl9lRDdkd2tXeng3d055eVZlcUJieFZ5WExWUEZqTmJrendBT1lTYUtFcUlJa2Q2cEpiemFDd3pHNi01NlJ3eGRZeFJkdHVhdzBh?oc=5",
+      "fuente": "informeconstruccion.com",
+      "t": 1796170744574
      }
     ]
    }
@@ -20080,7 +20136,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 1485,
+   "corridas": 1486,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -20089,13 +20145,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-01T23:48:27.347Z",
+   "ultimaCorrida": "2026-12-02T00:19:00.421Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-01",
-    "ultimoChequeo": "2026-12-01T23:48:27.347Z"
+    "ultimoChequeo": "2026-12-02T00:19:00.421Z"
    }
   },
   "feriados": {
@@ -20287,6 +20343,36 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-02T00:19:00.421Z",
+   "quien": "Monitor de salud",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-12-02T00:19:00.421Z",
+   "quien": "Aumentos de servicios",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-12-02T00:19:00.421Z",
+   "quien": "Vencimientos e impuestos",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-12-02T00:19:00.421Z",
+   "quien": "Valor m² del Colegio de MMO",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-12-02T00:19:00.421Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-02T00:19:00.421Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-01T23:48:27.347Z",
    "quien": "Seguimiento de ejercicio",
@@ -21756,44 +21842,10 @@
    "t": "2026-11-30T09:10:52.190Z",
    "quien": "Aumentos de servicios",
    "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-11-30T09:10:52.190Z",
-   "quien": "Vencimientos e impuestos",
-   "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-11-30T09:10:52.190Z",
-   "quien": "Vencimientos e impuestos",
-   "que": "no pude leer «ingresos brutos Córdoba vencimiento»: respondió 429"
-  },
-  {
-   "t": "2026-11-30T09:10:52.190Z",
-   "quien": "Vencimientos e impuestos",
-   "que": "no pude leer «vencimientos ARCA»: respondió 429"
-  },
-  {
-   "t": "2026-11-30T09:10:52.190Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-11-30T09:10:52.190Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-11-30T08:40:41.024Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
   }
  ],
  "pendientes": [],
  "mensajes": {
-  "2432": "noticias_tec",
-  "2433": "dolar",
-  "2434": "vencimientos",
-  "2435": "tarifas",
   "2436": "licitaciones",
   "2437": "mundo_economia",
   "2438": "mundo_economia",
@@ -22289,7 +22341,11 @@
   "3069": "mundo_tecnologia",
   "3070": "mundo_salud",
   "3071": "mundo_salud",
-  "3072": "ejercicio"
+  "3072": "ejercicio",
+  "3073": "precio_mmo",
+  "3074": "vencimientos",
+  "3075": "tarifas",
+  "3076": "salud_oficina"
  },
  "tgOffset": 196508534,
  "hechos": {
@@ -22310,7 +22366,7 @@
   }
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-01T23:48:27.347Z",
+ "actualizado": "2026-12-02T00:19:00.421Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
