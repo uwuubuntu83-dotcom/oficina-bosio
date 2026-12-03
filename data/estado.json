@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 1555,
+   "corridas": 1556,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-02",
-   "ultimaCorrida": "2026-12-03T01:56:39.006Z",
+   "ultimaCorrida": "2026-12-03T02:26:56.879Z",
    "resumen": "💵 Dólar hoy (10:58 hs)\n• Oficial: compra $1590 · venta $1640\n• Blue: compra $1645 · venta $1665\n• Bolsa: compra $1652.3 · venta $1659.7\n• Contado con liquidación: compra $1745.4 · venta $1747.1\n• Mayorista: compra $1608",
    "informe": "data/informes/dolar/2026-12-02-1058.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1737.89,
      "tarjeta": 2132
     },
-    "ultimoChequeo": "2026-12-03T01:56:39.006Z",
+    "ultimoChequeo": "2026-12-03T02:26:56.879Z",
     "resumenFecha": "2026-12-02",
     "hist": {
      "2026-10-30": {
@@ -5925,7 +5925,7 @@
    "modelo": "Google Gemini · gemini-3.6-flash"
   },
   "celular_bot": {
-   "estado": "sin señal",
+   "estado": "falló",
    "corridas": 1,
    "fallas": 0,
    "fallasSeguidas": 0,
@@ -5941,13 +5941,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-02",
-   "ultimaCorrida": "2026-12-02T22:34:44.517Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 202 min (revisá la depuración inalámbrica) · Bot de Instagram: parado · ",
+   "ultimaCorrida": "2026-12-03T02:24:24.960Z",
+   "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: parado · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
     "celu": {
-     "t": 1796250884517,
+     "t": 1796264664960,
      "redes_hoy": {
       "publicaciones": 0,
       "historias": 0,
@@ -10487,7 +10487,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 1555,
+   "corridas": 1556,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10496,7 +10496,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-03T01:56:39.006Z",
+   "ultimaCorrida": "2026-12-03T02:26:56.879Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -10506,7 +10506,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-03T01:56:39.006Z",
+    "ultimoChequeo": "2026-12-03T02:26:56.879Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-03": {
@@ -10917,16 +10917,16 @@
      },
      "2026-12-02": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       46,
-       46
+       47,
+       47
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       46,
-       46
+       47,
+       47
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       46,
-       46
+       47,
+       47
       ]
      }
     }
@@ -20567,7 +20567,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 1537,
+   "corridas": 1538,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -20576,13 +20576,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-03T01:56:39.006Z",
+   "ultimaCorrida": "2026-12-03T02:26:56.879Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-02",
-    "ultimoChequeo": "2026-12-03T01:56:39.006Z"
+    "ultimoChequeo": "2026-12-03T02:26:56.879Z"
    }
   },
   "feriados": {
@@ -20774,6 +20774,16 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-03T02:26:56.879Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-03T02:26:56.879Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-03T01:56:39.006Z",
    "quien": "Mesa de entrada",
@@ -22263,16 +22273,6 @@
    "t": "2026-12-01T16:46:21.851Z",
    "quien": "Mundo: tecnología",
    "que": "no pude leer «China tecnología»: respondió 429"
-  },
-  {
-   "t": "2026-12-01T16:46:21.851Z",
-   "quien": "Argentina: economía y obra pública",
-   "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-01T16:46:21.851Z",
-   "quien": "Noticias de Villa María",
-   "que": "entregó (sin IA)"
   }
  ],
  "pendientes": [],
@@ -22781,7 +22781,7 @@
  "tgOffset": 196508534,
  "hechos": {
   "parte": "2026-12-02",
-  "entrenamiento": "2026-12-01",
+  "entrenamiento": "2026-12-02",
   "buzonAvisado": "2026-10-30T13:35:53.482Z",
   "celuAvisosOficina": "2026-10-30T21:27:53.966Z",
   "linkPin": "2026-10-31T19:12:57.175Z",
@@ -22794,7 +22794,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-03T01:56:39.006Z",
+ "actualizado": "2026-12-03T02:26:56.879Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
