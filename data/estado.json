@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 1595,
+   "corridas": 1596,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-03",
-   "ultimaCorrida": "2026-12-03T21:50:57.833Z",
+   "ultimaCorrida": "2026-12-03T22:20:28.781Z",
    "resumen": "💵 Dólar hoy (10:51 hs)\n• Oficial: compra $1590 · venta $1640\n• Blue: compra $1650 · venta $1670\n• Bolsa: compra $1651.7 · venta $1659.5\n• Contado con liquidación: compra $1747.4 · venta $1750.7\n• Mayorista: compra $1606",
    "informe": "data/informes/dolar/2026-12-03-1051.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1753.16,
      "tarjeta": 2132
     },
-    "ultimoChequeo": "2026-12-03T21:50:57.833Z",
+    "ultimoChequeo": "2026-12-03T22:20:28.781Z",
     "resumenFecha": "2026-12-03",
     "hist": {
      "2026-10-30": {
@@ -6229,7 +6229,7 @@
    "modelo": "Google Gemini · gemini-3.6-flash"
   },
   "celular_bot": {
-   "estado": "falló",
+   "estado": "listo",
    "corridas": 1,
    "fallas": 0,
    "fallasSeguidas": 0,
@@ -6245,22 +6245,33 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-03",
-   "ultimaCorrida": "2026-12-03T21:49:22.013Z",
-   "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: parado · ",
+   "ultimaCorrida": "2026-12-03T22:20:25.080Z",
+   "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: trabajando · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
     "celu": {
-     "t": 1796334562013,
+     "t": 1796336425080,
      "redes_hoy": {
-      "publicaciones": 0,
+      "publicaciones": 1,
       "historias": 0,
       "reels": 0,
       "seguidos": 0,
-      "gringo": 0,
+      "gringo": 2,
       "errores": 0,
       "reinicios": 0,
-      "ultimas": []
+      "ultimas": [
+       "19:12 LOTE: «COMPRA Y VENTA VILLA MARIA» usa el formulario «¿Qué vendes?»: por ahora lo salteo; pruebo otro grupo",
+       "19:13 LOTE: salí de Facebook al volver: lo abro de nuevo",
+       "19:13 LOTE: busqué «Córdoba vende todo para todos» y entré al grupo",
+       "19:14 LOTE: galería: 7 fotos a la vista, selección múltiple activada",
+       "19:14 LOTE: fotos marcadas: 7",
+       "19:15 LOTE: ✔ Lote publicado en «Córdoba vende todo para todos»",
+       "19:16 LOTE: Facebook vuelve a quedar en la Página",
+       "19:17 LOTE capturas: subidas 22 a GitHub (capturas/20261203_1916)",
+       "19:17 ✔ Gringo: dejé de seguir a @emoticones_escobar (aprobada por vos)",
+       "19:19 ✔ Gringo: dejé de seguir a @lautarobelart (aprobada por vos)"
+      ]
      }
     },
     "avisoSinSenal": "2026-12-03T04:48:42.716Z",
@@ -6736,14 +6747,25 @@
       "ultimas": []
      },
      "2026-12-03": {
-      "publicaciones": 0,
+      "publicaciones": 1,
       "historias": 0,
       "reels": 0,
       "seguidos": 0,
-      "gringo": 0,
+      "gringo": 2,
       "errores": 0,
       "reinicios": 0,
-      "ultimas": []
+      "ultimas": [
+       "19:12 LOTE: «COMPRA Y VENTA VILLA MARIA» usa el formulario «¿Qué vendes?»: por ahora lo salteo; pruebo otro grupo",
+       "19:13 LOTE: salí de Facebook al volver: lo abro de nuevo",
+       "19:13 LOTE: busqué «Córdoba vende todo para todos» y entré al grupo",
+       "19:14 LOTE: galería: 7 fotos a la vista, selección múltiple activada",
+       "19:14 LOTE: fotos marcadas: 7",
+       "19:15 LOTE: ✔ Lote publicado en «Córdoba vende todo para todos»",
+       "19:16 LOTE: Facebook vuelve a quedar en la Página",
+       "19:17 LOTE capturas: subidas 22 a GitHub (capturas/20261203_1916)",
+       "19:17 ✔ Gringo: dejé de seguir a @emoticones_escobar (aprobada por vos)",
+       "19:19 ✔ Gringo: dejé de seguir a @lautarobelart (aprobada por vos)"
+      ]
      }
     }
    },
@@ -10785,7 +10807,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 1595,
+   "corridas": 1596,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10794,7 +10816,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-03T21:50:57.833Z",
+   "ultimaCorrida": "2026-12-03T22:20:28.781Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -10804,7 +10826,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-03T21:50:57.833Z",
+    "ultimoChequeo": "2026-12-03T22:20:28.781Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-04": {
@@ -11215,16 +11237,16 @@
      },
      "2026-12-03": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       38,
-       38
+       39,
+       39
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       38,
-       38
+       39,
+       39
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       38,
-       38
+       39,
+       39
       ]
      }
     }
@@ -21263,7 +21285,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 1577,
+   "corridas": 1578,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21272,13 +21294,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-03T21:50:57.833Z",
+   "ultimaCorrida": "2026-12-03T22:20:28.781Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-03",
-    "ultimoChequeo": "2026-12-03T21:50:57.833Z"
+    "ultimoChequeo": "2026-12-03T22:20:28.781Z"
    }
   },
   "feriados": {
@@ -21450,7 +21472,7 @@
    "memoria": {}
   },
   "lote_fb": {
-   "estado": "sin señal",
+   "estado": "listo",
    "corridas": 0,
    "fallas": 0,
    "fallasSeguidas": 0,
@@ -21459,9 +21481,9 @@
    "likes": 0,
    "dislikes": 0,
    "nivel": 1,
-   "ultimaFecha": "2026-11-27",
-   "ultimaCorrida": "2026-11-28T00:03:00.000Z",
-   "resumen": "Publicando · hoy: 2 · error 21:03: no pude abrir el menú de Facebook · grupos: Clasificados Villa Nueva, TRATO HECHO VILLA NUEVA 1, TECNOVN, Villa Maria y Toda la Zona Compra y Vende, TRATO HECHO 2.0 Villa Maria",
+   "ultimaFecha": "2026-12-03",
+   "ultimaCorrida": "2026-12-03T22:15:00.000Z",
+   "resumen": "Publicando · hoy: 1 · publicado en «Córdoba vende todo para todos» 19:15 · grupos: Trato Hecho Villa Maria 1, TRATO HECHO VILLA NUEVA, TRATO HECHO VILLA MARIA 3, Clasificados Villa Nueva",
    "informe": null,
    "pausado": false,
    "memoria": {
@@ -21470,6 +21492,16 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-03T22:20:28.781Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-03T22:20:28.781Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-03T21:50:57.833Z",
    "quien": "Mundo: tecnología",
@@ -22959,16 +22991,6 @@
    "t": "2026-12-02T12:28:41.637Z",
    "quien": "Vencimientos e impuestos",
    "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-02T12:28:41.637Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-12-02T12:28:41.637Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
   }
  ],
  "pendientes": [],
@@ -23490,7 +23512,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-03T21:50:57.833Z",
+ "actualizado": "2026-12-03T22:20:28.781Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
