@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 1557,
+   "corridas": 1558,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,31 +12,31 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-02",
-   "ultimaCorrida": "2026-12-03T02:56:51.038Z",
+   "ultimaCorrida": "2026-12-03T03:26:38.043Z",
    "resumen": "💵 Dólar hoy (10:58 hs)\n• Oficial: compra $1590 · venta $1640\n• Blue: compra $1645 · venta $1665\n• Bolsa: compra $1652.3 · venta $1659.7\n• Contado con liquidación: compra $1745.4 · venta $1747.1\n• Mayorista: compra $1608",
    "informe": "data/informes/dolar/2026-12-02-1058.md",
    "pausado": false,
    "memoria": {
     "dolarBase": {
      "oficial": 1640,
-     "blue": 1665,
-     "bolsa": 1659.7,
-     "contadoconliqui": 1747.1,
-     "mayorista": 1617,
-     "cripto": 1737.89,
+     "blue": 1670,
+     "bolsa": 1659.5,
+     "contadoconliqui": 1750.7,
+     "mayorista": 1615,
+     "cripto": 1744.02,
      "tarjeta": 2132
     },
-    "dolarFecha": "2026-12-02",
+    "dolarFecha": "2026-12-03",
     "dolar": {
      "oficial": 1640,
-     "blue": 1665,
-     "bolsa": 1659.7,
-     "contadoconliqui": 1747.1,
-     "mayorista": 1617,
-     "cripto": 1737.89,
+     "blue": 1670,
+     "bolsa": 1659.5,
+     "contadoconliqui": 1750.7,
+     "mayorista": 1615,
+     "cripto": 1744.02,
      "tarjeta": 2132
     },
-    "ultimoChequeo": "2026-12-03T02:56:51.038Z",
+    "ultimoChequeo": "2026-12-03T03:26:38.043Z",
     "resumenFecha": "2026-12-02",
     "hist": {
      "2026-10-30": {
@@ -337,6 +337,15 @@
       "tarjeta": 2132
      },
      "2026-12-02": {
+      "oficial": 1640,
+      "blue": 1670,
+      "bolsa": 1659.5,
+      "contadoconliqui": 1750.7,
+      "mayorista": 1615,
+      "cripto": 1744.02,
+      "tarjeta": 2132
+     },
+     "2026-12-03": {
       "oficial": 1640,
       "blue": 1670,
       "bolsa": 1659.5,
@@ -6010,14 +6019,14 @@
    "likes": 0,
    "dislikes": 0,
    "nivel": 1,
-   "ultimaFecha": "2026-12-02",
-   "ultimaCorrida": "2026-12-03T02:55:22.190Z",
+   "ultimaFecha": "2026-12-03",
+   "ultimaCorrida": "2026-12-03T03:26:05.854Z",
    "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: parado · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
     "celu": {
-     "t": 1796266522190,
+     "t": 1796268365854,
      "redes_hoy": {
       "publicaciones": 0,
       "historias": 0,
@@ -6500,6 +6509,16 @@
       "errores": 0,
       "reinicios": 0,
       "ultimas": []
+     },
+     "2026-12-03": {
+      "publicaciones": 0,
+      "historias": 0,
+      "reels": 0,
+      "seguidos": 0,
+      "gringo": 0,
+      "errores": 0,
+      "reinicios": 0,
+      "ultimas": []
      }
     }
    },
@@ -6598,7 +6617,7 @@
   },
   "vencimientos": {
    "estado": "listo",
-   "corridas": 264,
+   "corridas": 265,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -6607,12 +6626,14 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-03T00:27:00.511Z",
-   "resumen": "🧾 Vencimientos e impuestos\n\n• Córdoba anticipa baja de impuestos para 2027: reduce Ingresos Brutos y exime al agro (iProfesional)\n  https://www.iprofesional.com/impuestos/470847-reforma-impositiva-cordoba-reduce-ingreso",
-   "informe": "data/informes/vencimientos/2026-12-02-2127.md",
+   "ultimaCorrida": "2026-12-03T03:26:38.043Z",
+   "resumen": "🧾 Vencimientos e impuestos\n\n• ASIP extendió hasta fin de año el plazo para regularizar deudas de Ingresos Brutos y amplió los beneficios para Sellos (Patagonia Nexo)\n  https://patagonianexo.com.ar/contenido/11381/asip-e",
+   "informe": "data/informes/vencimientos/2026-12-03-0026.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "asip extendió hasta fin de año el plazo para regularizar deudas de ingresos brutos y ampli",
+     "farías solicitó el fin de embargos e inicio de moratoria para pymes",
      "córdoba anticipa baja de impuestos para 2027: reduce ingresos brutos y exime al agro",
      "pedro alfonso reveló que paula chaves lo obliga a hacer pis sentado",
      "fal: el id fal se podrá validar desde el 14 de diciembre y las declaraciones de diciembre ",
@@ -7212,26 +7233,8 @@
      "arca modifica la emisión de facturas del monotributo social desde noviembre",
      "monotributistas con cuotas impagas: cómo consultar el saldo en arca y financiar la deuda s"
     ],
-    "ultimoChequeo": "2026-12-03T00:27:00.511Z",
+    "ultimoChequeo": "2026-12-03T03:26:38.043Z",
     "semana": [
-     {
-      "titulo": "Reintegro del monotributo: quiénes podrán acceder a la devolución de ARCA",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2FQb3FOazB6QWtuQ3ZOTzJWSjIzSDV4cHVhcWxJNEpuTkEwSE9RdGQyLUFmZzZIWkpKc25YSDBaNTFyTjhqbGFDUEw1elVfLWNvOGRQUHNFOVBONF9zM1dKelhLOUxEc0gyZS11T2h4VHJCbUsxbUZlQ3h3VkFCckRtU19zMG9ydWtWWUNwZzJHWlhvLTA3a1JKWkZTYklwM2pUV3pvYUlyWXhr0gGmAUFVX3lxTFBPLS1ESnluNmJwMmdNS0UwakJHbFYzdVgteG5DTV9SMkQ4Ylg0dFNicnVKQjJINnk1Z3VPaUoyNTFHNDV6SWlERm1EaUpDRFlxa1JpbW95VGtRSDFZNS10Y2IwZnBrcEZCRmFEWjNWY0xaMmQ2ekRsN05HX2hNY29VcV8xR0xFVS0tdVZmS1FlM250U0d0T29QUWlyRVA2Z1JrRGVkQkE?oc=5",
-      "fuente": "Elonce.com",
-      "t": 1795573275850
-     },
-     {
-      "titulo": "ARCA devuelve dinero a monotributistas en 2027",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSUdhUWYzSTAyN3dyT21jOE96alFnWENvcklDRkNhQUxYS0RnT0hGb0luOVNVUEJFa2YxYnp5YUlEUS1PNGVRR3h3U2NuNGVSQzhrN2h5TGdWRVNiUmVya1NnQjhvSG0tWnhyZ1hQVmN1M3FLa3YtSVJ4T0hneWJEVGZqeVlvMEtvNkh3SzV5ZVpmd9IBlwFBVV95cUxPN1Y3UDZpdlJmWEVLcDdRZ0ZjQmZIcUNQcVJqd05HNTF6TXZuVnJ2bFZWWGNQcG80Umw1ZFVwaWY0TjlWWC1jWHZyNEhWY3BObHZERG5icXhtNnZ6UGtvVTU5ZFd4aXNXNldKRElTbzYySHFnMnhETng3VFMwbDkzaWxUOVRrbjZyc1dpUjVlZnM2UmhjdjBr?oc=5",
-      "fuente": "iProUP",
-      "t": 1795573275850
-     },
-     {
-      "titulo": "ARCA reintegrará una cuota a monotributistas con débito automático",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQanYtR2FvRW55dG1CVVpON0stSC1HcG5CZEJ4czhETW9yRTBnbkQzNGtfLUNmdmgyWG9HaVVfbkZPdjRQZkNscU1EcFBLc05zUnFLaGNJWTNBMURnVDByNENYSy1NRWpLY2Mtd1loOXNzWm9uY21NUS1Wd3lqY2loRE51Mk1GcXJDRGNVN0tYN1Y4eTR2Ujg2dFZibTFtN2pJQkFFTnhIUVhaVko2OEpB?oc=5",
-      "fuente": "El Zonda",
-      "t": 1795573275850
-     },
      {
       "titulo": "Cómo pedir el reintegro del monotributo",
       "link": "https://entreriosya.com.ar/como-pedir-el-reintegro-del-monotributo/",
@@ -8077,13 +8080,25 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTzF0WWtuLWJaZHVHdXoweGNEY3NMZWVIOTByQVNrd0JZUl9VaS1EN2ZIRmJuTXd2WUlNX1hzTGdsZEtlcWJ3dDhNOE5wWXJ3aXl6dkpDUWtJQURjRERnVWt0QUF6dTdHSFp4bmhKSDRMNWV6NTJNVzlOcjN3SC0tbl9pYmRIOENvRXVqYThCMWFZMEZTb0FTUFE3eFpsUdIBngFBVV95cUxPTzF0WWtuLWJaZHVHdXoweGNEY3NMZWVIOTByQVNrd0JZUl9VaS1EN2ZIRmJuTXd2WUlNX1hzTGdsZEtlcWJ3dDhNOE5wWXJ3aXl6dkpDUWtJQURjRERnVWt0QUF6dTdHSFp4bmhKSDRMNWV6NTJNVzlOcjN3SC0tbl9pYmRIOENvRXVqYThCMWFZMEZTb0FTUFE3eFpsUQ?oc=5",
       "fuente": "Blog del Contador",
       "t": 1796257625974
+     },
+     {
+      "titulo": "ASIP extendió hasta fin de año el plazo para regularizar deudas de Ingresos Brutos y amplió los beneficios para Sellos",
+      "link": "https://patagonianexo.com.ar/contenido/11381/asip-extendio-hasta-fin-de-ano-el-plazo-para-regularizar-deudas-de-ingresos-brut",
+      "fuente": "Patagonia Nexo",
+      "t": 1796268403800
+     },
+     {
+      "titulo": "Farías solicitó el fin de embargos e inicio de moratoria para pymes",
+      "link": "https://www.lt10.com.ar/noticia/515408--farias-solicito-el-fin-de-embargos-e-inicio-de-moratoria-para-pymes",
+      "fuente": "LT10",
+      "t": 1796268403800
      }
     ]
    }
   },
   "tarifas": {
    "estado": "listo",
-   "corridas": 265,
+   "corridas": 266,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -8092,12 +8107,18 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-03T00:27:00.511Z",
-   "resumen": "🧾 Aumentos de servicios\n\n• PGN 2027: Sancionan presupuesto de US$ 25.597 millones con recortes y reasignaciones (prensamercosur)\n  https://prensamercosur.org/2026/12/02/pgn-2027-sancionan-presupuesto-de-us-25-597-millon",
-   "informe": "data/informes/tarifas/2026-12-02-2127.md",
+   "ultimaCorrida": "2026-12-03T03:26:38.043Z",
+   "resumen": "🧾 Aumentos de servicios\n\n• Cada vez cuesta más comprar medicamentos: en una provincia aumentaron casi un 30% en 2026 (Deuda Prometida)\n  https://news.google.com/rss/articles/CBMitgFBVV95cUxQb1I0dUQxLWNreHp2VlhtMEFFTmhGM",
+   "informe": "data/informes/tarifas/2026-12-03-0026.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "cada vez cuesta más comprar medicamentos: en una provincia aumentaron casi un 30% en 2026",
+     "pasar de grado con amparo judicial",
+     "epec firmó el acuerdo salarial con los sindicatos de luz y fuerza",
+     "epec firmó con luz y fuerza un acuerdo salarial que rige hasta 2027",
+     "veracruz: capufe aplica nuevo aumento a casetas",
+     "epec: los cortes de luz programados en córdoba para este jueves 3 de diciembre",
      "pgn 2027: sancionan presupuesto de us$ 25.597 millones con recortes y reasignaciones",
      "jubilaciones de anses: cuánto cobro en diciembre 2026 con el aumento, el bono y el aguinal",
      "lanús: evacuaron dos escuelas y un jardín por una posible pérdida de gas",
@@ -8691,52 +8712,10 @@
      "duro revés judicial para las prepagas: la corte suprema de justicia frenó los aumentos men",
      "la corte suprema declaró inconstitucional la desregulación de las cuotas de las prepagas",
      "las prepagas deberán volver a pedir autorización para aumentar sus cuotas",
-     "freno de la corte a los aumentos de las prepagas",
-     "fuerte revés para milei: la corte suprema frenó los aumentos libres de las prepagas y ahor",
-     "pauny propuso reabrir la fábrica el 24 de noviembre y pagar los salarios en cuotas",
-     "prepagas: la corte suprema dispuso que el gobierno deberá autorizar los aumentos de cuotas",
-     "las prepagas no podrán aumentar las cuotas sin autorización del gobierno",
-     "la corte frenó los aumentos sin control de las prepagas",
-     "prepagas: la corte frenó los aumentos libres, pero no ordenó devolver lo ya cobrado"
+     "freno de la corte a los aumentos de las prepagas"
     ],
-    "ultimoChequeo": "2026-12-03T00:27:00.511Z",
+    "ultimoChequeo": "2026-12-03T03:26:38.043Z",
     "semana": [
-     {
-      "titulo": "Trabajadores de Stellantis en Córdoba ya arman el motor diésel Multijet 2.2: la nueva planta, parte de una inversión de USD 385 millones, hará 100.000 motores al año y exportará más del 70%",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMXVQWmREdldabGl5YVVyb1hleXpPaGpUME1wOWhNdkYyRzRWUEtTZDBlNGNUaXVRTjYxZ05rWi1IY2VuV2RHX2RNSV83bHlIMjlULW1SeEoySWJKUTVZRHg4S1ZhOGdTREwyc3FNOUxOMzdLS2tKQ1FhYlVmdkpySEtYVDA0ZVE5ZC1sZFBZVl9acnBSVHNoQ1JrSGdiTmxzMVA2Vg?oc=5",
-      "fuente": "CPG Click Petróleo e Gás",
-      "t": 1795718705606
-     },
-     {
-      "titulo": "El Ersep autorizó aumentos de hasta el 28,36% en el servicio de agua de estas seis cooperativas",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQVRhbk1RdlI4S1dxTUUxeXloSnU0LTFUVVZNQTJDRldXbzFpWk1tb2JsZHlZajl5N1kybWc1azctczRld3hyS09hNFFUM0lad2h2ZHFNa0x4UUlGY2ZPUTE1NGhlVUc5eE1rZG82VnNBR2hmVm15UWxxaGRCMk0xWGx1cnVZSXlQSTBOR0FBcEFHbXFZbG5CN0ZaUUZ4RVdmT0xlMm40dVo3ZzQ?oc=5",
-      "fuente": "La Voz del Interior",
-      "t": 1795718705606
-     },
-     {
-      "titulo": "Clima en Córdoba: cómo seguirá el tiempo este jueves 26 de noviembre",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQWZLcTY4bzBkYkxnX3I2R2lvdU9NVVdFelVjTW9GTUJSTXV1aVU2VGt6NUNDcEFzRTNRemVkbDVCSFFFQU5NNVQzZXk2blVISi1QTUs3TnpaSzRHNGZ0LWJIRVNLRWlBOVlDVVpKRVBTMElKM1ZzYUpFT3psdk8xcHdmLW9zVVNNLWpERU9rYm1YSU9lcmg4WXdCYUtnWi01bC1XdThCRUpxcTI2N29Mc2d30gG3AUFVX3lxTFAyam9CZkVYRlRud2VFaUNjT3hhOVZhR24xcVFJS2pVZ0xjcExxb2JsRFNOOWdKX3hOb2M4bEc4b3pMVE9HVnVBMlVSejZMaXp3VEsxNkZtVTRWOFlCVVBaQ3pTOFF3UldIbGRGeHlvR3dYWnRlaGw4N01CZzkyb2NCbGl3YXdwbWVhbWpvQ3QzbG9GSk1RYzRfaFEzdnotdDBvZ2lnX1prMHgwMFlua3dNTUFPVW83WQ?oc=5",
-      "fuente": "Cadena 3 Argentina",
-      "t": 1795718705606
-     },
-     {
-      "titulo": "Bomberos y equipos asisten a vecinos y rescatan animales en Colastiné Sur",
-      "link": "https://novedadesdelsur.com.ar/contenido/95384/bomberos-y-equipos-asisten-a-vecinos-y-rescatan-animales-en-colastine-sur",
-      "fuente": "Novedades del Sur",
-      "t": 1795718705606
-     },
-     {
-      "titulo": "Vecinos de Carabayllo denuncian contagios masivos de dengue y reclaman fumigación urgente",
-      "link": "https://altavoz.pe/locales/vecinos-de-carabayllo-denuncian-contagios-masivos-de-dengue-y-reclaman-fumigacion-urgente/",
-      "fuente": "Altavoz",
-      "t": 1795718705606
-     },
-     {
-      "titulo": "Todo un barrio se contagia de dengue en Carabayllo y vecinos temen complicaciones ante incremento de casos y fallecidos",
-      "link": "https://www.infobae.com/peru/2026/11/26/todo-un-barrio-se-contagia-de-dengue-en-carabayllo-y-vecinos-temen-complicaciones-ante-incremento-de-casos-y-fallecidos/",
-      "fuente": "Infobae",
-      "t": 1795718705606
-     },
      {
       "titulo": "Pronóstico semanal. Caluroso, inestable y lluvias que superarían los 100 milímetros en Córdoba",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFRGR2JoM0hNajJ4Nm9QaENRd2dndldWbGlrUUZka1d6ejFDNlpQcG03RDRvaHQ1WXZhTUwxM09qeThsd3JHSHN4NjBiYjlsTXVXcnJhd2djaTY3QzRxam1CUW5maDFkUUhtRi1ibVJyQkxfczRGVjJVZlBCcG5QMWNZekFXSlpmc2xzRl9pcUZSMGxfcXJNc3BPblFtVHloTGkzaDhzT1VuLXVYNzVxcmI5eEZoRE16dzRSNnJ0dnJkRm9D?oc=5",
@@ -10500,6 +10479,42 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPajBzdFJjUFF3dG03dmdRREN5OVhkMlhhOUMyZU5UdzhRcEtkcGZvN0txSV8zZkJUanFrQldaMGhHdFNIbGNYSXNyZFFSQ0x3d0dyNXZIV0Y2TUt5eS1ZV2Z1bnV2QXUtQ3lhcThJd1FWeThmaGpCVjBOb1JqRUotelo2VFpFVlgwd05ueVN6eHJNblkyV0tQZl9iZWR1WkI4cmhr?oc=5",
       "fuente": "Lomas Conectado",
       "t": 1796257628750
+     },
+     {
+      "titulo": "Cada vez cuesta más comprar medicamentos: en una provincia aumentaron casi un 30% en 2026",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb1I0dUQxLWNreHp2VlhtMEFFTmhGMFZlVU9ITHRRSERmdUxZdDA1ZGtzWTNhNGVMSzFhajFDV1JRRnQ3WEgyWFgzdndmVndvdjhsejhmUjQyX3N2Q05aeHRXSmlIMExFRGd4bV9mLWJ0OFZWNnlhRml3d0RhMHFfN2F6MWpQR1BEZmswMDF2NWJQMjcxU2J5dVJZN0ZDbVB5c0dwMVRrb3dFVDRrVlFwUGtoc0pPdw?oc=5",
+      "fuente": "Deuda Prometida",
+      "t": 1796268406189
+     },
+     {
+      "titulo": "Pasar de grado con amparo judicial",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2ZzNvX2l5cTd1clZJdFhIYkRHYXE5WTJLTXFQUXRPdWZ2UGVXTWJWSnZQaFl3ZnZoaUtGY2RXcjMyX2dCRUlPM2M0OS00ZlJjekRjVW41NzlQSW1nV2g0?oc=5",
+      "fuente": "Diario Judicial",
+      "t": 1796268406189
+     },
+     {
+      "titulo": "Epec firmó el acuerdo salarial con los sindicatos de luz y fuerza",
+      "link": "https://elobjetivo.com.ar/contenido/103444/epec-firmo-el-acuerdo-salarial-con-los-sindicatos-de-luz-y-fuerza",
+      "fuente": "elobjetivo.com.ar",
+      "t": 1796268406189
+     },
+     {
+      "titulo": "EPEC firmó con Luz y Fuerza un acuerdo salarial que rige hasta 2027",
+      "link": "https://villamariavivo.com/epec-firmo-acuerdo-salarial-luz-fuerza-2027/",
+      "fuente": "villamariavivo",
+      "t": 1796268406189
+     },
+     {
+      "titulo": "Veracruz: CAPUFE aplica nuevo aumento a casetas",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQczU5TnJSTXFCZFhDWnBqcElRVHgySkl2SE5HUktmekxTYmpMRWV1endVTVhqQXZ6OU5jek9KczlCUHpNZjFiTzR4WlNTSENUVDlkNGttWmQ0bDJaM2NuYzJGbGV3d0FSRVUxM2xjZm1iaHJLMmxNMlNhQnBpU0VrSFJwd09oUjRm?oc=5",
+      "fuente": "PalabrasClaras.mx",
+      "t": 1796268406189
+     },
+     {
+      "titulo": "Epec: los cortes de luz programados en Córdoba para este jueves 3 de diciembre",
+      "link": "https://www.lavoz.com.ar/servicios/epec-cortes-luz-programados-cordoba-jueves-3-diciembre_0_8NKbsKqIM3.html",
+      "fuente": "La Voz del Interior",
+      "t": 1796268406189
      }
     ]
    }
@@ -10557,7 +10572,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 1557,
+   "corridas": 1558,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10566,7 +10581,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-03T02:56:51.038Z",
+   "ultimaCorrida": "2026-12-03T03:26:38.043Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -10576,23 +10591,9 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-03T02:56:51.038Z",
+    "ultimoChequeo": "2026-12-03T03:26:38.043Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
-     "2026-11-03": {
-      "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       46,
-       46
-      ],
-      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       46,
-       46
-      ],
-      "https://bosio-central.uwuubuntu83.workers.dev/": [
-       46,
-       46
-      ]
-     },
      "2026-11-04": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
        44,
@@ -10998,6 +10999,20 @@
        48,
        48
       ]
+     },
+     "2026-12-03": {
+      "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
+       1,
+       1
+      ],
+      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
+       1,
+       1
+      ],
+      "https://bosio-central.uwuubuntu83.workers.dev/": [
+       1,
+       1
+      ]
      }
     }
    }
@@ -11023,7 +11038,7 @@
   },
   "precio_mmo": {
    "estado": "listo",
-   "corridas": 263,
+   "corridas": 264,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -11032,12 +11047,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-03T00:27:00.511Z",
-   "resumen": "🧱 Valor m² del Colegio de MMO\n\n• El Mercado de Abasto se renueva con 700 m² de paneles solares y accesos inteligentes (pero a micro, no percibe la macro) (InfoNegocios)\n  https://infonegocios.info/rio-cuarto/el-mercado-",
-   "informe": "data/informes/precio_mmo/2026-12-02-1228.md",
+   "ultimaCorrida": "2026-12-03T03:26:38.043Z",
+   "resumen": "🧱 Valor m² del Colegio de MMO\n\n• Costo de construcción en Venado Tuerto subió 1,13% en octubre (Novedades del Sur)\n  https://novedadesdelsur.com.ar/contenido/96010/costo-de-construccion-en-venado-tuerto-subio-113-en-oct",
+   "informe": "data/informes/precio_mmo/2026-12-03-0026.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "costo de construcción en venado tuerto subió 1,13% en octubre",
      "el mercado de abasto se renueva con 700 m² de paneles solares y accesos inteligentes (pero",
      "el costo de la construcción aumentó en octubre según el indec ¿qué rubros sufrieron más in",
      "la construcción necesita una industria preparada para crecer",
@@ -11158,14 +11174,8 @@
      "construir en córdoba cuesta más de un millón de pesos por metro cuadrado",
      "el costo de construir se desacelera en córdoba: aumentó un 1,2% en septiembre y el metro c"
     ],
-    "ultimoChequeo": "2026-12-03T00:27:00.511Z",
+    "ultimoChequeo": "2026-12-03T03:26:38.043Z",
     "semana": [
-     {
-      "titulo": "Pozo o a estrenar: con el m2 a u$s 3173, cuál es la opción más barata para comprar",
-      "link": "https://www.cronista.com/negocios/pozo-o-a-estrenar-con-el-m2-a-us-3173-cual-ya-no-es-la-opcion-mas-barata-para-comprar/",
-      "fuente": "El Cronista",
-      "t": 1795551605258
-     },
      {
       "titulo": "Construcción: Los permisos crecen pero los costos en dólares alcanzan los máximos históricos",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcnRPQ3NER1pES2RWTHlCbnIwRHJ3S0drRS1IV2E3NE15WWN1M0F4aGNxdGFBU3BVb2dDX1RBWTNrZlhuM0FOT1NuNnF3cF8tb2NIbk9kampHSE85QVRjdmJ3VUJCTjNQZm9NM2w2TTBkdi1CamdOdzlEYjZmcG5tb0ZaRGJjYjJDcnFHQ1JPMzFmb1dyVkpYS0pCNGdEaklDcEl3UmRLVFBBR3NqZHcyVGhQZGZsZVR4NlZXcHFDOTM5bGtZR213M0MycWs2aUVPYkdxc1V2ZUxMOHJJR3hLTzQ1cnlBNDjSAewBQVVfeXFMT0J6QVRkM0pLaG5PSkRJWDQxei1zUzhyczVuT3RZR2I0WlVHTE5MbWs2VUg0ZGVZOUdVSDlxMEdab3BLMVlUaVI0ZjFtdGhPSC04NjN0QnlDcGVQMmg1ZE5Wb0xpalZkRzNPSlR3OE9MWjY2NnV2V19KYjE4OE9zakxSckpBZjJteDJtOVc4ZU5RaTZyQUFoUm12MGdDS2hjOWhDbTZkOHBVVG9QSWJOeFIyZTNEU3lMZkhLd25SaHRsX3hNWGItSGZab2NXUjFQeFRoVEo2Zm5zUGhWRnJ5amZaamVmMlJrbmNYRUc?oc=5",
@@ -11249,6 +11259,12 @@
       "link": "https://infonegocios.info/rio-cuarto/el-mercado-de-abasto-se-renueva-con-700-m2-de-paneles-solares-y-accesos-inteligentes-pero-a-micro-no-percibe-la-macro",
       "fuente": "InfoNegocios",
       "t": 1796225341004
+     },
+     {
+      "titulo": "Costo de construcción en Venado Tuerto subió 1,13% en octubre",
+      "link": "https://novedadesdelsur.com.ar/contenido/96010/costo-de-construccion-en-venado-tuerto-subio-113-en-octubre",
+      "fuente": "Novedades del Sur",
+      "t": 1796268402296
      }
     ]
    }
@@ -17859,13 +17875,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-02",
-     "hechas": [
-      "08:30",
-      "13:00",
-      "17:30",
-      "21:30"
-     ]
+     "fecha": "2026-12-03",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-03T00:56:52.895Z"
    }
@@ -17887,10 +17898,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-02",
-     "hechas": [
-      "20:30"
-     ]
+     "fecha": "2026-12-03",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-02T23:57:18.112Z"
    }
@@ -17997,10 +18006,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-02",
-     "hechas": [
-      "09:00"
-     ]
+     "fecha": "2026-12-03",
+     "hechas": []
     },
     "instruido": true,
     "ultimoChequeo": "2026-12-02T12:28:41.637Z"
@@ -18023,10 +18030,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-02",
-     "hechas": [
-      "21:45"
-     ]
+     "fecha": "2026-12-03",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-03T00:56:52.895Z"
    }
@@ -20527,10 +20532,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-02",
-     "hechas": [
-      "22:00"
-     ]
+     "fecha": "2026-12-03",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-03T01:26:28.264Z"
    }
@@ -20662,10 +20665,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-02",
-     "hechas": [
-      "06:50"
-     ]
+     "fecha": "2026-12-03",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-02T09:58:29.577Z"
    }
@@ -20712,10 +20713,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-02",
-     "hechas": [
-      "10:00"
-     ]
+     "fecha": "2026-12-03",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-02T13:28:33.367Z"
    }
@@ -20772,7 +20771,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 1539,
+   "corridas": 1540,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -20781,13 +20780,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-03T02:56:51.038Z",
+   "ultimaCorrida": "2026-12-03T03:26:38.043Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-02",
-    "ultimoChequeo": "2026-12-03T02:56:51.038Z"
+    "ultimoChequeo": "2026-12-03T03:26:38.043Z"
    }
   },
   "feriados": {
@@ -20979,6 +20978,31 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-03T03:26:38.043Z",
+   "quien": "Aumentos de servicios",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-12-03T03:26:38.043Z",
+   "quien": "Vencimientos e impuestos",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-12-03T03:26:38.043Z",
+   "quien": "Valor m² del Colegio de MMO",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-12-03T03:26:38.043Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-03T03:26:38.043Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-03T02:56:51.038Z",
    "quien": "Lo último en tecnología",
@@ -22453,38 +22477,10 @@
    "t": "2026-12-01T17:46:01.243Z",
    "quien": "Mundo: economía",
    "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-01T17:46:01.243Z",
-   "quien": "Clientes y licitaciones",
-   "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-01T17:46:01.243Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-12-01T17:46:01.243Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-12-01T17:15:56.624Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-12-01T17:15:56.624Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
   }
  ],
  "pendientes": [],
  "mensajes": {
-  "2538": "mundo_tecnologia",
-  "2539": "mundo_tecnologia",
-  "2540": "mundo_salud",
   "2541": "mundo_salud",
   "2542": "vencimientos",
   "2543": "tarifas",
@@ -22981,7 +22977,10 @@
   "3152": "licitaciones",
   "3153": "comidas",
   "3154": "noticias_tec",
-  "3155": "informe_redes"
+  "3155": "informe_redes",
+  "3156": "precio_mmo",
+  "3157": "vencimientos",
+  "3158": "tarifas"
  },
  "tgOffset": 196508534,
  "hechos": {
@@ -22993,13 +22992,13 @@
   "buenDia": "2026-12-02"
  },
  "consumo": {
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "consultas": 0,
   "busquedas": 0,
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-03T02:56:51.038Z",
+ "actualizado": "2026-12-03T03:26:38.043Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
@@ -23024,7 +23023,7 @@
   ]
  },
  "ia": {
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "agotado": {},
   "huella": "bYGgOLG154bb71e4xMYw2k9maac9xEj4gWYuAxYAmg0=sVt3"
  },
