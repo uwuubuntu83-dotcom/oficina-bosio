@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 1605,
+   "corridas": 1606,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,31 +12,31 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-03",
-   "ultimaCorrida": "2026-12-04T02:50:33.780Z",
+   "ultimaCorrida": "2026-12-04T03:20:56.146Z",
    "resumen": "💵 Dólar hoy (10:51 hs)\n• Oficial: compra $1590 · venta $1640\n• Blue: compra $1650 · venta $1670\n• Bolsa: compra $1651.7 · venta $1659.5\n• Contado con liquidación: compra $1747.4 · venta $1750.7\n• Mayorista: compra $1606",
    "informe": "data/informes/dolar/2026-12-03-1051.md",
    "pausado": false,
    "memoria": {
     "dolarBase": {
-     "oficial": 1640,
-     "blue": 1670,
-     "bolsa": 1659.5,
-     "contadoconliqui": 1750.7,
-     "mayorista": 1615,
-     "cripto": 1753.16,
-     "tarjeta": 2132
+     "oficial": 1645,
+     "blue": 1665,
+     "bolsa": 1662.3,
+     "contadoconliqui": 1750.6,
+     "mayorista": 1618,
+     "cripto": 1742.95,
+     "tarjeta": 2138.5
     },
-    "dolarFecha": "2026-12-03",
+    "dolarFecha": "2026-12-04",
     "dolar": {
-     "oficial": 1640,
-     "blue": 1670,
-     "bolsa": 1659.5,
-     "contadoconliqui": 1750.7,
-     "mayorista": 1615,
-     "cripto": 1753.16,
-     "tarjeta": 2132
+     "oficial": 1645,
+     "blue": 1665,
+     "bolsa": 1662.3,
+     "contadoconliqui": 1750.6,
+     "mayorista": 1618,
+     "cripto": 1742.95,
+     "tarjeta": 2138.5
     },
-    "ultimoChequeo": "2026-12-04T02:50:33.780Z",
+    "ultimoChequeo": "2026-12-04T03:20:56.146Z",
     "resumenFecha": "2026-12-03",
     "hist": {
      "2026-10-30": {
@@ -346,6 +346,15 @@
       "tarjeta": 2132
      },
      "2026-12-03": {
+      "oficial": 1645,
+      "blue": 1665,
+      "bolsa": 1662.3,
+      "contadoconliqui": 1750.6,
+      "mayorista": 1618,
+      "cripto": 1742.95,
+      "tarjeta": 2138.5
+     },
+     "2026-12-04": {
       "oficial": 1645,
       "blue": 1665,
       "bolsa": 1662.3,
@@ -6161,33 +6170,25 @@
    "likes": 0,
    "dislikes": 0,
    "nivel": 1,
-   "ultimaFecha": "2026-12-03",
-   "ultimaCorrida": "2026-12-04T02:50:26.244Z",
+   "ultimaFecha": "2026-12-04",
+   "ultimaCorrida": "2026-12-04T03:16:23.279Z",
    "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: trabajando · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
     "celu": {
-     "t": 1796352626244,
+     "t": 1796354183279,
      "redes_hoy": {
-      "publicaciones": 2,
+      "publicaciones": 0,
       "historias": 0,
       "reels": 0,
       "seguidos": 0,
-      "gringo": 56,
+      "gringo": 0,
       "errores": 0,
       "reinicios": 0,
       "ultimas": [
-       "22:59 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
-       "23:03 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
-       "23:06 Guardado debug/pantalla_230602.png y .xml",
-       "23:25 Gringo: revisé 2674 seguidos, 0 mujeres para la lista",
-       "23:25 Gringo: 50 hombres para la lista",
-       "23:25 ✔ Gringo: lista de 0 mujeres y 50 hombres para revisar",
-       "23:25 LOTE capturas: subidas 1 a GitHub (capturas/20261203_2325)",
-       "23:27 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
-       "23:29 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
-       "23:44 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea"
+       "00:05 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
+       "00:06 Guardado debug/pantalla_000615.png y .xml"
       ]
      }
     },
@@ -6683,6 +6684,19 @@
        "23:29 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
        "23:44 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea"
       ]
+     },
+     "2026-12-04": {
+      "publicaciones": 0,
+      "historias": 0,
+      "reels": 0,
+      "seguidos": 0,
+      "gringo": 0,
+      "errores": 0,
+      "reinicios": 0,
+      "ultimas": [
+       "00:05 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
+       "00:06 Guardado debug/pantalla_000615.png y .xml"
+      ]
      }
     }
    },
@@ -6781,7 +6795,7 @@
   },
   "vencimientos": {
    "estado": "listo",
-   "corridas": 272,
+   "corridas": 273,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -6790,7 +6804,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-04T00:20:38.499Z",
+   "ultimaCorrida": "2026-12-04T03:20:56.146Z",
    "resumen": "🧾 Vencimientos e impuestos\n\n• ARCA: vencimientos fiscales de diciembre 2026 para monotributistas (Mundo Empresarial AR)\n  https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjhCYkRlYlVJMTdlZHdmMC11V3VGNTFWWWJ3a3QwY2xP",
    "informe": "data/informes/vencimientos/2026-12-03-2120.md",
    "pausado": false,
@@ -7397,7 +7411,7 @@
      "arca anunció nuevas prórrogas para el impuesto a las ganancias: cuáles son los plazos",
      "arca extiende hasta noviembre el plazo de ganancias 2025 - diario el norte"
     ],
-    "ultimoChequeo": "2026-12-04T00:20:38.499Z",
+    "ultimoChequeo": "2026-12-04T03:20:56.146Z",
     "semana": [
      {
       "titulo": "Santa Fe propone descontar sueldos, luz e inversiones de Ingresos Brutos: todas las claves para 2027",
@@ -8238,7 +8252,7 @@
   },
   "tarifas": {
    "estado": "listo",
-   "corridas": 273,
+   "corridas": 274,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -8247,12 +8261,18 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-04T00:20:38.499Z",
-   "resumen": "🧾 Aumentos de servicios\n\n• Di Nápoli presentó un presupuesto de $143.034 millones y anunció 100 nuevas cuadras de asfalto (Plan B Noticias)\n  https://www.planbnoticias.com.ar/index.php/2026/12/03/di-napoli-presento-un-p",
-   "informe": "data/informes/tarifas/2026-12-03-2120.md",
+   "ultimaCorrida": "2026-12-04T03:20:56.146Z",
+   "resumen": "🧾 Aumentos de servicios\n\n• Alquileres, a tres años de la caída de la ley: menos operaciones, salarios rezagados y choque entre inmobiliarios e inquilinos (Cba24n)\n  https://news.google.com/rss/articles/CBMilwJBVV95cUxPc",
+   "informe": "data/informes/tarifas/2026-12-04-0020.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "alquileres, a tres años de la caída de la ley: menos operaciones, salarios rezagados y cho",
+     "felipe suberví agrega más de 1.6 millones de galones de agua potable a cristo rey y villa ",
+     "atlas intel: cómo evolucionó la peor imagen de milei desde su \"peor momento\" con el caso a",
+     "todos los aumentos de diciembre 2026 y cómo impactarán en el bolsillo",
+     "llegan nuevas subas en transporte, prepagas y alquileres en el amba",
+     "la corte suprema declaró inconstitucional la desregulación de los precios de las prepagas",
      "di nápoli presentó un presupuesto de $143.034 millones y anunció 100 nuevas cuadras de asf",
      "carlos rottemberg remarcó ‘precios amigables’ en la previa a la temporada teatral: “me gus",
      "cortes de luz de epec programados para el viernes 4 de diciembre",
@@ -8846,52 +8866,10 @@
      "emiliano zapata y el reclamo campesino que marcó la revolución en morelos",
      "aguacero provocó inundaciones y apagones en josé maría morelos",
      "clima en córdoba: cómo estará el tiempo este sábado 21 de noviembre",
-     "estuvo abandonado más de 20 años, lo restauraron en 2023 y hoy tiene 6 salas y un teatro p",
-     "golpe a las prepagas: ya no podrán aumentar las cuotas sin autorización del gobierno",
-     "la corte suprema puso freno a los aumentos mensuales en las prepagas",
-     "clima en lima en vivo: ola de calor extrema, temperatura y pronósticos según senamhi",
-     "prepagas advierten sobre un colapso del sistema por el fallo que frena los aumentos",
-     "la corte suprema frenó los aumentos libres de las prepagas: deberán contar con autorizació",
-     "aysa definió aumentos a las tarifas de agua antes de cambiar de dueños: quiénes pagarán má"
+     "estuvo abandonado más de 20 años, lo restauraron en 2023 y hoy tiene 6 salas y un teatro p"
     ],
-    "ultimoChequeo": "2026-12-04T00:20:38.499Z",
+    "ultimoChequeo": "2026-12-04T03:20:56.146Z",
     "semana": [
-     {
-      "titulo": "Bell Ville tendrá un nuevo hospital regional de casi 10.000 metros cuadrados | 27 de noviembre de 2026",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUg4cXZlZjAzY1kzQ0VyaDVCejNzNWt1VWItUkF6MUJoOV8wZGZVaUJBUFQyNl8tSkU5cVcyNzVISkw5cS1Dam9tVFhlYmR0ZXJOZEhmY2xqbi1SVUIxS0t0RUxaWVRrZEVVanRKRnkxM1IwRXVKdVhhWmI3R0pJQ0xocndzdU9nQndmYU5nUjNLU2FJaGxFLWxtRVVyUlRINFNTbWhVYnM3VVM5VnJNM9IBtgFBVV95cUxOVlh2eEtxbnljVU0yanhWeVVCelVOT3hMRlh0R1BKVDFSb2JZRGJfbTFYc0xBOVV2aUVJSnEzcXh2NzZaLWtPd0pYQ1R2NVdLSnRVeV9JZUtlLS12UTlad1BRZFY5aFZBY1BTRG5nTmVqblJHYnpUNGJBUXZtc1YweG1aLWdNTWNNRFhoM19HSXlwWmpibU5KOXFCbGEzT2g4OEkzWEM2U0QyNXoxakdERDh5Uzk4QQ?oc=5",
-      "fuente": "Hoy Día Córdoba",
-      "t": 1795807483807
-     },
-     {
-      "titulo": "CÓRDOBA: Fecha de cobro para jubilados y empleados públicos de la provincia en diciembre 2026",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZXdqTnZMOVJ5SGZuTkFGRklqRzhYaXhpeTBib3dpZmJEQkY0Y1ZtVDQxU3Z6dEd1REVzZy1rOXdJd0JmYXp6dk93RVM5NThNY0tvV2FldjJlZWhyOTFOX0JaU3Y3TEw3czRzenlzN2V4aFRZVktSNUM5WmY2V3JNbWxPQXQxc2NsYjNaeXBhbkhLUjUtc2JiSU9zMlczdkFySG45UTNEZlhKeW5vOXFDYXFzSm5PblgwaTg0T19BNnJXT1pMVmpsRjd5YVpvWEloVHlQZ2N5VnBrUQ?oc=5",
-      "fuente": "Calcular Sueldo",
-      "t": 1795807483807
-     },
-     {
-      "titulo": "Diciembre llega con aumentos en colectivos, alquileres, prepagas y servicios: cuánto impacta en el bolsillo",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWGVKTm52eURLQUNQa3J5N0VhZGROd1J5d3RnSUM2LVB2WUFtQnh6T1RPZ3NZSlZqRWFDVHBzaWkyLXlhNUp0eWFhMU9vdzJQM1dpRUdMUWdkcW5iYzBfaXFTcUZmdGQ3bm9MY2RMeVpUWXFEZk5CNV9VYWJPelVtbVZBLVFiTzRhSHdORDVzUjE2OEhqYklyYV9fY21ocERaS0V2UW9HQzZZX21vd2RPeDVEUVdOQ0drVHZQcERTaFNZVkoycllZajBGUXg3bm5M0gHWAUFVX3lxTE5DTjN0V285cWhuR1BocVRnT2JaNERhZWZyNGJacmNib2oxZDFIU2R5b2pWa0VxQ3hBdnIyTnNlRkNZTUZoWGc2VG5NbHZrUlBjdUxvNm9CUnZGaTBuUmtObjAzcmJ1SVNHRTAzdDc1bllabEdSeUJ3ZjhuRmEyaUVTWU9jUkMwYTY2VmxyMGxGbzNDS1Y1U2V1Um9Tb3ZLSW1CR2lVOVd2bTFuRnV2TzZBNHhYUHRPaU9pd1ZVRWc4bEZ3enpjWXhpMC1yYnQwRVVUTXhfdmc?oc=5",
-      "fuente": "Ambito",
-      "t": 1795807483807
-     },
-     {
-      "titulo": "Economía en pausa: el consumo sigue estancado y también caen la inversión y el crédito",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSUtNdS1oZ0xZby1wcGtIYThvRnJhcWM2V2EzSmFJYlhhSGpfNFJMZnJjQzNsNkEwZUI4bGlzcWhfRGxMVDJqSDJzNlpBVnd3aFRCcnFjUzJPUGRzSEhyaENXYzNqUU5OVk43S0h1czJBVG9yTlpTWnZCVkt1RmNlSTZzLWM4UGpoenlVY2ZNREdqallZRmlFN2dMQnhqX0tSVm81ajk5RWJCc3JqQlZMSlRKXzNUU2s3SExOOXdla0JnX0Q5Y2xEVFM2U0tobHfSAdQBQVVfeXFMTjZkY0pFb0NISHJ4Y1dLYWw1UDJoSktFS1BISG1WeElGMDlLVVFRbDR1aGpNT0NUYjJabDNsUlQxYmhTb0VVNVRVMjFfM0VaWGdMbGhza1AzckZYQVk4aHpPVUk4R2lKTEt0bF85ZGgxN29KeFhnNVBfZXdxMU5vc3lfT1IwRURlVWhhUkZnbkY1UDRsUlAtb3RBTThhZDN4ZUxyZExQem41UFJUV3N1SG9GYm1pQnRZRVdUQnNlZFNGYXVhcTktR0hDdkowTWo0Vm9idnY?oc=5",
-      "fuente": "puntalvillamaria.com.ar",
-      "t": 1795807483807
-     },
-     {
-      "titulo": "Las tarifas de luz y gas tendrán nuevos aumentos en diciembre y sumarán presión a la inflación",
-      "link": "https://www.perfil.com/economia/las-tarifas-de-luz-y-gas-tendran-nuevos-aumentos-en-diciembre-y-sumaran-presion-a-la-inflacion-aCEHw0m0oObA",
-      "fuente": "Perfil",
-      "t": 1795807483807
-     },
-     {
-      "titulo": "Cortes de luz en Córdoba: Epec confirmó los barrios afectados este fin de semana",
-      "link": "https://viapais.com.ar/cordoba/cortes-luz-cordoba-epec-confirmo-barrios-afectados-fin-semana_0_VjGVPoV2XN.html",
-      "fuente": "Vía País",
-      "t": 1795807483807
-     },
      {
       "titulo": "Colectivos, subtes, prepagas y peajes: todos los aumentos que llegan en diciembre",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVENmM2FlMGtGWm9FYUFndUVQQmYwbGRKblJlZFdaTWk4NnFuajhYQ1VUVUhhS1g2c19RRV9yeHpQSF9zbndoTlE5MWsxd29Yam0zMllVc21PeUdwRFF4bHhkaG91TnF2S2ZBUEdGTndsVXpfWE5VazVaOVg3cV82NHpUWWRwOUVMelhEdEVJZ09XYkhvRHFmNzIyeTZFcmNIR28wZDVqMW9KcGpvaEoyUFFRR1VtOHpFNXZzRURydFlvUlHSAcgBQVVfeXFMUFdUR0dfT0RmZ1g1eF9tem1KOVA3elQ2d3dNdURnSzMtUGNuVDlIZnhFdGpBd2xHR1dIQ2VqSnhtQzVvSXpXdy1MaVNQZ3N4R29WMHBkbHVDdlJHUVliYXVFSXpZTDlVU0RrUUw3Vl9HS25NczB1VU00am9McVFpWm9hOXAwcUpUZVJXQlhrSlBCQS1NamNnUlRzWVdVT3Fob2pWQTZqNGlfLVNVTHBGV21wLUY5OTItTTZpNFF4dGl0aG51RW13QUs?oc=5",
@@ -10655,6 +10633,42 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeXJFanV3bmprZDBZYnRnSHFoMVg1bXk0WDFVdzl1cEI3WHZUa3dsQW5Vc00wY1ZRWmtldTd6Q3FoVlN5ZEs5V196a0VJVzQ0VWk1MDJSQnAzU2E1NF90eUlZQmEzTG1fSDA4WnNqOUF4Zldib0dHOG4wWTRWRTVsbG5CZjdfZ2V3ZnFLV0NjMWc5TnlrQ0Nta25GcWliUUZRNFZ0Y3REbw?oc=5",
       "fuente": "La Voz del Interior",
       "t": 1796343649754
+     },
+     {
+      "titulo": "Alquileres, a tres años de la caída de la ley: menos operaciones, salarios rezagados y choque entre inmobiliarios e inquilinos",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPcWR4UUstTHBqUDRqQzNaQ2pjWEpBd2tmREpLd0hXSGFNQm5JNVN3TVhKbXRyRUQxbmdqdGNhOHZVSzJ1V0tsZzlsS1RhamktR0JXdkppRV90LTRiOEdWS2s1VHktcWhxeDNXMENDTmpRM1U0MlMzdkdfcmtuYkxrbkVWNUF0ZUdUbFkwcDJSQWpsSnFuM2hPUzFGT2VBRWNqR3dVWW04eDFtQTN6OVdCcWpXMGtQcWpkQzBQbjNSWUhSQ3pxbGlwLVd0MlZ4NC1QamhZZEhQWjc3VFNISkRfd3c3QW5NVmwwSTNjUDRVMnZrTW1yRVpNYndKRUJuYXVRY3hfbkJBVUVqWk50cGtEYlhTckVOMWs?oc=5",
+      "fuente": "Cba24n",
+      "t": 1796354467348
+     },
+     {
+      "titulo": "Felipe Suberví agrega más de 1.6 millones de galones de agua potable a Cristo Rey y Villa María",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSDd1T0dTeEFWbmNKVWhzUm4zbENzWXpTaHVjbHlZWTBBNHktWWpRUDU2QmM0OUdMWXQtUl82Nk1XaHRCVzRaLXQ5Yk8yZGI4VHQ0TWR5RHp4d3VmUGZ2M1dDeG9FWl9ieUd2US0xNTM2XzFQTk5sOVllNEpteTFPcjU1S3J3d1B6SXdtNS00cEItei1pYlphX0ZvS2dWUTJNVGRlMXMxbmttSlJRVG5HdUl5RGxoRkhOd1hSbzg3WTZyQzdm?oc=5",
+      "fuente": "El Nuevo Diario",
+      "t": 1796354467348
+     },
+     {
+      "titulo": "Atlas Intel: Cómo evolucionó la peor imagen de Milei desde su \"peor momento\" con el caso Adorni",
+      "link": "https://www.msn.com/es-ar/noticias/argentina/atlas-intel-c%C3%B3mo-evolucion%C3%B3-la-peor-imagen-de-milei-desde-su-peor-momento-con-el-caso-adorni/ar-AA2iNZDw",
+      "fuente": "Perfil on MSN",
+      "t": 1796354467348
+     },
+     {
+      "titulo": "Todos los aumentos de diciembre 2026 y cómo impactarán en el bolsillo",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTGZ2cVB5bzdIQ0NiMDJHZkJsRFloRHlhVERXeU9meGxadHdvWkJaLVl1YWZYVzJVQk01VDU5OElyWUdCYm9NaVRjZzdqVDVLM2NxOFAxM0lqdEEybXBlTFk3YWJYVFJVdllXaEtvN1ZnUWpZTnMtZnlJSjJPdDhNekQ4TXBrd3VlY0tieEpRMjV1WTFSX2xmcw?oc=5",
+      "fuente": "Canal 12 Web",
+      "t": 1796354467348
+     },
+     {
+      "titulo": "Llegan nuevas subas en transporte, prepagas y alquileres en el AMBA",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZTRNR2FjNFRvNlZxaTBHZUsxRkxjQks5c3k3S2txQmp1QUN0WjhWelFvaHRGanhnS2hTclRtSjkzUXQ3QXFuWElyclIwemFMby1ERkg5aDhLYi11eWZISzFuSG9rUU5KSXJxM0VxZ3pDVUFrN3ZyNGpQN3pfemNoMHRBdElxVnVaNnpwVVZ6TjlDdTVBN01VOUJYVVVtX2d0X1hIQ2lISU9vUkU?oc=5",
+      "fuente": "Medios AZ",
+      "t": 1796354467348
+     },
+     {
+      "titulo": "La corte suprema declaró inconstitucional la desregulación de los precios de las prepagas",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVU51Z2tQclAwV3JUVzZrRGVZZktVVk41ZkE2VEF2ckV1aWd2S2ZMU2lnX2JuNzNrSlBXZFI5U19GR094bldiZnRRWl9MTnRDeEppV1JqU29sbWVadThPR2h3aVpCaG1fcmRnWVg1bk1icmFKYmtPOGVyQ2hpTVlMVlctb0pPeXdYRnhmbkhOOUVkYnhpX3RVTmhJaGtraUg0WHNORWhWeUtFZXZuWjlmdTcxOVpkM2RJbUE?oc=5",
+      "fuente": "Foro de Baires",
+      "t": 1796354467348
      }
     ]
    }
@@ -10712,7 +10726,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 1605,
+   "corridas": 1606,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10721,7 +10735,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-04T02:50:33.780Z",
+   "ultimaCorrida": "2026-12-04T03:20:56.146Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -10731,23 +10745,9 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-04T02:50:33.780Z",
+    "ultimoChequeo": "2026-12-04T03:20:56.146Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
-     "2026-11-04": {
-      "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       44,
-       44
-      ],
-      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       44,
-       44
-      ],
-      "https://bosio-central.uwuubuntu83.workers.dev/": [
-       44,
-       44
-      ]
-     },
      "2026-11-05": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
        47,
@@ -11153,6 +11153,20 @@
        48,
        48
       ]
+     },
+     "2026-12-04": {
+      "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
+       1,
+       1
+      ],
+      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
+       1,
+       1
+      ],
+      "https://bosio-central.uwuubuntu83.workers.dev/": [
+       1,
+       1
+      ]
      }
     }
    }
@@ -11178,7 +11192,7 @@
   },
   "precio_mmo": {
    "estado": "listo",
-   "corridas": 271,
+   "corridas": 272,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -11187,7 +11201,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-04T00:20:38.499Z",
+   "ultimaCorrida": "2026-12-04T03:20:56.146Z",
    "resumen": "🧱 Valor m² del Colegio de MMO\n\n• Construir una casa de 80 m² cuesta $163 millones: el metro cuadrado ya supera los $2 millones (El Occidental)\n  https://news.google.com/rss/articles/CBMi5gFBVV95cUxNc21zd0dRVUN1LXZlV1ZqY",
    "informe": "data/informes/precio_mmo/2026-12-03-0921.md",
    "pausado": false,
@@ -11316,7 +11330,7 @@
      "construir en córdoba cuesta más de un millón de pesos por metro cuadrado",
      "el costo de construir se desacelera en córdoba: aumentó un 1,2% en septiembre y el metro c"
     ],
-    "ultimoChequeo": "2026-12-04T00:20:38.499Z",
+    "ultimoChequeo": "2026-12-04T03:20:56.146Z",
     "semana": [
      {
       "titulo": "Sueldo de trabajadores de la construcción: cuánto cobra un albañil en noviembre 2026",
@@ -18283,13 +18297,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-03",
-     "hechas": [
-      "08:30",
-      "13:00",
-      "17:30",
-      "21:30"
-     ]
+     "fecha": "2026-12-04",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-04T00:50:51.927Z"
    }
@@ -18311,10 +18320,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-03",
-     "hechas": [
-      "20:30"
-     ]
+     "fecha": "2026-12-04",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-03T23:50:51.791Z"
    }
@@ -18421,10 +18428,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-03",
-     "hechas": [
-      "09:00"
-     ]
+     "fecha": "2026-12-04",
+     "hechas": []
     },
     "instruido": true,
     "ultimoChequeo": "2026-12-03T12:21:28.145Z"
@@ -18447,10 +18452,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-03",
-     "hechas": [
-      "21:45"
-     ]
+     "fecha": "2026-12-04",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-04T00:50:51.927Z"
    }
@@ -21006,10 +21009,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-03",
-     "hechas": [
-      "22:00"
-     ]
+     "fecha": "2026-12-04",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-04T01:20:30.855Z"
    }
@@ -21141,10 +21142,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-03",
-     "hechas": [
-      "06:50"
-     ]
+     "fecha": "2026-12-04",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-03T09:53:00.149Z"
    }
@@ -21191,10 +21190,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-03",
-     "hechas": [
-      "10:00"
-     ]
+     "fecha": "2026-12-04",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-03T13:20:32.281Z"
    }
@@ -21251,7 +21248,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 1587,
+   "corridas": 1588,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21260,13 +21257,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-04T02:50:33.780Z",
+   "ultimaCorrida": "2026-12-04T03:20:56.146Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-03",
-    "ultimoChequeo": "2026-12-04T02:50:33.780Z"
+    "ultimoChequeo": "2026-12-04T03:20:56.146Z"
    }
   },
   "feriados": {
@@ -21458,6 +21455,31 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-04T03:20:56.146Z",
+   "quien": "Aumentos de servicios",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-12-04T03:20:56.146Z",
+   "quien": "Vencimientos e impuestos",
+   "que": "no pude leer «monotributo vencimiento»: respondió 429"
+  },
+  {
+   "t": "2026-12-04T03:20:56.146Z",
+   "quien": "Vencimientos e impuestos",
+   "que": "no pude leer «vencimientos ARCA»: respondió 429"
+  },
+  {
+   "t": "2026-12-04T03:20:56.146Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-04T03:20:56.146Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-04T02:50:33.780Z",
    "quien": "Mesa de entrada",
@@ -22932,36 +22954,10 @@
    "t": "2026-12-02T12:58:41.849Z",
    "quien": "Lo último en tecnología",
    "que": "no pude leer «celulares lanzamiento»: respondió 503"
-  },
-  {
-   "t": "2026-12-02T12:58:41.849Z",
-   "quien": "Lo último en tecnología",
-   "que": "no pude leer «GitHub herramienta nueva»: respondió 503"
-  },
-  {
-   "t": "2026-12-02T12:58:41.849Z",
-   "quien": "Lo último en tecnología",
-   "que": "no pude leer «programación software novedades»: respondió 503"
-  },
-  {
-   "t": "2026-12-02T12:58:41.849Z",
-   "quien": "Lo último en tecnología",
-   "que": "no pude leer «OpenAI Google Anthropic Meta anuncio»: respondió 503"
-  },
-  {
-   "t": "2026-12-02T12:58:41.849Z",
-   "quien": "Lo último en tecnología",
-   "que": "no pude leer «nuevo modelo de IA lanzamiento»: respondió 503"
-  },
-  {
-   "t": "2026-12-02T12:58:41.849Z",
-   "quien": "Lo último en tecnología",
-   "que": "no pude leer «inteligencia artificial novedades»: respondió 503"
   }
  ],
  "pendientes": [],
  "mensajes": {
-  "2631": "mundo_tecnologia",
   "2632": "mundo_salud",
   "2633": "mundo_salud",
   "2634": "licitaciones",
@@ -23460,7 +23456,8 @@
   "3242": "comidas",
   "3243": "noticias_tec",
   "3244": "noticias_tec",
-  "3245": "informe_redes"
+  "3245": "informe_redes",
+  "3248": "tarifas"
  },
  "tgOffset": 196508534,
  "hechos": {
@@ -23472,13 +23469,13 @@
   "buenDia": "2026-12-03"
  },
  "consumo": {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "consultas": 0,
   "busquedas": 0,
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-04T02:50:33.780Z",
+ "actualizado": "2026-12-04T03:20:56.146Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
@@ -23503,7 +23500,7 @@
   ]
  },
  "ia": {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "agotado": {},
   "huella": "bYGgOLG154bb71e4xMYw2k9maac9xEj4gWYuAxYAmg0=sVt3"
  },
