@@ -5932,7 +5932,7 @@
    "nivel": 1,
    "ultimaFecha": "2026-12-05",
    "ultimaCorrida": "2026-12-05T12:47:59.119Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 1384 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
+   "resumen": "📱 Celu bot · 🔴 no responde hace 1407 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
@@ -17604,7 +17604,7 @@
   },
   "gastos_casa": {
    "estado": "listo",
-   "corridas": 37,
+   "corridas": 38,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -17612,18 +17612,20 @@
    "likes": 0,
    "dislikes": 0,
    "nivel": 1,
-   "ultimaFecha": "2026-12-05",
-   "ultimaCorrida": "2026-12-05T12:18:51.463Z",
+   "ultimaFecha": "2026-12-06",
+   "ultimaCorrida": "2026-12-06T12:14:37.340Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "horas": {
      "fecha": "2026-12-06",
-     "hechas": []
+     "hechas": [
+      "09:00"
+     ]
     },
     "instruido": true,
-    "ultimoChequeo": "2026-12-05T12:18:51.463Z"
+    "ultimoChequeo": "2026-12-06T12:14:37.340Z"
    }
   },
   "gastos_personales": {
@@ -20688,6 +20690,16 @@
  },
  "log": [
   {
+   "t": "2026-12-06T12:14:37.340Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-06T12:14:37.340Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
+  {
    "t": "2026-12-06T11:52:15.937Z",
    "quien": "¿Qué comiste?",
    "que": "entregó (sin IA)"
@@ -22176,16 +22188,6 @@
    "t": "2026-12-04T22:12:40.497Z",
    "quien": "Mantenimiento",
    "que": "Celular bot (Instagram) no da señales hace 53 min"
-  },
-  {
-   "t": "2026-12-04T22:12:40.497Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-12-04T22:12:40.497Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
   }
  ],
  "pendientes": [],
@@ -22707,7 +22709,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-06T11:52:15.937Z",
+ "actualizado": "2026-12-06T12:14:37.340Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
