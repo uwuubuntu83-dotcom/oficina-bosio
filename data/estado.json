@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 1841,
+   "corridas": 1842,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-10",
-   "ultimaCorrida": "2026-12-10T14:03:56.794Z",
+   "ultimaCorrida": "2026-12-10T14:34:33.640Z",
    "resumen": "💵 Dólar hoy (10:33 hs)\n• Oficial: compra $1600 · venta $1650\n• Blue: compra $1655 · venta $1675\n• Bolsa: compra $1654.6 · venta $1674.4\n• Contado con liquidación: compra $1750.8 · venta $1755.2\n• Mayorista: compra $1616",
    "informe": "data/informes/dolar/2026-12-10-1033.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1741.99,
      "tarjeta": 2145
     },
-    "ultimoChequeo": "2026-12-10T14:03:56.794Z",
+    "ultimoChequeo": "2026-12-10T14:34:33.640Z",
     "resumenFecha": "2026-12-10",
     "hist": {
      "2026-10-30": {
@@ -409,13 +409,13 @@
       "tarjeta": 2145
      },
      "2026-12-10": {
-      "oficial": 1650,
+      "oficial": 1655,
       "blue": 1675,
-      "bolsa": 1674.4,
-      "contadoconliqui": 1755.2,
-      "mayorista": 1625,
-      "cripto": 1741.99,
-      "tarjeta": 2145
+      "bolsa": 1662,
+      "contadoconliqui": 1755.8,
+      "mayorista": 1628,
+      "cripto": 1754.9,
+      "tarjeta": 2151.5
      }
     },
     "ultimaAlerta": "Contado con liquidación: bajó 2.2% → $1758.3"
@@ -6287,13 +6287,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-10",
-   "ultimaCorrida": "2026-12-10T14:00:19.248Z",
+   "ultimaCorrida": "2026-12-10T14:31:22.356Z",
    "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: trabajando · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
     "celu": {
-     "t": 1796911219248,
+     "t": 1796913082356,
      "redes_hoy": {
       "publicaciones": 3,
       "historias": 0,
@@ -6303,16 +6303,16 @@
       "errores": 8,
       "reinicios": 16,
       "ultimas": [
-       "09:38 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
-       "09:41 Guardado debug/pantalla_094124.png y .xml",
-       "10:00 Gringo: revisé 2737 seguidos, 0 mujeres para la lista",
-       "10:00 Gringo: 6 hombres para la lista",
        "10:00 ✔ Gringo: lista de 0 mujeres y 6 hombres para revisar",
        "10:00 LOTE capturas: subidas 1 a GitHub (capturas/20261210_1000)",
        "10:03 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
        "10:17 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
        "10:21 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
-       "10:42 Guardado debug/pantalla_104237.png y .xml"
+       "10:42 Guardado debug/pantalla_104237.png y .xml",
+       "11:01 Gringo: revisé 2645 seguidos, 0 mujeres para la lista",
+       "11:01 Gringo: 0 hombres para la lista",
+       "11:01 ✔ Gringo: lista de 0 mujeres y 0 hombres para revisar",
+       "11:01 LOTE capturas: subidas 1 a GitHub (capturas/20261210_1101)"
       ]
      }
     },
@@ -6902,16 +6902,16 @@
       "errores": 8,
       "reinicios": 16,
       "ultimas": [
-       "09:38 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
-       "09:41 Guardado debug/pantalla_094124.png y .xml",
-       "10:00 Gringo: revisé 2737 seguidos, 0 mujeres para la lista",
-       "10:00 Gringo: 6 hombres para la lista",
        "10:00 ✔ Gringo: lista de 0 mujeres y 6 hombres para revisar",
        "10:00 LOTE capturas: subidas 1 a GitHub (capturas/20261210_1000)",
        "10:03 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
        "10:17 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
        "10:21 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
-       "10:42 Guardado debug/pantalla_104237.png y .xml"
+       "10:42 Guardado debug/pantalla_104237.png y .xml",
+       "11:01 Gringo: revisé 2645 seguidos, 0 mujeres para la lista",
+       "11:01 Gringo: 0 hombres para la lista",
+       "11:01 ✔ Gringo: lista de 0 mujeres y 0 hombres para revisar",
+       "11:01 LOTE capturas: subidas 1 a GitHub (capturas/20261210_1101)"
       ]
      }
     }
@@ -10780,7 +10780,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 1841,
+   "corridas": 1842,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10789,7 +10789,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-10T14:03:56.794Z",
+   "ultimaCorrida": "2026-12-10T14:34:33.640Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -10799,7 +10799,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-10T14:03:56.794Z",
+    "ultimoChequeo": "2026-12-10T14:34:33.640Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-11": {
@@ -11210,16 +11210,16 @@
      },
      "2026-12-10": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       22,
-       22
+       23,
+       23
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       22,
-       22
+       23,
+       23
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       22,
-       22
+       23,
+       23
       ]
      }
     }
@@ -20880,7 +20880,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 1823,
+   "corridas": 1824,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -20889,13 +20889,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-10T14:03:56.794Z",
+   "ultimaCorrida": "2026-12-10T14:34:33.640Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-10",
-    "ultimoChequeo": "2026-12-10T14:03:56.794Z"
+    "ultimoChequeo": "2026-12-10T14:34:33.640Z"
    }
   },
   "feriados": {
@@ -21087,6 +21087,16 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-10T14:34:33.640Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-10T14:34:33.640Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-10T14:03:56.794Z",
    "quien": "Aumentos de servicios",
@@ -22576,16 +22586,6 @@
    "t": "2026-12-08T21:21:27.950Z",
    "quien": "Argentina: economía y obra pública",
    "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-08T21:21:27.950Z",
-   "quien": "Noticias de Villa María",
-   "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-08T21:21:27.950Z",
-   "quien": "Valor m² del Colegio de MMO",
-   "que": "entregó (sin IA)"
   }
  ],
  "pendientes": [],
@@ -23107,7 +23107,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-10T14:03:56.794Z",
+ "actualizado": "2026-12-10T14:34:33.640Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
