@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 1903,
+   "corridas": 1904,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-11",
-   "ultimaCorrida": "2026-12-11T21:08:43.628Z",
+   "ultimaCorrida": "2026-12-11T21:38:32.189Z",
    "resumen": "💵 Dólar hoy (10:40 hs)\n• Oficial: compra $1605 · venta $1655\n• Blue: compra $1650 · venta $1670\n• Bolsa: compra $1649.7 · venta $1659.1\n• Contado con liquidación: compra $1752 · venta $1756.3\n• Mayorista: compra $1619 ·",
    "informe": "data/informes/dolar/2026-12-11-1040.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1746.42,
      "tarjeta": 2151.5
     },
-    "ultimoChequeo": "2026-12-11T21:08:43.628Z",
+    "ultimoChequeo": "2026-12-11T21:38:32.189Z",
     "resumenFecha": "2026-12-11",
     "hist": {
      "2026-10-30": {
@@ -6280,7 +6280,7 @@
    "modelo": "Google Gemini · gemini-3.6-flash"
   },
   "celular_bot": {
-   "estado": "sin señal",
+   "estado": "listo",
    "corridas": 1,
    "fallas": 0,
    "fallasSeguidas": 0,
@@ -6296,32 +6296,32 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-11",
-   "ultimaCorrida": "2026-12-11T18:15:50.214Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 173 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
+   "ultimaCorrida": "2026-12-11T21:32:04.870Z",
+   "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: trabajando · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
     "celu": {
-     "t": 1797012950214,
+     "t": 1797024724870,
      "redes_hoy": {
       "publicaciones": 2,
       "historias": 0,
       "reels": 0,
       "seguidos": 0,
       "gringo": 0,
-      "errores": 12,
-      "reinicios": 24,
+      "errores": 15,
+      "reinicios": 30,
       "ultimas": [
-       "15:11 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «abrir el Menú de Facebook (el de la pest»: {'numero': None, 'listo': False, 'por_que': 'La imagen",
-       "15:11 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «abrir el Menú de Facebook (el de la pest»: {'numero': None, 'listo': False, 'por_que': 'La pantal",
-       "15:12 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «abrir el Menú de Facebook (el de la pest»: {'numero': None, 'listo': False, 'por_que': 'La imagen",
-       "15:12 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «abrir el Menú de Facebook (el de la pest»: {'numero': None, 'listo': False, 'por_que': 'La pantal",
-       "15:12 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «abrir el Menú de Facebook (el de la pest»: {'numero': None, 'listo': False, 'por_que': 'La imagen",
-       "15:12 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «abrir el Menú de Facebook (el de la pest»: {'numero': None, 'listo': False, 'por_que': 'La imagen",
-       "15:13 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «abrir el Menú de Facebook (el de la pest»: {'numero': None, 'listo': False, 'por_que': 'La imagen",
-       "15:13 LOTE: Facebook vuelve a quedar en la Página",
-       "15:13 LOTE: turno: no pude abrir el menú de Facebook",
-       "15:13 LOTE: no pude abrir el menú de Facebook (reintento en 20 min)"
+       "17:50 LOTE capturas: no pude subir cuenta_no_leida.jpg: <urlopen error [Errno 7] No address associated with hostname>",
+       "17:50 LOTE capturas: no pude subir cuenta_no_leida.xml: <urlopen error [Errno 7] No address associated with hostname>",
+       "17:50 LOTE capturas: subidas 2 a GitHub (capturas/20261211_1750)",
+       "17:50 No leo en qué cuenta está Instagram: vuelvo al inicio de Instagram y miro de nuevo (sin reiniciar)",
+       "17:51 No leo en qué cuenta está Instagram (intento 2/3). Reinicio Instagram.",
+       "17:52 No leo en qué cuenta está Instagram (intento 3/3). Reinicio Instagram.",
+       "17:53 Guardado debug/pantalla_175356.png y .xml",
+       "17:53 Aviso por Telegram no salió: <urlopen error [Errno 7] No address associated with hostname>",
+       "17:53 Gringo (prioridad): No quedó en la cuenta gringobosio (está en desconocida)",
+       "18:10 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea"
       ]
      }
     },
@@ -6929,19 +6929,19 @@
       "reels": 0,
       "seguidos": 0,
       "gringo": 0,
-      "errores": 12,
-      "reinicios": 24,
+      "errores": 15,
+      "reinicios": 30,
       "ultimas": [
-       "15:11 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «abrir el Menú de Facebook (el de la pest»: {'numero': None, 'listo': False, 'por_que': 'La imagen",
-       "15:11 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «abrir el Menú de Facebook (el de la pest»: {'numero': None, 'listo': False, 'por_que': 'La pantal",
-       "15:12 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «abrir el Menú de Facebook (el de la pest»: {'numero': None, 'listo': False, 'por_que': 'La imagen",
-       "15:12 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «abrir el Menú de Facebook (el de la pest»: {'numero': None, 'listo': False, 'por_que': 'La pantal",
-       "15:12 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «abrir el Menú de Facebook (el de la pest»: {'numero': None, 'listo': False, 'por_que': 'La imagen",
-       "15:12 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «abrir el Menú de Facebook (el de la pest»: {'numero': None, 'listo': False, 'por_que': 'La imagen",
-       "15:13 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «abrir el Menú de Facebook (el de la pest»: {'numero': None, 'listo': False, 'por_que': 'La imagen",
-       "15:13 LOTE: Facebook vuelve a quedar en la Página",
-       "15:13 LOTE: turno: no pude abrir el menú de Facebook",
-       "15:13 LOTE: no pude abrir el menú de Facebook (reintento en 20 min)"
+       "17:50 LOTE capturas: no pude subir cuenta_no_leida.jpg: <urlopen error [Errno 7] No address associated with hostname>",
+       "17:50 LOTE capturas: no pude subir cuenta_no_leida.xml: <urlopen error [Errno 7] No address associated with hostname>",
+       "17:50 LOTE capturas: subidas 2 a GitHub (capturas/20261211_1750)",
+       "17:50 No leo en qué cuenta está Instagram: vuelvo al inicio de Instagram y miro de nuevo (sin reiniciar)",
+       "17:51 No leo en qué cuenta está Instagram (intento 2/3). Reinicio Instagram.",
+       "17:52 No leo en qué cuenta está Instagram (intento 3/3). Reinicio Instagram.",
+       "17:53 Guardado debug/pantalla_175356.png y .xml",
+       "17:53 Aviso por Telegram no salió: <urlopen error [Errno 7] No address associated with hostname>",
+       "17:53 Gringo (prioridad): No quedó en la cuenta gringobosio (está en desconocida)",
+       "18:10 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea"
       ]
      }
     }
@@ -10852,7 +10852,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 1903,
+   "corridas": 1904,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10861,7 +10861,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-11T21:08:43.628Z",
+   "ultimaCorrida": "2026-12-11T21:38:32.189Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -10871,7 +10871,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-11T21:08:43.628Z",
+    "ultimoChequeo": "2026-12-11T21:38:32.189Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-12": {
@@ -11282,16 +11282,16 @@
      },
      "2026-12-11": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       36,
-       36
+       37,
+       37
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       36,
-       36
+       37,
+       37
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       36,
-       36
+       37,
+       37
       ]
      }
     }
@@ -21237,7 +21237,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 1885,
+   "corridas": 1886,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21246,13 +21246,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-11T21:08:43.628Z",
+   "ultimaCorrida": "2026-12-11T21:38:32.189Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-11",
-    "ultimoChequeo": "2026-12-11T21:08:43.628Z"
+    "ultimoChequeo": "2026-12-11T21:38:32.189Z"
    }
   },
   "feriados": {
@@ -21434,8 +21434,8 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-11",
-   "ultimaCorrida": "2026-12-11T18:13:00.000Z",
-   "resumen": "Publicando · hoy: 2 · error 15:13: no pude abrir el menú de Facebook · grupos: TRATO HECHO VILLA MARIA 3, TRATO HECHO VILLA NUEVA 1, Clasificados Villa Nueva, ventas en cordoba",
+   "ultimaCorrida": "2026-12-11T19:49:00.000Z",
+   "resumen": "Publicando · hoy: 2 · error 16:49: no pude abrir el menú de Facebook · grupos: TRATO HECHO VILLA MARIA 3, TRATO HECHO VILLA NUEVA 1, Clasificados Villa Nueva, ventas en cordoba",
    "informe": null,
    "pausado": false,
    "memoria": {
@@ -21444,6 +21444,16 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-11T21:38:32.189Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-11T21:38:32.189Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-11T21:08:43.628Z",
    "quien": "Clientes y licitaciones",
@@ -22933,16 +22943,6 @@
    "t": "2026-12-10T13:33:46.026Z",
    "quien": "Oficina",
    "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-12-10T13:03:40.876Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-12-10T13:03:40.876Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
   }
  ],
  "pendientes": [],
@@ -23464,7 +23464,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-11T21:08:43.628Z",
+ "actualizado": "2026-12-11T21:38:32.189Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
