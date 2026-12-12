@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 1943,
+   "corridas": 1944,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-12",
-   "ultimaCorrida": "2026-12-12T17:16:42.892Z",
+   "ultimaCorrida": "2026-12-12T17:46:38.960Z",
    "resumen": "💵 Dólar hoy (10:49 hs)\n• Oficial: compra $1605 · venta $1655\n• Blue: compra $1660 · venta $1680\n• Bolsa: compra $1650.8 · venta $1665.4\n• Contado con liquidación: compra $1758.9 · venta $1761.2\n• Mayorista: compra $1620",
    "informe": "data/informes/dolar/2026-12-12-1049.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1757.29,
      "tarjeta": 2151.5
     },
-    "ultimoChequeo": "2026-12-12T17:16:42.892Z",
+    "ultimoChequeo": "2026-12-12T17:46:38.960Z",
     "resumenFecha": "2026-12-12",
     "hist": {
      "2026-10-30": {
@@ -6097,7 +6097,7 @@
    "nivel": 1,
    "ultimaFecha": "2026-12-12",
    "ultimaCorrida": "2026-12-12T03:27:30.368Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 829 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
+   "resumen": "📱 Celu bot · 🔴 no responde hace 859 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
@@ -10695,7 +10695,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 1943,
+   "corridas": 1944,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10704,7 +10704,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-12T17:16:42.892Z",
+   "ultimaCorrida": "2026-12-12T17:46:38.960Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -10714,7 +10714,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-12T17:16:42.892Z",
+    "ultimoChequeo": "2026-12-12T17:46:38.960Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-13": {
@@ -11125,16 +11125,16 @@
      },
      "2026-12-12": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       29,
-       29
+       30,
+       30
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       29,
-       29
+       30,
+       30
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       29,
-       29
+       30,
+       30
       ]
      }
     }
@@ -20646,7 +20646,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 1925,
+   "corridas": 1926,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -20655,13 +20655,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-12T17:16:42.892Z",
+   "ultimaCorrida": "2026-12-12T17:46:38.960Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-12",
-    "ultimoChequeo": "2026-12-12T17:16:42.892Z"
+    "ultimoChequeo": "2026-12-12T17:46:38.960Z"
    }
   },
   "feriados": {
@@ -20853,6 +20853,21 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-12T17:46:38.960Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-12T17:46:38.960Z",
+   "quien": "Mesa de entrada",
+   "que": "Telegram no entregó mensajes (getUpdates: sin conexión (fetch failed))"
+  },
+  {
+   "t": "2026-12-12T17:46:38.960Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-12T17:16:42.892Z",
    "quien": "Aumentos de servicios",
@@ -22337,21 +22352,6 @@
    "t": "2026-12-11T03:57:52.833Z",
    "quien": "Mesa de entrada",
    "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-12-11T03:57:52.833Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-12-11T03:28:28.184Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-12-11T03:28:28.184Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
   }
  ],
  "pendientes": [],
@@ -22873,7 +22873,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-12T17:16:42.892Z",
+ "actualizado": "2026-12-12T17:46:38.960Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
