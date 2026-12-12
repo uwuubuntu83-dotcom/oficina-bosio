@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 1919,
+   "corridas": 1920,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-11",
-   "ultimaCorrida": "2026-12-12T05:22:52.996Z",
+   "ultimaCorrida": "2026-12-12T05:52:41.154Z",
    "resumen": "💵 Dólar hoy (10:40 hs)\n• Oficial: compra $1605 · venta $1655\n• Blue: compra $1650 · venta $1670\n• Bolsa: compra $1649.7 · venta $1659.1\n• Contado con liquidación: compra $1752 · venta $1756.3\n• Mayorista: compra $1619 ·",
    "informe": "data/informes/dolar/2026-12-11-1040.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1755.01,
      "tarjeta": 2151.5
     },
-    "ultimoChequeo": "2026-12-12T05:22:52.996Z",
+    "ultimoChequeo": "2026-12-12T05:52:41.154Z",
     "resumenFecha": "2026-12-11",
     "hist": {
      "2026-10-30": {
@@ -432,7 +432,7 @@
       "bolsa": 1665.4,
       "contadoconliqui": 1761.2,
       "mayorista": 1629,
-      "cripto": 1755.01,
+      "cripto": 1758.5,
       "tarjeta": 2151.5
      }
     },
@@ -6302,7 +6302,7 @@
    "nivel": 1,
    "ultimaFecha": "2026-12-12",
    "ultimaCorrida": "2026-12-12T03:27:30.368Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 115 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
+   "resumen": "📱 Celu bot · 🔴 no responde hace 145 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
@@ -10930,7 +10930,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 1919,
+   "corridas": 1920,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10939,7 +10939,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-12T05:22:52.996Z",
+   "ultimaCorrida": "2026-12-12T05:52:41.154Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -10949,7 +10949,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-12T05:22:52.996Z",
+    "ultimoChequeo": "2026-12-12T05:52:41.154Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-13": {
@@ -11360,16 +11360,16 @@
      },
      "2026-12-12": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       5,
-       5
+       6,
+       6
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       5,
-       5
+       6,
+       6
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       5,
-       5
+       6,
+       6
       ]
      }
     }
@@ -21392,7 +21392,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 1901,
+   "corridas": 1902,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21401,13 +21401,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-12T05:22:52.996Z",
+   "ultimaCorrida": "2026-12-12T05:52:41.154Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-11",
-    "ultimoChequeo": "2026-12-12T05:22:52.996Z"
+    "ultimoChequeo": "2026-12-12T05:52:41.154Z"
    }
   },
   "feriados": {
@@ -21599,6 +21599,16 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-12T05:52:41.154Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-12T05:52:41.154Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-12T05:22:52.996Z",
    "quien": "Aumentos de servicios",
@@ -23088,16 +23098,6 @@
    "t": "2026-12-10T22:02:02.867Z",
    "quien": "Mundo: salud y ciencia",
    "que": "no pude leer «China salud avance médico»: respondió 503"
-  },
-  {
-   "t": "2026-12-10T22:02:02.867Z",
-   "quien": "Mundo: tecnología",
-   "que": "no pude leer «Europa tecnología»: respondió 503"
-  },
-  {
-   "t": "2026-12-10T22:02:02.867Z",
-   "quien": "Mundo: tecnología",
-   "que": "no pude leer «Corea del Sur tecnología»: respondió 503"
   }
  ],
  "pendientes": [],
@@ -23619,7 +23619,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-12T05:22:52.996Z",
+ "actualizado": "2026-12-12T05:52:41.154Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
