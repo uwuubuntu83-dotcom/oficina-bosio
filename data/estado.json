@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 1917,
+   "corridas": 1918,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-11",
-   "ultimaCorrida": "2026-12-12T04:22:36.634Z",
+   "ultimaCorrida": "2026-12-12T04:52:43.538Z",
    "resumen": "💵 Dólar hoy (10:40 hs)\n• Oficial: compra $1605 · venta $1655\n• Blue: compra $1650 · venta $1670\n• Bolsa: compra $1649.7 · venta $1659.1\n• Contado con liquidación: compra $1752 · venta $1756.3\n• Mayorista: compra $1619 ·",
    "informe": "data/informes/dolar/2026-12-11-1040.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1755.01,
      "tarjeta": 2151.5
     },
-    "ultimoChequeo": "2026-12-12T04:22:36.634Z",
+    "ultimoChequeo": "2026-12-12T04:52:43.538Z",
     "resumenFecha": "2026-12-11",
     "hist": {
      "2026-10-30": {
@@ -6301,7 +6301,7 @@
    "nivel": 1,
    "ultimaFecha": "2026-12-12",
    "ultimaCorrida": "2026-12-12T03:27:30.368Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 55 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
+   "resumen": "📱 Celu bot · 🔴 no responde hace 85 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
@@ -10917,7 +10917,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 1917,
+   "corridas": 1918,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10926,7 +10926,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-12T04:22:36.634Z",
+   "ultimaCorrida": "2026-12-12T04:52:43.538Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -10936,7 +10936,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-12T04:22:36.634Z",
+    "ultimoChequeo": "2026-12-12T04:52:43.538Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-13": {
@@ -11347,16 +11347,16 @@
      },
      "2026-12-12": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       3,
-       3
+       4,
+       4
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       3,
-       3
+       4,
+       4
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       3,
-       3
+       4,
+       4
       ]
      }
     }
@@ -21379,7 +21379,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 1899,
+   "corridas": 1900,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21388,13 +21388,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-12T04:22:36.634Z",
+   "ultimaCorrida": "2026-12-12T04:52:43.538Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-11",
-    "ultimoChequeo": "2026-12-12T04:22:36.634Z"
+    "ultimoChequeo": "2026-12-12T04:52:43.538Z"
    }
   },
   "feriados": {
@@ -21566,7 +21566,7 @@
    "memoria": {}
   },
   "lote_fb": {
-   "estado": "falló",
+   "estado": "sin señal",
    "corridas": 0,
    "fallas": 0,
    "fallasSeguidas": 0,
@@ -21581,11 +21581,26 @@
    "informe": null,
    "pausado": false,
    "memoria": {
-    "avisoSinSenal": "2026-12-10T22:46:00.000Z"
+    "avisoSinSenal": "2026-12-12T00:51:00.000Z"
    }
   }
  },
  "log": [
+  {
+   "t": "2026-12-12T04:52:43.538Z",
+   "quien": "Mantenimiento",
+   "que": "Venta del lote (Facebook) no da señales hace 242 min"
+  },
+  {
+   "t": "2026-12-12T04:52:43.538Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-12T04:52:43.538Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-12T04:22:36.634Z",
    "quien": "Mantenimiento",
@@ -23070,21 +23085,6 @@
    "t": "2026-12-10T22:02:02.867Z",
    "quien": "Mundo: economía",
    "que": "no pude leer «India Brasil economía»: respondió 503"
-  },
-  {
-   "t": "2026-12-10T22:02:02.867Z",
-   "quien": "Mundo: economía",
-   "que": "no pude leer «Europa economía»: respondió 503"
-  },
-  {
-   "t": "2026-12-10T22:02:02.867Z",
-   "quien": "Mundo: economía",
-   "que": "no pude leer «Rusia economía»: respondió 503"
-  },
-  {
-   "t": "2026-12-10T22:02:02.867Z",
-   "quien": "Mundo: economía",
-   "que": "no pude leer «Estados Unidos economía»: respondió 503"
   }
  ],
  "pendientes": [],
@@ -23606,7 +23606,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-12T04:22:36.634Z",
+ "actualizado": "2026-12-12T04:52:43.538Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
