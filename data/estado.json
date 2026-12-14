@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 2039,
+   "corridas": 2040,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-14",
-   "ultimaCorrida": "2026-12-14T18:12:34.316Z",
+   "ultimaCorrida": "2026-12-14T18:42:47.332Z",
    "resumen": "💵 Dólar hoy (10:43 hs)\n• Oficial: compra $1605 · venta $1655\n• Blue: compra $1660 · venta $1680\n• Bolsa: compra $1650.8 · venta $1665.4\n• Contado con liquidación: compra $1758.9 · venta $1761.2\n• Mayorista: compra $1620",
    "informe": "data/informes/dolar/2026-12-14-1043.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1754.36,
      "tarjeta": 2151.5
     },
-    "ultimoChequeo": "2026-12-14T18:12:34.316Z",
+    "ultimoChequeo": "2026-12-14T18:42:47.332Z",
     "resumenFecha": "2026-12-14",
     "hist": {
      "2026-10-30": {
@@ -6188,7 +6188,7 @@
    "modelo": "Google Gemini · gemini-3.6-flash"
   },
   "celular_bot": {
-   "estado": "falló",
+   "estado": "listo",
    "corridas": 1,
    "fallas": 0,
    "fallasSeguidas": 0,
@@ -6204,13 +6204,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-14",
-   "ultimaCorrida": "2026-12-14T18:11:19.165Z",
-   "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: parado · ",
+   "ultimaCorrida": "2026-12-14T18:42:04.223Z",
+   "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: trabajando · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
     "celu": {
-     "t": 1797271879165,
+     "t": 1797273724223,
      "redes_hoy": {
       "publicaciones": 0,
       "historias": 0,
@@ -6219,7 +6219,16 @@
       "gringo": 0,
       "errores": 0,
       "reinicios": 0,
-      "ultimas": []
+      "ultimas": [
+       "15:21 adb connect 127.0.0.1:5555: already connected to 127.0.0.1:5555",
+       "15:21 Celular conectado: SM-A515F | pantalla 1080x2400",
+       "15:21 ⭐ MODO PRIORIDAD (240): sólo publico el lote en Facebook y dejo de seguir en @gringobosio. Todo lo demás, frenado.",
+       "15:21 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
+       "15:21 LOTE: no pude volver a la Página: device offline",
+       "15:21 LOTE: turno: Remote end closed connection without response",
+       "15:21 LOTE: Remote end closed connection without response (reintento en 20 min)",
+       "15:23 Guardado debug/pantalla_152306.png y .xml"
+      ]
      }
     },
     "avisoSinSenal": "2026-12-12T03:27:30.368Z",
@@ -6866,7 +6875,16 @@
       "gringo": 0,
       "errores": 0,
       "reinicios": 0,
-      "ultimas": []
+      "ultimas": [
+       "15:21 adb connect 127.0.0.1:5555: already connected to 127.0.0.1:5555",
+       "15:21 Celular conectado: SM-A515F | pantalla 1080x2400",
+       "15:21 ⭐ MODO PRIORIDAD (240): sólo publico el lote en Facebook y dejo de seguir en @gringobosio. Todo lo demás, frenado.",
+       "15:21 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
+       "15:21 LOTE: no pude volver a la Página: device offline",
+       "15:21 LOTE: turno: Remote end closed connection without response",
+       "15:21 LOTE: Remote end closed connection without response (reintento en 20 min)",
+       "15:23 Guardado debug/pantalla_152306.png y .xml"
+      ]
      }
     }
    },
@@ -10746,7 +10764,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 2039,
+   "corridas": 2040,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10755,7 +10773,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-14T18:12:34.316Z",
+   "ultimaCorrida": "2026-12-14T18:42:47.332Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -10765,7 +10783,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-14T18:12:34.316Z",
+    "ultimoChequeo": "2026-12-14T18:42:47.332Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-15": {
@@ -11176,16 +11194,16 @@
      },
      "2026-12-14": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       29,
-       29
+       30,
+       30
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       29,
-       29
+       30,
+       30
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       29,
-       29
+       30,
+       30
       ]
      }
     }
@@ -20742,7 +20760,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 2021,
+   "corridas": 2022,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -20751,13 +20769,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-14T18:12:34.316Z",
+   "ultimaCorrida": "2026-12-14T18:42:47.332Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-14",
-    "ultimoChequeo": "2026-12-14T18:12:34.316Z"
+    "ultimoChequeo": "2026-12-14T18:42:47.332Z"
    }
   },
   "feriados": {
@@ -20929,7 +20947,7 @@
    "memoria": {}
   },
   "lote_fb": {
-   "estado": "sin señal",
+   "estado": "falló",
    "corridas": 0,
    "fallas": 0,
    "fallasSeguidas": 0,
@@ -20938,9 +20956,9 @@
    "likes": 0,
    "dislikes": 0,
    "nivel": 1,
-   "ultimaFecha": "2026-12-11",
-   "ultimaCorrida": "2026-12-12T00:51:00.000Z",
-   "resumen": "Publicando · hoy: 2 · error 21:51: no pude abrir el menú de Facebook · grupos: TRATO HECHO VILLA MARIA 3, TRATO HECHO VILLA NUEVA 1, Clasificados Villa Nueva, ventas en cordoba",
+   "ultimaFecha": "2026-12-14",
+   "ultimaCorrida": "2026-12-14T18:21:00.000Z",
+   "resumen": "Publicando · hoy: 0 · error 15:21: Remote end closed connection without response · grupos: TRATO HECHO VILLA MARIA 3, TRATO HECHO VILLA NUEVA 1, Clasificados Villa Nueva, ventas en cordoba",
    "informe": null,
    "pausado": false,
    "memoria": {
@@ -20949,6 +20967,16 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-14T18:42:47.332Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-14T18:42:47.332Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-14T18:12:34.316Z",
    "quien": "Aumentos de servicios",
@@ -22438,16 +22466,6 @@
    "t": "2026-12-12T23:11:43.216Z",
    "quien": "Argentina: economía y obra pública",
    "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-12T23:11:43.216Z",
-   "quien": "Noticias de Villa María",
-   "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-12T23:11:43.216Z",
-   "quien": "Valor m² del Colegio de MMO",
-   "que": "entregó (sin IA)"
   }
  ],
  "pendientes": [],
@@ -22969,7 +22987,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-14T18:12:34.316Z",
+ "actualizado": "2026-12-14T18:42:47.332Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
