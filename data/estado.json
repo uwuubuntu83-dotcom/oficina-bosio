@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 2023,
+   "corridas": 2024,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-13",
-   "ultimaCorrida": "2026-12-14T10:14:36.630Z",
+   "ultimaCorrida": "2026-12-14T10:44:40.345Z",
    "resumen": "💵 Dólar hoy (10:43 hs)\n• Oficial: compra $1605 · venta $1655\n• Blue: compra $1660 · venta $1680\n• Bolsa: compra $1650.8 · venta $1665.4\n• Contado con liquidación: compra $1758.9 · venta $1761.2\n• Mayorista: compra $1620",
    "informe": "data/informes/dolar/2026-12-13-1043.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1758.71,
      "tarjeta": 2151.5
     },
-    "ultimoChequeo": "2026-12-14T10:14:36.630Z",
+    "ultimoChequeo": "2026-12-14T10:44:40.345Z",
     "resumenFecha": "2026-12-13",
     "hist": {
      "2026-10-30": {
@@ -6273,7 +6273,7 @@
    "modelo": "Google Gemini · gemini-3.6-flash"
   },
   "celular_bot": {
-   "estado": "sin señal",
+   "estado": "falló",
    "corridas": 1,
    "fallas": 0,
    "fallasSeguidas": 0,
@@ -6288,30 +6288,23 @@
    "likes": 0,
    "dislikes": 0,
    "nivel": 1,
-   "ultimaFecha": "2026-12-12",
-   "ultimaCorrida": "2026-12-12T03:27:30.368Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 3287 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
+   "ultimaFecha": "2026-12-14",
+   "ultimaCorrida": "2026-12-14T10:44:31.257Z",
+   "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: parado · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
     "celu": {
-     "t": 1797046050368,
+     "t": 1797245071257,
      "redes_hoy": {
       "publicaciones": 0,
       "historias": 0,
       "reels": 0,
       "seguidos": 0,
       "gringo": 0,
-      "errores": 1,
-      "reinicios": 2,
-      "ultimas": [
-       "00:04 LOTE capturas: subidas 2 a GitHub (capturas/20261212_0004)",
-       "00:04 No leo en qué cuenta está Instagram: vuelvo al inicio de Instagram y miro de nuevo (sin reiniciar)",
-       "00:06 No leo en qué cuenta está Instagram (intento 2/3). Reinicio Instagram.",
-       "00:07 No leo en qué cuenta está Instagram (intento 3/3). Reinicio Instagram.",
-       "00:10 Guardado debug/pantalla_001027.png y .xml",
-       "00:10 Gringo (prioridad): No quedó en la cuenta gringobosio (está en desconocida)"
-      ]
+      "errores": 0,
+      "reinicios": 0,
+      "ultimas": []
      }
     },
     "avisoSinSenal": "2026-12-12T03:27:30.368Z",
@@ -6949,6 +6942,16 @@
        "00:10 Guardado debug/pantalla_001027.png y .xml",
        "00:10 Gringo (prioridad): No quedó en la cuenta gringobosio (está en desconocida)"
       ]
+     },
+     "2026-12-14": {
+      "publicaciones": 0,
+      "historias": 0,
+      "reels": 0,
+      "seguidos": 0,
+      "gringo": 0,
+      "errores": 0,
+      "reinicios": 0,
+      "ultimas": []
      }
     }
    },
@@ -10756,7 +10759,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 2023,
+   "corridas": 2024,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10765,7 +10768,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-14T10:14:36.630Z",
+   "ultimaCorrida": "2026-12-14T10:44:40.345Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -10775,7 +10778,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-14T10:14:36.630Z",
+    "ultimoChequeo": "2026-12-14T10:44:40.345Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-15": {
@@ -11186,16 +11189,16 @@
      },
      "2026-12-14": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       13,
-       13
+       14,
+       14
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       13,
-       13
+       14,
+       14
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       13,
-       13
+       14,
+       14
       ]
      }
     }
@@ -21252,7 +21255,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 2005,
+   "corridas": 2006,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21261,13 +21264,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-14T10:14:36.630Z",
+   "ultimaCorrida": "2026-12-14T10:44:40.345Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-13",
-    "ultimoChequeo": "2026-12-14T10:14:36.630Z"
+    "ultimoChequeo": "2026-12-14T10:44:40.345Z"
    }
   },
   "feriados": {
@@ -21455,6 +21458,16 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-14T10:44:40.345Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-14T10:44:40.345Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-14T10:14:36.630Z",
    "quien": "Jefe de obra",
@@ -22944,16 +22957,6 @@
    "t": "2026-12-12T12:49:39.283Z",
    "quien": "Oficina",
    "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-12-12T12:20:41.576Z",
-   "quien": "Lo último en tecnología",
-   "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-12T12:20:41.576Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
   }
  ],
  "pendientes": [],
@@ -23466,7 +23469,7 @@
   "buzonAvisado": "2026-10-30T13:35:53.482Z",
   "celuAvisosOficina": "2026-10-30T21:27:53.966Z",
   "linkPin": "2026-10-31T19:12:57.175Z",
-  "buenDia": "2026-12-13"
+  "buenDia": "2026-12-14"
  },
  "consumo": {
   "fecha": "2026-12-14",
@@ -23475,7 +23478,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-14T10:14:36.630Z",
+ "actualizado": "2026-12-14T10:44:40.345Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
