@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 2185,
+   "corridas": 2186,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-17",
-   "ultimaCorrida": "2026-12-17T19:59:52.385Z",
+   "ultimaCorrida": "2026-12-17T20:29:32.511Z",
    "resumen": "💵 Dólar hoy (10:37 hs)\n• Oficial: compra $1595 · venta $1645\n• Blue: compra $1680 · venta $1700\n• Bolsa: compra $1648.5 · venta $1653.6\n• Contado con liquidación: compra $1743.8 · venta $1746.3\n• Mayorista: compra $1609",
    "informe": "data/informes/dolar/2026-12-17-1037.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1747.42,
      "tarjeta": 2138.5
     },
-    "ultimoChequeo": "2026-12-17T19:59:52.385Z",
+    "ultimoChequeo": "2026-12-17T20:29:32.511Z",
     "resumenFecha": "2026-12-17",
     "hist": {
      "2026-10-30": {
@@ -474,10 +474,10 @@
      "2026-12-17": {
       "oficial": 1645,
       "blue": 1695,
-      "bolsa": 1651.8,
-      "contadoconliqui": 1744.8,
+      "bolsa": 1678.5,
+      "contadoconliqui": 1746.7,
       "mayorista": 1619,
-      "cripto": 1742.93,
+      "cripto": 1738.93,
       "tarjeta": 2138.5
      }
     },
@@ -6300,32 +6300,32 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-17",
-   "ultimaCorrida": "2026-12-17T19:55:42.892Z",
+   "ultimaCorrida": "2026-12-17T20:26:46.395Z",
    "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: trabajando · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
     "celu": {
-     "t": 1797537342892,
+     "t": 1797539206395,
      "redes_hoy": {
       "publicaciones": 13,
       "historias": 18,
       "reels": 12,
-      "seguidos": 36,
+      "seguidos": 41,
       "gringo": 0,
-      "errores": 127,
+      "errores": 131,
       "reinicios": 6,
       "ultimas": [
-       "16:46 No se abrió la lista de cuentas (intento 3/3)",
-       "16:46 Guardado debug/pantalla_164631.png y .xml",
-       "16:46 Guardado debug/pantalla_164646.png y .xml",
-       "16:46 ⚠ No pude volver a @maestromayordeobrasjb (No quedó en la cuenta maestromayordeobrasjb (está en soycordobes.jpg)). Reintento en la próxima tarea.",
-       "16:48 Facebook: el video no es de obra (o la IA dijo que no): no lo comparto",
-       "16:48 Error en fb_historia: {'code': -32002, 'data': \"Selector [description='Reel de Mamita Construccion,Hace 51\\\\xa0sem,Buena máquina de tarrajeo #reels ",
-       "16:48 Guardado debug/pantalla_164848.png y .xml",
-       "16:48 adb connect 127.0.0.1:5555: already connected to 127.0.0.1:5555",
-       "16:48 Celular conectado: SM-A515F | pantalla 1080x2400",
-       "16:54 ✔ Memes: seguido (1/6) seguidores de @memesargentina_ok"
+       "17:18 Guardado debug/pantalla_171816.png y .xml",
+       "17:18 Error en obra_historia: No quedó en la cuenta maestromayordeobrasjb (está en soycordobes.jpg)",
+       "17:18 Guardado debug/pantalla_171818.png y .xml",
+       "17:18 adb connect 127.0.0.1:5555: already connected to 127.0.0.1:5555",
+       "17:18 Celular conectado: SM-A515F | pantalla 1080x2400",
+       "17:23 Guardado debug/pantalla_172300.png y .xml",
+       "17:23 Chat: 0 reels en el chat, 0 sin subir",
+       "17:25 Memes: tocado 'Descargar', esperando que baje el video...",
+       "17:26 Memes: reel descargado (8530 KB) de @momsy.jro",
+       "17:26 Memes: descripción lista (5 hashtags)"
       ]
      }
     },
@@ -7032,21 +7032,21 @@
       "publicaciones": 13,
       "historias": 18,
       "reels": 12,
-      "seguidos": 36,
+      "seguidos": 41,
       "gringo": 0,
-      "errores": 127,
+      "errores": 131,
       "reinicios": 6,
       "ultimas": [
-       "16:46 No se abrió la lista de cuentas (intento 3/3)",
-       "16:46 Guardado debug/pantalla_164631.png y .xml",
-       "16:46 Guardado debug/pantalla_164646.png y .xml",
-       "16:46 ⚠ No pude volver a @maestromayordeobrasjb (No quedó en la cuenta maestromayordeobrasjb (está en soycordobes.jpg)). Reintento en la próxima tarea.",
-       "16:48 Facebook: el video no es de obra (o la IA dijo que no): no lo comparto",
-       "16:48 Error en fb_historia: {'code': -32002, 'data': \"Selector [description='Reel de Mamita Construccion,Hace 51\\\\xa0sem,Buena máquina de tarrajeo #reels ",
-       "16:48 Guardado debug/pantalla_164848.png y .xml",
-       "16:48 adb connect 127.0.0.1:5555: already connected to 127.0.0.1:5555",
-       "16:48 Celular conectado: SM-A515F | pantalla 1080x2400",
-       "16:54 ✔ Memes: seguido (1/6) seguidores de @memesargentina_ok"
+       "17:18 Guardado debug/pantalla_171816.png y .xml",
+       "17:18 Error en obra_historia: No quedó en la cuenta maestromayordeobrasjb (está en soycordobes.jpg)",
+       "17:18 Guardado debug/pantalla_171818.png y .xml",
+       "17:18 adb connect 127.0.0.1:5555: already connected to 127.0.0.1:5555",
+       "17:18 Celular conectado: SM-A515F | pantalla 1080x2400",
+       "17:23 Guardado debug/pantalla_172300.png y .xml",
+       "17:23 Chat: 0 reels en el chat, 0 sin subir",
+       "17:25 Memes: tocado 'Descargar', esperando que baje el video...",
+       "17:26 Memes: reel descargado (8530 KB) de @momsy.jro",
+       "17:26 Memes: descripción lista (5 hashtags)"
       ]
      }
     }
@@ -11155,7 +11155,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 2185,
+   "corridas": 2186,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -11164,7 +11164,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-17T19:59:52.385Z",
+   "ultimaCorrida": "2026-12-17T20:29:32.511Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -11174,7 +11174,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-17T19:59:52.385Z",
+    "ultimoChequeo": "2026-12-17T20:29:32.511Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-18": {
@@ -11585,16 +11585,16 @@
      },
      "2026-12-17": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       34,
-       34
+       35,
+       35
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       34,
-       34
+       35,
+       35
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       34,
-       34
+       35,
+       35
       ]
      }
     }
@@ -21491,7 +21491,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 2167,
+   "corridas": 2168,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21500,13 +21500,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-17T19:59:52.385Z",
+   "ultimaCorrida": "2026-12-17T20:29:32.511Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-17",
-    "ultimoChequeo": "2026-12-17T19:59:52.385Z"
+    "ultimoChequeo": "2026-12-17T20:29:32.511Z"
    }
   },
   "feriados": {
@@ -21698,6 +21698,16 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-17T20:29:32.511Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-17T20:29:32.511Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-17T19:59:52.385Z",
    "quien": "Argentina: economía y obra pública",
@@ -23187,16 +23197,6 @@
    "t": "2026-12-16T06:05:38.522Z",
    "quien": "Oficina",
    "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-12-16T05:35:28.963Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-12-16T05:35:28.963Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
   }
  ],
  "pendientes": [],
@@ -23718,7 +23718,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-17T19:59:52.385Z",
+ "actualizado": "2026-12-17T20:29:32.511Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
