@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 2147,
+   "corridas": 2148,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-16",
-   "ultimaCorrida": "2026-12-17T00:49:43.800Z",
+   "ultimaCorrida": "2026-12-17T01:20:03.900Z",
    "resumen": "💵 Dólar hoy (10:33 hs)\n• Oficial: compra $1600 · venta $1650\n• Blue: compra $1685 · venta $1705\n• Bolsa: compra $1649.2 · venta $1672.6\n• Contado con liquidación: compra $1756.3 · venta $1759.9\n• Mayorista: compra $1616",
    "informe": "data/informes/dolar/2026-12-16-1033.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1758.95,
      "tarjeta": 2145
     },
-    "ultimoChequeo": "2026-12-17T00:49:43.800Z",
+    "ultimoChequeo": "2026-12-17T01:20:03.900Z",
     "resumenFecha": "2026-12-16",
     "hist": {
      "2026-10-30": {
@@ -6116,7 +6116,7 @@
    "modelo": "Google Gemini · gemini-3.6-flash"
   },
   "celular_bot": {
-   "estado": "listo",
+   "estado": "sin señal",
    "corridas": 1,
    "fallas": 0,
    "fallasSeguidas": 0,
@@ -6133,7 +6133,7 @@
    "nivel": 1,
    "ultimaFecha": "2026-12-16",
    "ultimaCorrida": "2026-12-17T00:36:15.630Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 13 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
+   "resumen": "📱 Celu bot · 🔴 no responde hace 44 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
@@ -6161,7 +6161,7 @@
       ]
      }
     },
-    "avisoSinSenal": "2026-12-16T22:41:12.060Z",
+    "avisoSinSenal": "2026-12-17T00:36:15.630Z",
     "diario": {
      "2026-10-30": {
       "publicaciones": 21,
@@ -10930,7 +10930,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 2147,
+   "corridas": 2148,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10939,7 +10939,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-17T00:49:43.800Z",
+   "ultimaCorrida": "2026-12-17T01:20:03.900Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -10949,7 +10949,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-17T00:49:43.800Z",
+    "ultimoChequeo": "2026-12-17T01:20:03.900Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-17": {
@@ -11360,16 +11360,16 @@
      },
      "2026-12-16": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       44,
-       44
+       45,
+       45
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       44,
-       44
+       45,
+       45
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       44,
-       44
+       45,
+       45
       ]
      }
     }
@@ -20665,7 +20665,7 @@
   },
   "informe_redes": {
    "estado": "listo",
-   "corridas": 45,
+   "corridas": 46,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -20673,17 +20673,19 @@
    "likes": 0,
    "dislikes": 0,
    "nivel": 1,
-   "ultimaFecha": "2026-12-15",
-   "ultimaCorrida": "2026-12-16T01:27:43.107Z",
-   "resumen": "🧾 Informe del día del celu bot\n\n📱 Celu bot · 🔴 no responde hace 317 min (revisá la depuración inalámbrica)\nBot de Instagram: trabajando\n\nHoy: 0 publicaciones · 0 historias · 0 reels/reposts · 0 seguidos · 0 dejados de",
-   "informe": "data/informes/informe_redes/2026-12-15-2227.md",
+   "ultimaFecha": "2026-12-16",
+   "ultimaCorrida": "2026-12-17T01:20:03.900Z",
+   "resumen": "🧾 Informe del día del celu bot\n\n📱 Celu bot · 🔴 no responde hace 44 min (revisá la depuración inalámbrica)\nBot de Instagram: trabajando\n\nHoy: 1 publicaciones · 0 historias · 0 reels/reposts · 0 seguidos · 0 dejados de ",
+   "informe": "data/informes/informe_redes/2026-12-16-2220.md",
    "pausado": false,
    "memoria": {
     "horas": {
      "fecha": "2026-12-16",
-     "hechas": []
+     "hechas": [
+      "22:00"
+     ]
     },
-    "ultimoChequeo": "2026-12-16T01:27:43.107Z"
+    "ultimoChequeo": "2026-12-17T01:20:03.900Z"
    }
   },
   "yt_tendencias": {
@@ -20923,7 +20925,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 2129,
+   "corridas": 2130,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -20932,13 +20934,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-17T00:49:43.800Z",
+   "ultimaCorrida": "2026-12-17T01:20:03.900Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-16",
-    "ultimoChequeo": "2026-12-17T00:49:43.800Z"
+    "ultimoChequeo": "2026-12-17T01:20:03.900Z"
    }
   },
   "feriados": {
@@ -21130,6 +21132,26 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-17T01:20:03.900Z",
+   "quien": "Informe del celu",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-12-17T01:20:03.900Z",
+   "quien": "Mantenimiento",
+   "que": "Celular bot (Instagram) no da señales hace 44 min"
+  },
+  {
+   "t": "2026-12-17T01:20:03.900Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-17T01:20:03.900Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-17T00:49:43.800Z",
    "quien": "Lo último en tecnología",
@@ -22609,31 +22631,10 @@
    "t": "2026-12-15T15:30:48.524Z",
    "quien": "Noticias de Villa María",
    "que": "no pude leer «\"Villa María Ya\"»: respondió 429"
-  },
-  {
-   "t": "2026-12-15T15:30:48.524Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-12-15T15:30:48.524Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-12-15T15:00:40.087Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-12-15T15:00:40.087Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
   }
  ],
  "pendientes": [],
  "mensajes": {
-  "3633": "licitaciones",
   "3634": "mundo_economia",
   "3635": "mundo_economia",
   "3636": "mundo_tecnologia",
@@ -23132,7 +23133,8 @@
   "4189": "vencimientos",
   "4190": "tarifas",
   "4191": "noticias_tec",
-  "4192": "noticias_tec"
+  "4192": "noticias_tec",
+  "4194": "informe_redes"
  },
  "tgOffset": 196508534,
  "hechos": {
@@ -23150,7 +23152,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-17T00:49:43.800Z",
+ "actualizado": "2026-12-17T01:20:03.900Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
