@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 2242,
+   "corridas": 2243,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-18",
-   "ultimaCorrida": "2026-12-19T02:12:48.284Z",
+   "ultimaCorrida": "2026-12-19T02:41:48.021Z",
    "resumen": "💵 Dólar hoy (10:33 hs)\n• Oficial: compra $1595 · venta $1645\n• Blue: compra $1675 · venta $1695\n• Bolsa: compra $1638.7 · venta $1678.5\n• Contado con liquidación: compra $1742.6 · venta $1746.7\n• Mayorista: compra $1610",
    "informe": "data/informes/dolar/2026-12-18-1033.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1741.36,
      "tarjeta": 2138.5
     },
-    "ultimoChequeo": "2026-12-19T02:12:48.284Z",
+    "ultimoChequeo": "2026-12-19T02:41:48.021Z",
     "resumenFecha": "2026-12-18",
     "hist": {
      "2026-10-30": {
@@ -527,7 +527,7 @@
   },
   "licitaciones": {
    "estado": "listo",
-   "corridas": 1130,
+   "corridas": 1131,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -536,7 +536,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-19T01:43:51.131Z",
+   "ultimaCorrida": "2026-12-19T02:41:48.021Z",
    "resumen": "🧱 Clientes y licitaciones\n\n• Con Málaga critica que «De la Torre destine 248 millones a auditorio y apenas un 6% del presupuesto a vivienda (https://tuperiodico.soy/)\n  https://news.google.com/rss/articles/CBMizAFBVV95c",
    "informe": "data/informes/licitaciones/2026-12-18-2243.md",
    "pausado": false,
@@ -1110,7 +1110,7 @@
      "el banco nación ya prestó los $32.000 millones de anses para hipotecarios: cuántos crédito",
      "pp acusa al gobierno de \"negar información de obra del museo arqueológico que tiene desde "
     ],
-    "ultimoChequeo": "2026-12-19T01:43:51.131Z",
+    "ultimoChequeo": "2026-12-19T02:41:48.021Z",
     "semana": [
      {
       "titulo": "El Gobierno aceleró la licitación de fondos de Anses para impulsar el crédito hipotecario: quiénes pueden acceder",
@@ -1836,7 +1836,7 @@
   },
   "noticias_vm": {
    "estado": "listo",
-   "corridas": 1130,
+   "corridas": 1131,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -1845,12 +1845,14 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-19T01:43:51.131Z",
+   "ultimaCorrida": "2026-12-19T02:41:48.021Z",
    "resumen": "📰 Noticias de Villa María\n\n• La final de Belgrano y River en Córdoba: habrá un operativo con 1.600 efectivos (Villa María VIVO)\n  https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUG9ZdV9CRWlsS2Y3M1R6RU5yQ01OZE54THh3",
    "informe": "data/informes/noticias_vm/2026-12-18-2023.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "crisis económica: el desempleo creció 3,5 pp en córdoba y hay 90 mil personas desocupadas",
+     "córdoba despliega un fuerte operativo provincial para el river–belgrano por el trofeo de c",
      "dos heridos tras un choque en cadena en villa nueva",
      "arranca laura jiménez nuevo panteón en villa de palaú",
      "fuga de leonardo bertulazzi: detuvieron a otra mujer por su presunta participación en el e",
@@ -2448,11 +2450,9 @@
      "villa nueva: arrestan a un sujeto por violencia familiar",
      "avanzan con nuevas defensas costeras en barrio santa ana",
      "juez relativizó el lanzamiento de bornoroni: \"será una discusión que daremos en córdoba\"",
-     "reparación: la provincia aumentó la jubilación mínima a $1 millón y bajó los aportes a la ",
-     "calor en córdoba: a cuánto llegará la máxima este martes y cómo estará en las sierras",
-     "anticipan temperaturas de hasta 34 grados y posibles tormentas en entre ríos"
+     "reparación: la provincia aumentó la jubilación mínima a $1 millón y bajó los aportes a la "
     ],
-    "ultimoChequeo": "2026-12-19T01:43:51.131Z",
+    "ultimoChequeo": "2026-12-19T02:41:48.021Z",
     "bandeja": [
      {
       "titulo": "El tiempo el fin de semana: alerta por tormentas y humedad",
@@ -2533,6 +2533,16 @@
       "titulo": "General Paz Juniors (Córdoba) - Villa Cubas (Catamarca): Falló el Tribunal y Villa Cubas jugará la final del Regional",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbHI4QUd6QkNTeU5oc09kcDBXOXozWXlHanBhbENLNmswRmJ4YmJMNVl1UTdGZElSWWFfQnpXWjBQdW1vdldydHM0TXZDR0tkMFFDWmR6ei0xMzNxMDJlbE9HMDdUeDNrcFNvLVlnaENNYU9CbFU3ck5pWmg0QksyTnRoNkh3OVVMNXgtUDNnYlhJaW8yVndHaFlkdUVxVXBJSmNOOVN5bTcyV0ZIOWJCVi15YlJxY2VoX1FWbnVqNmR4cTFCNEx0RHJMMGQ?oc=5",
       "fuente": "Solo Ascenso"
+     },
+     {
+      "titulo": "Crisis económica: El desempleo creció 3,5 pp en Córdoba y hay 90 mil personas desocupadas",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVF9GRkI5TGtOd0h6VXpqR0JsNjJQekJpbzVIMF9ta2VjRk1fMjNpWnpHb05oem5RczZQRjZJamlDZkgyeXRxRUQ2b2h5OGJKZHM5V0drdEI3NDA4ZVFrRTNUSnk5SllRV2Y2Z1Z1U2pnS0tKV1hpeGlzWmFjUTFtQVVabE5nVURsc2FpOE9pZ2dRYklkU0l3TGNiM3NvLTZJR05DdG1GNnFERUJZZzgyTWRKQnRyQQ?oc=5",
+      "fuente": "ENREDACCIÓN"
+     },
+     {
+      "titulo": "Córdoba despliega un fuerte operativo provincial para el River–Belgrano por el Trofeo de Campeones",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQWtWX0NUakl1S3pUU2lIb1BEVFFrbFV5X0hyTngteUh4SDF1R3lfMk85ZDl3TW52cjR1NlhaZHZaUkFpcWhsSTE5ekUwRmlFY0pjMnB2ZktXNlVBNDVaMFJUaERuYU9iX1JlRXFlVXVhS1BHekl1bm9QWndHMkQ5WloyZXhKbXFlSFFWeC11VWd0YUxsT0tGa1ZhUUZjVFJMbEZpMVlRbVc4bklzT0gxRG5TZ0VxOW5QT3p5c2V4bTN4MXVmcXpUOTdB?oc=5",
+      "fuente": "villamarianoticias.com"
      }
     ],
     "entregas": {
@@ -3989,7 +3999,7 @@
   },
   "noticias_ar": {
    "estado": "listo",
-   "corridas": 1130,
+   "corridas": 1131,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -3998,12 +4008,22 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-19T01:43:51.131Z",
+   "ultimaCorrida": "2026-12-19T02:41:48.021Z",
    "resumen": "📰 Argentina: economía y obra pública\n\n• Volvió a caer la mora de las familias en octubre: retrocedió medio punto y perforó el 12% (El Comercial)\n  https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVFmanByX09hakEwQnY",
    "informe": "data/informes/noticias_ar/2026-12-18-2023.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "cuatro días que mostraron el durazno y la pelusa de la economía de milei",
+     "la argentina registró un superávit comercial de us$3.259 millones en noviembre, con un fue",
+     "la cámara de la construcción cerró un año \"muy bajo\" y apuesta a reactivar obras en 2027",
+     "inflación: noviembre cerró con un ipc del 1,5%",
+     "el exjugador de la selección argentina de vóley que construyó su futuro en el real estate",
+     "córdoba colocó deuda por us$177 millones y refinanció 2027",
+     "milei presume de que la economía argentina \"continúa creciendo\" al día de entrar en recesi",
+     "el mdf logró reunir a la tropa en el imperio, aunque sin la cgt",
+     "ranking inmobiliario de américa latina: córdoba y rosario, las ciudades argentinas más bar",
+     "inflación de noviembre: señales de alivio para la economía argentina (con desafíos pendien",
      "llaryora firmó el contrato para pavimentar y rehabilitar casi 12 kilómetros en camino a 60",
      "bullrich reconoció las dificultades económicas y habló del desafío electoral de milei",
      "más de 823 mil personas viven en hogares con pisos de tierra en argentina: cómo afecta a l",
@@ -4593,19 +4613,9 @@
      "el fmi le recomendó al gobierno que solo use los swaps con ee.uu. y china ante situaciones",
      "economía, salud mental, y actualidad: una mañana cargada de entrevistas en \"la mañana de i",
      "estados unidos ratificó un acuerdo financiero con argentina por u$s20.000 millones",
-     "\"estamos en el mejor momento energético de la historia argentina\" - el economista",
-     "scott bessent ratificó el apoyo financiero de estados unidos a la argentina",
-     "tres años de ajuste y abandono: milei llevó la obra pública a su nivel más bajo de los últ",
-     "cuatro empresas ofertaron para construir la sala de elaboración de alimentos en junín de l",
-     "en pleno rearmado del pj, natalia de la sota se reunió con roberto lavagna y economistas d",
-     "qué es un swap de monedas y cómo funcionará el acuerdo por usd 20.000 millones que renovar",
-     "la fundación ciac impulsa la aplicación de la inteligencia artificial en el sector de la c",
-     "ee.uu. anunció la renovación del swap por usd20.000 millones y bessent podría visitar la a",
-     "la argentina de milei registra la inflación mensual más baja en casi 10 años: el ipc se mo",
-     "más respaldo de trump a milei: swap, inversiones y una visita clave para 2027",
-     "la economia en el sur - temas"
+     "\"estamos en el mejor momento energético de la historia argentina\" - el economista"
     ],
-    "ultimoChequeo": "2026-12-19T01:43:51.131Z",
+    "ultimoChequeo": "2026-12-19T02:41:48.021Z",
     "bandeja": [
      {
       "titulo": "El desempleo trepó al 8,3% y alcanzó a 1,2 millones de personas en los principales centros urbanos",
@@ -4706,6 +4716,56 @@
       "titulo": "Ley Hojarasca: el Senado sancionó la eliminación de leyes obsoletas",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ2huRWx2WUQtQ0pNTEhaUXk1bnVZS1d0TUNQaUtZNnJuTVJ2cHdqelVSVmgtR3RqdC1Nb0FmblZ6SjRsa0JBOXdYcGh0Z0NCY1Fib3k1QlkzMVJGb3ZaVDBGMHdqMjVwNDF2SzJ1UFZwNWRwcTJQaG1KVTFMREJnMU9tLUVVdVJ0Y25DS1d0ZGxFZHl4VEtkVHhXR1NrSVlacVQzQ2xn0gGrAUFVX3lxTFBHYXI5MlVLUy13TmU5UkRUaG1hLU8zczkzNHpVeDJOLXpDVFNXbEs2TzlPMlhBOV9ULXF1aHNXcDdYMkpWcXZPUlA0WFlHOV9zQ1kzSm1SUjVuXzI2dXpCZDRua01mbHplRjEtckpVbW5PMVRlZHJ2cmM0enNsbVV0UzhUNnRFclhYeVpaTkkyTUVaZGJOd1E0QXNmQlM2X3Z5Sk9WSlI5U3VHNA?oc=5",
       "fuente": "iProfesional"
+     },
+     {
+      "titulo": "Cuatro días que mostraron el durazno y la pelusa de la economía de Milei",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVzN3dmdOM1h0V3d3VGVGRVRQYzltdmp3aE44Z2hod1hYZTU5WkpNUlVCcDZJWEs0RzlxS2t5WGRNeVh0OGlnLS1sZWRCaEpnTkktZllQZTlEYlpDLTgtMVJkRTdrbTQ2LXFUVUJXeElWaUI1dkpBRkR1OHNRR0MxTXRLTmJQcUg4cHB2REQ2cEttZkNOYTRfb1hiUQ?oc=5",
+      "fuente": "Clarin.com"
+     },
+     {
+      "titulo": "La Argentina registró un superávit comercial de US$3.259 millones en noviembre, con un fuerte impulso energético",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2xHNFB4Q2xibmFJZFAyaEl6T3dUZDZMa3VNU1FIeDQxZ3B5Ty05d1pVcFRDUFlfdnBjZ0FIeUdfVjN5dml6ZXYwWUV1elRNZVhleXpzWlZxWEZJUzAxN1RucURuR3ZSN2E1M2xOdHRiNGswRVhXQS1LNFVUUEN2QUowajJJdm9ZTUozVmlZa211eWVjYkhDcWwwY1hONGYt?oc=5",
+      "fuente": "Economis"
+     },
+     {
+      "titulo": "La Cámara de la Construcción cerró un año \"muy bajo\" y apuesta a reactivar obras en 2027",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmZxb0ZpUWFIa0FTQ2tSQmtkTllZbVhBd19EWmRrVV9YQTg4MmhpYnVGb192Tkh1UHQxVlBfWE9JaEM4aXZrUzlHR0txWTM1OWdUQmRuODFhREtzMXNGc3hfSDVwU1JRb053YkJLd2hQeEtDeUpST291YjBKMEFGQ0czLVJkdnhuY2NuN21KQlZMLWpqTkJYV0tMcG43aWYyaVJ3cjJ4N3pHcUVfd3JzZ1VCazBBbFlJTkNhWUE5UGROUQ?oc=5",
+      "fuente": "Jujuy Al Momento"
+     },
+     {
+      "titulo": "Inflación: noviembre cerró con un IPC del 1,5%",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82ZUVOX2dwQ2VIVnltOWJpM2N1blBONFJQZlQ0QmxJRmNBb25heUJwM2V3eXdkY21Vc0g0b2NWRklDYldaVl9vdWRzb3JwakVkbTVmY0tGNXFweXVQZEpkdjNxSzBJa1Qw?oc=5",
+      "fuente": "FM Luzu 92.3"
+     },
+     {
+      "titulo": "El exjugador de la Selección argentina de vóley que construyó su futuro en el real estate",
+      "link": "https://www.ambito.com/negocios/jeronimo-bidegain-el-exjugador-la-seleccion-argentina-voley-que-construyo-su-futuro-el-real-estate-n6356987",
+      "fuente": "Ámbito Financiero"
+     },
+     {
+      "titulo": "Córdoba colocó deuda por US$177 millones y refinanció 2027",
+      "link": "https://diarioelnorte.com.ar/cordoba-coloco-deuda-por-us177-millones-y-refinancio-2027/",
+      "fuente": "Diario EL NORTE"
+     },
+     {
+      "titulo": "Milei presume de que la economía argentina \"continúa creciendo\" al día de entrar en recesión",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR0stUlNOZl9qM1dTLVFwZVRWOHZsMlF6WW52Mktjb18yUDRlWDNZS0hGM0xNeldIS0U0T3BhU3NyTlpDTlBQYjJOWWxLNXlFQW95WUxGVlNpQ3YzZ1laVFdZdXN4UFhFaC14OHFGVFB0WTJoVFg5Y2RiR3RTd1JESWJXMFdUM2VFRmRNVmVpYU1uTFR4bGpuZ0xZTk5saUlKZEYybW1WMlp4X1hBUGZBSkgyQlVIQnp5d1Q4Q1pKRjh6TFhCaVJR0gHMAUFVX3lxTE5fSjZrUTEwWVQ3OXA4OHBHaThVMy1EZDd1THhoMGUzc2pQd2FkNlp4LTJhdW5IN3NveGh3aDJmUTViTlN0LXBTdGFvbHRmR2ZyckdvT1Z2c3dHQlh0NGpPLUk3cEVkSmJid0M4V1FRenNpOTBFME9WZml3VWtmRk1SRjF5bmNGUGNMRDcyZ25EXy1Kd1BhUmNoVm5XbllWQWx5Z01vRndlYmVjdGFhTlFLZXlzOThtQzVYTEFPMGs3X1J1ZDEwa0VxR2RZYw?oc=5",
+      "fuente": "Diario Público"
+     },
+     {
+      "titulo": "El MDF logró reunir a la tropa en el Imperio, aunque sin la CGT",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNDFYYkJWX2ZuNWdZdEI2T1otRFc2c3Ftb05ZTzN1UVBlVXIzUXpERWNjUkdSTVY5VXUzQ3B5QkJxakpPbElQTWlXVDFuMlJ6aVd5T3Z3dGE1ZEYtSjhxV0xydlh0cUlLOUZWSkRWTk5yOUMwdmlyU0RsdTZHYjEyOVJPX1BDcmtFMk52cGhwaFY4UVp2MHliaW1La0daajJxWFdtOW9Ea03SAaABQVVfeXFMTWY4U2FfeTYzZGY0bkpmQ0ljbzdWeWNzZG5YRUFjeVhmZXQzUjVSMGlMcGk1R2l1S29jdTA5UXVfUk5LdU5yQS1pbEJydURacHZnNkw1MTR4YXhacFNMdEtuWWVhQVgtOS1oYW9OYnY1S1p3bHpvTkowdGtWeEdrVnBHTE81NDFWdlRHRUo4bHRfSU0wZ25OZnliMFh5OERDVw?oc=5",
+      "fuente": "Alfil"
+     },
+     {
+      "titulo": "Ranking inmobiliario de América Latina: Córdoba y Rosario, las ciudades argentinas más baratas para comprar",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZEZheEdpQ3JpNDFxQjhsamtIRjJuNERhbU9BYmZXVUFKYWxEYkllX3RMeWF1b1k5c3pSOUdZclA1dGhXVHoxY0I1MmNIMUtoUjJMazFsQXJ4N2tqU3RENHU5NmF2aFpldENHZ0NGZGQwTjFmNDRxNHQwbUluUS15Z2tYVGhQdnlqaUw2UXV2cF9OUUN5WWRCdGMwZHhGUUZvQXRTNng0YTlOSUxGLTVZOWtMTzdZM0VnQkpmbU4tajh1dXlleHFBTlo0OU41djdMODVGTVJvYlrSAd4BQVVfeXFMTjF5Y0FHZ3o2T19pRmx0ejRtSnBxNWY2OE1seF9DM3VVSjJFSmNMYUIxNWN2NG92Q08tbF9PUHhDRmlQZDNPZG84a2Z3RkhVc09WQUs5Ny1xLWpqRUNWeVJ6Tl81OEloOHVNSk5kamFobVRuQWRZbnJURTRhUnJhZ082Qzk4MXZuRW5JTHM3eldXUzBRaXFZZnNBeVA4WGM5ZE9HZ1p4TDBndUZkZURCNEhNcGZWSWxMTnJmYTZUank5MVU4VDJUSV9JOU9rS3BfTFR6cmJoTU4wbHBnNElR?oc=5",
+      "fuente": "Diario Mendoza"
+     },
+     {
+      "titulo": "Inflación de noviembre: señales de alivio para la economía argentina (con desafíos pendientes)",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNmhzcjROd1NnellxNmN5MmVkNEhzUU9VejFKRGc2eGJnc2ZCVFl6ejJuOGZYSk54YmdXTGR4aWlzRnJFQnhXWl9GSmkySHNfcURleUxUWkR0ZHRRaXFNdWJFRUVyN1dXZThiR25NWUZwUU01bVZSalpaRTc1STl0WkVFU1BkQXFmUlVrckRwUkdQZlNWcnBicEtTb1ZydzR4bUt1dXYxOTZCV3lvS1BJdi1GenhUN210V3dJV0hFRUU0Y1k?oc=5",
+      "fuente": "IN Tucumán"
      }
     ],
     "entregas": {
@@ -6238,32 +6298,32 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-18",
-   "ultimaCorrida": "2026-12-19T02:08:11.220Z",
+   "ultimaCorrida": "2026-12-19T02:38:59.791Z",
    "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: trabajando · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
     "celu": {
-     "t": 1797646091220,
+     "t": 1797647939791,
      "redes_hoy": {
-      "publicaciones": 4,
+      "publicaciones": 6,
       "historias": 11,
       "reels": 5,
       "seguidos": 13,
       "gringo": 0,
-      "errores": 10,
+      "errores": 12,
       "reinicios": 2,
       "ultimas": [
-       "22:55 Reel: lo reintento a las 23:30 (memes_reel, reintento 2)",
-       "22:55 Guardado debug/pantalla_225517.png y .xml",
-       "22:55 Conectado por cable USB (emulator-5554)",
-       "22:55 Celular conectado: SM-A515F | pantalla 1080x2400",
-       "22:55 Instagram de cero (antes de pasar a @maestromayordeobrasjb)",
-       "23:02 No encontré un post adecuado para la historia",
-       "23:02 Instagram de cero (antes de pasar a @maestromayordeobrasjb)",
-       "23:03 Instagram de cero (antes de pasar a @maestromayordeobrasjb)",
-       "23:05 Guardado debug/pantalla_230540.png y .xml",
-       "23:05 Chat: 0 reels en el chat, 0 sin subir"
+       "23:18 Error en fb_historia: {'code': -32002, 'data': \"Selector [description='Reel de Biocreto Concreto Premezclado,Hace 2\\\\xa0sem,En BIOCRETO no conocemos",
+       "23:18 Guardado debug/pantalla_231852.png y .xml",
+       "23:18 Conectado por cable USB (emulator-5554)",
+       "23:18 Celular conectado: SM-A515F | pantalla 1080x2400",
+       "23:18 Instagram de cero (antes de pasar a @soycordobes.jpg)",
+       "23:21 Instagram: ahora en @soycordobes.jpg",
+       "23:22 Guardado debug/pantalla_232229.png y .xml",
+       "23:22 Chat: 0 reels en el chat, 0 sin subir",
+       "23:28 Memes: los filtros descartaron todo; ultima pasada sin filtro de humor (solo hashtags de la cuenta)",
+       "23:38 Instagram de cero (antes de pasar a @maestromayordeobrasjb)"
       ]
      }
     },
@@ -6988,24 +7048,24 @@
       ]
      },
      "2026-12-18": {
-      "publicaciones": 4,
+      "publicaciones": 6,
       "historias": 11,
       "reels": 5,
       "seguidos": 13,
       "gringo": 0,
-      "errores": 10,
+      "errores": 12,
       "reinicios": 2,
       "ultimas": [
-       "22:55 Reel: lo reintento a las 23:30 (memes_reel, reintento 2)",
-       "22:55 Guardado debug/pantalla_225517.png y .xml",
-       "22:55 Conectado por cable USB (emulator-5554)",
-       "22:55 Celular conectado: SM-A515F | pantalla 1080x2400",
-       "22:55 Instagram de cero (antes de pasar a @maestromayordeobrasjb)",
-       "23:02 No encontré un post adecuado para la historia",
-       "23:02 Instagram de cero (antes de pasar a @maestromayordeobrasjb)",
-       "23:03 Instagram de cero (antes de pasar a @maestromayordeobrasjb)",
-       "23:05 Guardado debug/pantalla_230540.png y .xml",
-       "23:05 Chat: 0 reels en el chat, 0 sin subir"
+       "23:18 Error en fb_historia: {'code': -32002, 'data': \"Selector [description='Reel de Biocreto Concreto Premezclado,Hace 2\\\\xa0sem,En BIOCRETO no conocemos",
+       "23:18 Guardado debug/pantalla_231852.png y .xml",
+       "23:18 Conectado por cable USB (emulator-5554)",
+       "23:18 Celular conectado: SM-A515F | pantalla 1080x2400",
+       "23:18 Instagram de cero (antes de pasar a @soycordobes.jpg)",
+       "23:21 Instagram: ahora en @soycordobes.jpg",
+       "23:22 Guardado debug/pantalla_232229.png y .xml",
+       "23:22 Chat: 0 reels en el chat, 0 sin subir",
+       "23:28 Memes: los filtros descartaron todo; ultima pasada sin filtro de humor (solo hashtags de la cuenta)",
+       "23:38 Instagram de cero (antes de pasar a @maestromayordeobrasjb)"
       ]
      }
     }
@@ -11054,7 +11114,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 2242,
+   "corridas": 2243,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -11063,7 +11123,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-19T02:12:48.284Z",
+   "ultimaCorrida": "2026-12-19T02:41:48.021Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -11073,7 +11133,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-19T02:12:48.284Z",
+    "ultimoChequeo": "2026-12-19T02:41:48.021Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-19": {
@@ -11484,16 +11544,16 @@
      },
      "2026-12-18": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       44,
-       44
+       45,
+       45
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       44,
-       44
+       45,
+       45
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       44,
-       44
+       45,
+       45
       ]
      }
     }
@@ -11907,7 +11967,7 @@
   },
   "mundo_economia": {
    "estado": "listo",
-   "corridas": 1128,
+   "corridas": 1129,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -11916,12 +11976,22 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-19T01:43:51.131Z",
+   "ultimaCorrida": "2026-12-19T02:41:48.021Z",
    "resumen": "🌎 Mundo: economía\n\n• Familiares piden ayuda para traer de regreso a dominicanos en Rusia (CDN)\n  https://news.google.com/rss/articles/CBMilAFBVV95cUxPWDhyREpGOVRRQWRCdWtWUHFtZnFyNEhXcE5DNlY2QV84bF9pV3c5TTBrVGVxc0JCMHk1c",
    "informe": "data/informes/mundo_economia/2026-12-18-2023.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "trump dice que los chips se fabrican en china porque taiwán pertenece a pekín",
+     "venezuela expresa su solidaridad con el pueblo de japón tras el sismo de magnitud 7,2 en h",
+     "lee discute con trump qué más puede hacer corea del sur para la economía y seguridad",
+     "retroceso económico en cuba en 2026 será peor que durante la pandemia, por presión de eeuu",
+     "tercera lista de principales temas del día de prensa latina",
+     "caputo separa los tantos, los usd 20.000 millones del swap irán al dólar y busca otro meca",
+     "los ataques rusos contra kiev provocan nuevas olas de desplazamientos, dice directora de l",
+     "la china superhisen compra la juguetera alicantina famosa",
+     "la histórica juguetera alicantina famosa pasa a manos de una multinacional china",
+     "bullrich avanzó con el presupuesto y súper rigi: qué pasa con el acuerdo con ee.uu.",
      "la cbo anticipa más inflación y alzas de tasas de la fed en 2027",
      "ucrania — rusia: la ue extiende por tres años sus sanciones económicas y suma restriccione",
      "trump reclama a seúl mayor aportación económica por el despliegue militar de eeuu ante pyo",
@@ -12511,17 +12581,7 @@
      "a través del irs, estados unidos prohíbe cobrar el sueldo completo y lo retiene automática",
      "estados unidos ratificó un acuerdo financiero con argentina por u$s20.000 millones",
      "inditex desbanca a lvmh como la compañía de moda más valiosa en bolsa de europa - levante-",
-     "china encara 2027 con ventaja mientras siguen abiertas las tensiones comerciales con ee.uu",
-     "el tratado desigual de argentina con estados unidos: el nuevo estatuto legal del coloniaje",
-     "air europa lleva el himno de mallorca por sus rutas: bautiza uno de sus boeing 737 como la",
-     "scott bessent ratificó el apoyo financiero de estados unidos a la argentina",
-     "los líderes de ee. uu. y china discuten cuestiones sobre japón y la península coreana; acu",
-     "valoración de china en desarrollo humano, contrapunto con la economía de guerra",
-     "seminario 2027 de la red alc-china",
-     "el fmi le recomendó al gobierno que solo use los swaps con ee.uu. y china ante situaciones",
-     "caputo confirmó la renovación del swap con estados unidos y anticipó posibles recompras de",
-     "blackrock destaca españa como destino inversor en europa pero potencia eeuu por las mejore",
-     "china y la omc: 25 años después, el comercio se ha vuelto un arma de poder, según especial"
+     "china encara 2027 con ventaja mientras siguen abiertas las tensiones comerciales con ee.uu"
     ],
     "bandeja": [
      {
@@ -12623,6 +12683,56 @@
       "titulo": "Los bonos argentinos extendieron el rebote y el riesgo país alcanzó un mínimo desde noviembre",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLWhyUWMxX283Rkhkc2FGYjdZSXllZy1vaTZ4bnhudXBGbThEeW44cThsLUF2VmJ1RzY2a3d5c0NBMHN6VUdQQ2dqbkVxUEFMOWs2MVpyZnJ0aVh0LVRLMzBQOV91MHZPTVU1TEhYeTFoajlhMjBfWHdZT2hDazFIb252aG1VM3NfeVpVUjM3eU1zLURlX0pmaUNmWkpKeFJTSldVbnJGY1pqdEZ4dVd6T3dGdGJkWHhkZlN5RlV5bi1EWVBZUnN4SXRkeUdtQQ?oc=5",
       "fuente": "Los Andes"
+     },
+     {
+      "titulo": "Trump dice que los chips se fabrican en China porque Taiwán pertenece a Pekín",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWU1FNEJiM1JhTV9KaFpDMU1aRHNoY1paRWRYRmRCWTVHbXdjTFJPVWlkT2RWNnFNTVBUYWRpdl8wdmJ3Nlg5VVdvLW9CYXAtbnBMM3ZIYkdlVnFTcWpEeE9hQmdHbUl3NVFjVk0ydjlPT2E1MXJldnU5WlZWcWlPbTlBV0NXd3hkMHhCelRCaVFxdDFMVnZIQW40OGdnT3lOOFB6S01EajJXd2pDSE10b2hrMGZzd9IBuwFBVV95cUxQaFBtejhXZ19ScEhVc1QyY09EMU5HM0xtT00wMFFBVXdObXBUV0Rjd3hWQ29kN3RBbUNjVHFYY1VLQUw4MldLMjVUcmNrb25yYVZMemtkZDJTMjA0V0xIbDBfUktucDVIaVhYeTBIeFU3U1NMcHRlX3BaQ2pXTmk5VVhVcXBfUHRQdzlPbGt2YlhiVmJuQ2NRdWFDdWtQXzNXaFd5SjFZVDkxUzd6WVFQRGsxeHZaNGlzRkxF?oc=5",
+      "fuente": "Diario Libre"
+     },
+     {
+      "titulo": "Venezuela expresa su solidaridad con el pueblo de Japón tras el sismo de magnitud 7,2 en Hokkaido",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeU13VWFUVDJvRTdsV2c4dk5BOEZweUgzX3dpbERlblZXR0loVTFmc1k4NXpMOWhhcDRJXzRMM1JqNTYtQ2RHUnoyRVRHdjh1eV9vQWdlMWxPMHlWU2JrY0prQi03dks3VlhTYXY1S1ZvaGM5U1FoaDhCMXEzZmZKRE9CdTY0ZEZHMTdVV0ZmZ0tZRkhST3c?oc=5",
+      "fuente": "La iguana TV"
+     },
+     {
+      "titulo": "Lee discute con Trump qué más puede hacer Corea del Sur para la economía y seguridad",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41Q2dPbXlDN3FxeG1kN09BeGU4M3ZZVzB3cEpzVjhHUzJUZGtub1ZyejVNSlltRXNwZ0xndFZJN2hCZEtNR3VtUEwtVXBNeG9KWDhnN25OdEY2QQ?oc=5",
+      "fuente": "Agencia de Noticias Yonhap"
+     },
+     {
+      "titulo": "Retroceso económico en Cuba en 2026 será peor que durante la pandemia, por presión de EEUU",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSklIR2x5aWF6V1Y3U2RrR0xvWkQ5WmVUaWJSVjhqcUc0eHRsaV9lXzNKTTIxZWJwZmxxNnFIS0VTdkFCUnVXb3o5eHdIZHRtcGVybGJGQXhtM1lQZkNIV1J3SHlHa3JmMDdzeGNmSEFQWDNYNWxjdUhuMkJ0V1Zkb3V1NGl6YVlZNDU0SWlDYi14TGlTMVVOcThadDJwOExZQ0pFYWtMeXJrWmc2Rk45dHVtN3RJdGlEektkRFRqV2REWEFISENob2h4ejFfTkd6WVRwel91aXdWamRmV2c?oc=5",
+      "fuente": "Clarin.com"
+     },
+     {
+      "titulo": "Tercera lista de principales temas del día de Prensa Latina",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd0hrU1NCMmpySEFNUWdGXzlnbENRcF9fV2FUcWV4R2FzRmFhaE55S19GYTMxZTdPYnpwek5iVHBHQ215Y18xRVNKb3FPeDY5M3JPZW1tT1ZOSVRzV25kaU10eUwzak9hZWEtQXh4dm42VUg0VXZLeGprWF9lMFZiWmdMbjJvdU84RWFuN1A3S1BTZGQtenZQdG1oX3dyOEd1NC1PaTY1NA?oc=5",
+      "fuente": "Prensa Latina"
+     },
+     {
+      "titulo": "Caputo separa los tantos, los USD 20.000 millones del swap irán al dólar y busca otro mecanismo para recomprar deuda",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcE1XMlFpeEZBWUtNQnlBSFFjbEV4NDZHVkZDZXNoX2lmM1N5N2lYcVRkZ3dDLW8tbWx6WXdsTzlZeDZhYWVCc1VFZlRWNjBPVHB3MjZmWVhxQ2M0bXBGNERlNkdiNDEtOFdQMVptb0diM0FGb0VZMjluTUFxTG9ZNDVxVEFUUVQ2eEJ0aGc1dHdXUVlRZDl1cmQ3ajFXQkxjN25vNng5dDdfWFlaUE1OWUliUG1kTW9MMFItTTUwVEstUFNfMi0wNEQ2RDdPcDZrcDFyaEgzeHJ2c2YyaGNhblNsTHNZZ0pxOEhRTWYtMGF3dw?oc=5",
+      "fuente": "Perfil"
+     },
+     {
+      "titulo": "Los ataques rusos contra Kiev provocan nuevas olas de desplazamientos, dice directora de la OIM",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbU5lb09VQ18zNnE2ODE1YUtvVWYzVldHRVBxZ1E3dzktenhhZDBXNWY3MkpPR1VhY1ZZc3lWWW1fd1lHc3BrX2JFaG9kbWFRVUswUmRxeVlnaDIxQ25JYjRLNGk2QkRlcmpIdGJMSHRfNlczQWlaa2F0dDZuZ0F6bExzbHlqMGFqcWUyeTRvb1ZXSk9VeUFWNXhBa01KaE56R1o3NVZVem5RcWs0Y0N6WWJZYmxmNmpFNUxjUVhMdFBYWExVOVoxR0ZzWk1xb2RMb1pEUXMzN2tFeEk?oc=5",
+      "fuente": "RFI"
+     },
+     {
+      "titulo": "La china Superhisen compra la juguetera alicantina Famosa",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcm1GRHU3R01Md1RwQzcwRVNGOHpEaFNWc3RmQVQ5Rm1QWEp3SXJfZmV1N0JwMVc1NHVnZ2tuZC13alZVUVZOVXM3cmRGTFF2ZElyZ21HaHBMR1AxZmkyZVI4U2pIMmIzSDlmOFNGZ2hfTW11bUlkUkE3cFB6WXVzLUxmMDRDSTNMVHJybEl6Yng3SHo5cHhWOEN2R1Y1dTdYOU5nY2dKZFVnWW1Dd1BNSUxYdnI1aWNpNVZhNkt1dWXSAcABQVVfeXFMTXJtRkR1N0dNTHdUcEM3MEVTRjh6RGhTVnN0ZkFUOUZtUFhKd0lyX2ZldTdCcDFXNTR1Z2drbmQtd2pWVVFWTlVzN3JkRkxRdmRJcmdtR2hwTEdQMWZpMmVSOFNqSDJiM0g5ZjhTRmdoX01tdW1JZFJBN3BQell1cy1MZjA0Q0kzTFRycmxJemJ4N0h6OXB4VjhDdkdWNXU3WDlOZ2NnSmRVZ1ltQ3dQTUlMWHZyNWljaTVWYTZLdXVl?oc=5",
+      "fuente": "El Periódico Mediterráneo"
+     },
+     {
+      "titulo": "La histórica juguetera alicantina Famosa pasa a manos de una multinacional china",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQclAtREVrM29xejdLYlNCUkRLUWR1dHdmVE9NV2dSUV9jbXpnMkpEdEg4eWYzNEZUZHI5cVBuMlIzMXdmSTZmWEtnaHJXMFFFVVJhZkpwMVBHQU1FbkJDS2dXZktNeDAzQ01DWGZObnNZUmJHRDBkTG5KTk9hSTVvNmNtTkZCbmNVUGRUZ0lvb096WThnMVp6U05xRk5vYXVsN214NVhLcHVuRF9iQmlsWGV5eGw5QnktZktIX3JIVdIBxAFBVV95cUxNdHp2bXpYOHNSY3dPQWlLN0F5Y2V1MFIyRFhhSEdwOUpVaGdKZHhDSE9PZ0p6eEM2M0Nmbk1VWEEwbmhzaUlMZDJVTk5tNUlQS2FHbHRGZmxDZVRHSVFNZ0Z2V3p0VEpTeGhHaUQ2NWE2QnZFOUZhbjhuQmlOSU9ocDlOMHVheEZWdzFGTDNQU0k4eXpEUkVycU11cGNpQ19KQWZFUHhuOWloQmVqUmtCRTRSNmIzS2xCWWthemRoN21FYWJi?oc=5",
+      "fuente": "todoalicante.es"
+     },
+     {
+      "titulo": "Bullrich avanzó con el Presupuesto y Súper RIGI: qué pasa con el acuerdo con EE.UU.",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZGZ0ZjJFVGl5UTdTcGNBSzN3T3JCQWJiU2pXcktHVkVRbVBMUEpLTXJVQ0FEbXZnZG1EV092U0FxUFk5V0dZOUtXQ1dDTlJ1TE9DOUFEQnVOajFnUGtmMnljN1NXeHFTTmJsNXJFZVhfQmp3NmZpZ0FBdmd0RHhLV3BQM29XYkxEVWZ4MFpMblhmUUNlVGRFM1JiWVdfOTJJajJ1dVRoTGpqUE1HS0l6MXl0MlFwQ3lPaUpDTm1yN2gzUEVvYmo2VzdGX2FkM2FwUmxKeVBVTkt0OVlJVlRzZ05WUF94Y1FR0gGDAkFVX3lxTE4yY0NOTFRoZDF2NW0zd2tKWGRFU1ViYnhGQWFITmhMYXhsV21tWFFfR2hwN3FiZmdURVc1c0doUDF2S05YdnJnN2VGRkg5amlGbm1LZnJsVXpxU1ctVUFqVjY0WUJBUndDaWptNTVoeEU0RnJrRGZYNS1ERjNEZFljWGN5Q3RqZmR3WWNaZF8zMXhXUldIQ20zOHVHTk54RkhXelBJMkFVTVZ6ak9RN0xyNjBxcmlfRHlZa0V0cTNITVhXYnJ1MU0xRXBCSm1OaXltZHlkcnRYNHN3WmZ4ZTROSVF4LXZybDdBN0hZSjBQdDlrV1FxX3h1NUI4V1doSmlCUE0?oc=5",
+      "fuente": "El Cronista"
      }
     ],
     "entregas": {
@@ -12633,7 +12743,7 @@
       "20:00"
      ]
     },
-    "ultimoChequeo": "2026-12-19T01:43:51.131Z",
+    "ultimoChequeo": "2026-12-19T02:41:48.021Z",
     "semana": [
      {
       "titulo": "El país de la inflación inexistente está siendo azotado por una 'todoflación' que rompe todos los esquemas: Japón empieza a ser consciente de sus grandes vulnerabilidades",
@@ -14080,7 +14190,7 @@
   },
   "mundo_tecnologia": {
    "estado": "listo",
-   "corridas": 1128,
+   "corridas": 1129,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -14089,12 +14199,22 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-19T01:43:51.131Z",
+   "ultimaCorrida": "2026-12-19T02:41:48.021Z",
    "resumen": "🌎 Mundo: tecnología\n\n• Ofensiva de los chips en Estados Unidos: TSMC, Samsung y Micron anuncian inversiones por más de 160.000 millones de dólares en una semana (IFM Noticias)\n  https://news.google.com/rss/articles/CBMi",
    "informe": "data/informes/mundo_tecnologia/2026-12-18-2023.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "dólar vuelve a los 20 pesos; moneda mexicana cae tras alza de tasas en japón",
+     "costa rica y estados unidos firman acuerdo para impulsar tecnologías 5g y 6g",
+     "zelenski habló con abelardo de la espriella y mencionó el reciente atentado fallido en su ",
+     "china prueba con éxito su cohete reutilizable: alcanza unos 5 km y aterriza con precisión",
+     "putin señala que las redes sociales reducen el deseo de formar familia",
+     "una túnica pone en riesgo millones para dune 3: china cancela funciones tras polémica con ",
+     "el impacto de la ia y la tecnología en 2026: experto pide cuidado y uso responsable de est",
+     "china desarrolla implante cerebral contra la depresión resistente con resultados prometedo",
+     "catl, el mayor fabricante de baterías del mundo, demanda a estados unidos por incluirlo en",
+     "an giang transfiere los resultados de 40 proyectos de ciencia y tecnología.",
      "japón afirma haber fabricado un nuevo tipo de plástico usando co₂ que resiste 140 ºc y mul",
      "la geforce rtx 3070 ti vuelve a venderse en china otra vez",
      "sismo de magnitud 7,2 sacude hokkaido sin daños reportados",
@@ -14684,17 +14804,7 @@
      "nvidia frenó el envío de chips a china y profundizó la disputa tecnológica con estados uni",
      "corea y la ue celebran su 1ª reunión del comité conjunto por el proyecto 'horizonte europa",
      "hasta 1.000 cv y mucha tecnología: china asalta el segmento de los todoterrenos de lujo",
-     "la advertencia de un funcionario de la fed sobre cómo las fallas tecnológicas podrían para",
-     "la renovación del alumbrado público en europa puede tener consecuencias medioambientales",
-     "gigantes tecnológicos descubren trama rusa que engañaba a extranjeros para enviarlos al fr",
-     "milei firmó un acuerdo con trump que le da más injerencia a eeuu en la soberanía tecnológi",
-     "tres gigantes de la ia frenan el reclutamiento engañoso",
-     "china y eeuu acercan posiciones sobre los chips de ia y buscan ampliar la cooperación tecn",
-     "milei entrega la agenda tecnológica a trump un acuerdo que compromete sectores estratégico",
-     "corea del sur busca ampliar su relación con perú y abre oportunidades para el agro",
-     "navarra fortalece lazos con empresas tecnológicas en china con una nueva delegación lidera",
-     "donald trump y xi jinping logran importante acuerdo en tecnología de la ia",
-     "corea del sur lanza un servicio estatal de ia gratuito para toda la ciudadanía"
+     "la advertencia de un funcionario de la fed sobre cómo las fallas tecnológicas podrían para"
     ],
     "bandeja": [
      {
@@ -14796,6 +14906,56 @@
       "titulo": "Estudiantes vietnamitas presentan sus investigaciones en un foro científico internacional en Japón.",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWm5RU1RPOEZjSG1kTTFSemMtS18wck5keFUwZ01YakluSktUSDEtdlRhSXFHYjRmcEN6WUMweHpvNmZpd3Q4OXdmVzRJMGNQRm90YnZYY0V1MXVld3JJVEVlYzNOczBNSFM5dDBGMHV5TVBkQmlIT3RMSnM0SWN3eW53aTlsQUF5SUJXa3Jubzd4ZTNCU0dNM3BuWmVnYVlibVlj?oc=5",
       "fuente": "Vietnam.vn"
+     },
+     {
+      "titulo": "Dólar vuelve a los 20 pesos; moneda mexicana cae tras alza de tasas en Japón",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUEU4S2pTSVgweFIyU0NJT0tCTFViMm1Sc3k4US1QMEJ3QlJzeXIxQ24wUzJBcnJrVjlqZl84SFplSllqSWpYRlFMbDM1V2NsYUdNWlp4ZzUtM3N2d1FsVlhjWEFYSWZOUGFHaThPTFRoOXpUeDF1RU1ncU1hY01oSmVJRzZrd3JuaEt3MU5CVEtDQ0hYSk93RzZPZGdHcENmZEFEend6b0lhTG8?oc=5",
+      "fuente": "UnoTV"
+     },
+     {
+      "titulo": "Costa Rica y Estados Unidos firman acuerdo para impulsar tecnologías 5G y 6G",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2wtdzFBRmlFVnRVLUpQTUVLTk56enowRG5GaWdOaXFiamEtVjBWZXdMUXVuVWtObGJfNmJ4eTAxRFhETm5xcnRvY2t1M1lNSGgwb3V6MGhycXpfeGdkMEt5RkcwQkhkNWZ6ck04VlAzZkNFS2ljQXpaOEExaW9RXzJkZm8zcjZMM1dURmVFQm1zbmFnOEhnQW9BeEJJdlhmT0pTTl9CTVRqTUhKblNaYzZBSQ?oc=5",
+      "fuente": "Diario Extra"
+     },
+     {
+      "titulo": "Zelenski habló con Abelardo De La Espriella y mencionó el reciente atentado fallido en su contra",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOWd6dG5OWnVsdU1pSFc4UnZVWVRwNXFPS2thdzByUkFfRUhiRFJIQ18wNEpROTRWVFFVZG9uT0ZiV1FIRThzM0p3bDcwRk9fXzhZem9JMF9MaEpMbUh5SFlQdkRxcG83NkhXWFRBdDJGX1dCVHFRVGVfX0hhMTBnUExkbGoyX0tjYTB5QVRSMVJlMXlDeDFYQlZ6b1dCZ0RQVlFPeFpPQWVGeWQ2eWU2R0hxUWQzdVVYZFBwOHFpb3pUX0JZOThJRWFQU2p0Z21tcUtPNUFPRXZKUdIB3wFBVV95cUxOWXdobEMyb05yMEQ4czhqbGZuNXJqaC1kNjYxVVdXaEhLelBKVFdzQm1ydVpOOXlwMUF6OWpsNnBYbnNsb3RJRkQ4QklmcTdoZ1R4T1NURFlYMWhONHhDckNYcl9UOTNOR0lqSUl2cDl1dzJReUZlTWRheDZ4NWs5X19aclJvU2pyT3J1aGxyUzNrLVBCNDR5SUxPUXh5ekczZHZNc2NJc1diMXB0NGtIZ1R4Rk1HQ2NRZjFFc2xnYTNQUHE3N2w0MDZwUkViNUM5dUFyNkRveDFwd1BaREZj?oc=5",
+      "fuente": "Revista Semana"
+     },
+     {
+      "titulo": "China prueba con éxito su cohete reutilizable: alcanza unos 5 km y aterriza con precisión",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaWdOZnVOM1d3Z2tzZzBKdFdqLU1oeEFTdFJ4Q2lZaXlqRHpqM3lvVkhXNXdJaTlLQXhwcjVLb1o3XzM3NzJQU3ViVHlsWm9aUks1MzNIeUFTM0tiMml0TkV0aVQ0VXJ1ekxtVkhWbncwUGtKTGJGSFZrdWpuUFpfVm9aelZNaFVvQm15OVJiV09MM2wySFI4MG5ZXzBONXltdEhnWFNfQzhMTkxGTUo3Z3JkQWtYTUNMaDZGWHJENHpXOGxocXl3bmFqakZLN1M2ZnVQNU9nYm9RZEFSaFZjRmJsWWk3VnFpS3F0enlR0gHwAUFVX3lxTE1vdE5DYTgtTVdxbE5EYnh0eFlQeVVzOWcyWHZlTnhaelZFOTZnWEJ1UEV1T2o5NDJQOV94Z29JdGU0dFktZHJVVUJDbnJxMnpfT3V3czkxTzVxaDFLdi1uYXJpWkw5WDhfMlBZOVB0NFk1NWI2c3NHa1BCaHIxamR2ZVUzX00xUWJXZGpnQ25NZFB5cVMyaG9yNGFfbHhQeXVDNmFYc2hEYXJUT0w3VFVsQnFBbVZkNFFZZGpyRmF4NjlLMkxSaHdyVVNwNGZJZTZlTDVxOGozclJ6am5aeVgxUDd1YlRPYnlvY3lmYzFnSQ?oc=5",
+      "fuente": "Radio Sudamericana"
+     },
+     {
+      "titulo": "Putin señala que las redes sociales reducen el deseo de formar familia",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSHlXVTBVYXR6SllDamJvVUJsTXBZbVQxSWd2LS1sQkNUUjdsc3pBN0lLUS1BT0cwT3lFZHBpOVY3OGtMWlJfWTQ2bmR6VjBCeWgtaTVJX3kyMVliVlpUb1ByUUFBX1dPODZaMlhDTFQzS3gwRXJRY0Qyd0kwSmhhQ1VDNktfQmVnU1V6WExiUW9nMWRvRng1b3hMNVlDVWo2eDg4?oc=5",
+      "fuente": "La Prensa de Monagas"
+     },
+     {
+      "titulo": "Una túnica pone en riesgo millones para Dune 3: China cancela funciones tras polémica con vestuario inspirado en el Dalái Lama",
+      "link": "https://www.msn.com/es-mx/entretenimiento/cine/una-t%C3%BAnica-pone-en-riesgo-millones-para-dune-3-china-cancela-funciones-tras-pol%C3%A9mica-con-vestuario-inspirado-en-el-dal%C3%A1i-lama/ar-AA2jUa26",
+      "fuente": "Milenio on MSN"
+     },
+     {
+      "titulo": "El impacto de la IA y la tecnología en 2026: experto pide cuidado y uso responsable de estas herramientas",
+      "link": "https://www.univision.com/noticias/linea-de-fuego/el-impacto-de-la-ia-y-la-tecnologia-en-2026-experto-pide-cuidado-y-uso-responsable-de-estas-herramientas-video",
+      "fuente": "Univision"
+     },
+     {
+      "titulo": "China desarrolla implante cerebral contra la depresión resistente con resultados prometedores",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNzM4XzNtVkJwdF91UDlIeFM3MERrdWNqMWpJcDk5dHJtYlBvT2VRelQ3SE9jRXlGSThSaXVsY3hVU3BkNm9XYlJETk9wbUVGM1U0MGxRX2ZMeDhsZHNpWVZWdzU5NUZTakdDLV9tSXJTWEdWNWZyT3F6eGJlb0tsQ3BFYzMyS2E1ZThSeEpFVC1LVmVoNHBwTk1UM1bSAZwBQVVfeXFMTTczOF8zbVZCcHRfdVA5SHhTNzBEa3VjajFqSXA5OXRybWJQb09lUXpUN0hPY0V5Rkk4Uml1bGN4VVNwZDZvV2JSRE5PcG1FRjNVNDBsUV9mTHg4bGRzaVlWVnc1OTVGU2pHQy1fbUlyU1hHVjVmck9xenhiZW9LbENwRWMzMkthNWU4UnhKRVQtS1ZlaDRwcE5NVDNW?oc=5",
+      "fuente": "Emprendedor | El medio líder de Emprendimiento y Negocios"
+     },
+     {
+      "titulo": "CATL, el mayor fabricante de baterías del mundo, demanda a Estados Unidos por incluirlo en su lista de empresas militares chinas",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOWm9rWjNWOEZNTENwQ3FlSmRyTm9jdlJkaV9tbHF5dllzSHZ1Q1MtYXFYaWNTZmNESzg5M09FNmQ0bWNocG4tRHZhQTlvc3Zlc2NTdEVEcjZ6RE05dVRONVp3VElSZ2VHLS1CNlhyVTBHODh6NWtjS01OMW4zZDU3UjZRYl9qbFNKdGpRdTdGd25fY3dra0c1MVdTdjZoM1RtcHBWLW5nOV94T3U0dkM5MkY4VmI4ZTVYZjRwNlNIZHE4N09zZ3NDMUUtSnB1NkdNYm13S1BzcVlhN2lWVmg3VkV0Rkc1cWpEb2hGeGZfd1pneE1GZEcycGtXRGZsU016bkdGdXF3X0JIcDhOUHlsaHdn?oc=5",
+      "fuente": "Híbridos y Eléctricos"
+     },
+     {
+      "titulo": "An Giang transfiere los resultados de 40 proyectos de ciencia y tecnología.",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWFVLcVFyVktZeThScjBfQ3d6WGNMUF9oeWtHa3JWcjVPNlJGaTliWGdtRWUxQjBmZ0dnVWJ4b0tqT2JMR1pmUktlcjBySnNSZkZhTGRTQW00Rk4tSEZ2emotV2YycTA0bHFvMEl3VjVXSTZxUUdHSFVOVDM0Tkh3OHVnNDNid1VHdnk5cG5naTZWUQ?oc=5",
+      "fuente": "Vietnam.vn"
      }
     ],
     "entregas": {
@@ -14806,7 +14966,7 @@
       "20:00"
      ]
     },
-    "ultimoChequeo": "2026-12-19T01:43:51.131Z",
+    "ultimoChequeo": "2026-12-19T02:41:48.021Z",
     "semana": [
      {
       "titulo": "La tecnología de asistencia a la conducción de Tesla obtiene 52% de respaldo en una encuesta europea antes de una posible votación de la UE",
@@ -16253,7 +16413,7 @@
   },
   "mundo_salud": {
    "estado": "listo",
-   "corridas": 1128,
+   "corridas": 1129,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -16262,12 +16422,20 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-19T01:43:51.131Z",
+   "ultimaCorrida": "2026-12-19T02:41:48.021Z",
    "resumen": "🌎 Mundo: salud y ciencia\n\n• La palabra del año: humano (El Correo)\n  https://news.google.com/rss/articles/CBMimwFBVV95cUxOWndJdFU3UEZ5WDlxZUpNbXBmOVFnd0drWlBmR3VGY2ZNNXJnWVJtd1FKSEdIcFZ5b0ZuWnNSdzJHdlNYRFRKYmxvY3JhUjlEN",
    "informe": "data/informes/mundo_salud/2026-12-18-2023.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "cuídate de la gripe: cinco medidas sencillas de la oms para protegerse en temporada invern",
+     "cbib unab explora colaboración en laboratorios autónomos",
+     "estas fechas son propicias para valorar vida, salud y familia: rector de la uatx",
+     "jefe de oms visita congo para impulsar tregua en conflicto rebelde que frena respuesta al ",
+     "llega a estados unidos nuevo análisis para detectar cáncer",
+     "el envejecimiento mundial plantea un nuevo desafío para la salud mental",
+     "china desarrolla implante cerebral contra la depresión resistente con resultados prometedo",
+     "las 14 tendencias tecnológicas que marcarán 2026",
      "panamá logra el retorno de dos ciudadanos vinculados al conflicto entre rusia y ucrania",
      "méxico fortalece la respuesta del sistema de salud para garantizar el derecho a la salud d",
      "advancedmd: 65.000 médicos sin su software de salud",
@@ -16859,15 +17027,7 @@
      "reino unido alerta de una escalada rusa contra europa en 2027",
      "la razón por la que una donación de respiradores a cuba desata polémica en reino unido",
      "en vivo | la mañanera de la presidenta claudia sheinbaum hoy martes 15 de diciembre: issst",
-     "invima potencia su cooperación internacional y avanza hacia reconocimiento oms",
-     "la causa por la que donación de respiradores a cuba ha generado polémica en reino unido: ¿",
-     "europa y japón retrasan a 2028 el primer vuelo de callisto, su cohete reutilizable experim",
-     "san sebastián descubre el significado del color en el mundo en una exposición de fotografí",
-     "rusia producirá en septiembre una vacuna contra la covid-19",
-     "cuidar, sin matar: la dignidad humana frente al sufrimiento y el final de la vida",
-     "el exalto cargo de la oms lópez acuña advierte de que una mutación de la gripe aviar podrí",
-     "maría neira: \"el nuevo rol de la oms debe ser ayudar a los países a desarrollar su propia ",
-     "hay más de 2.000 genes asociados a la epilepsia: los avances clave para mejorar diagnóstic"
+     "invima potencia su cooperación internacional y avanza hacia reconocimiento oms"
     ],
     "bandeja": [
      {
@@ -16944,6 +17104,46 @@
       "titulo": "¿Quién es María Neira? La candidata española a la dirección de la Organización Mundial de la Salud",
       "link": "https://www.msn.com/es-es/salud/enfermedades-y-condiciones-m%C3%A9dicas/qui%C3%A9n-es-mar%C3%ADa-neira-la-candidata-espa%C3%B1ola-a-la-direcci%C3%B3n-de-la-organizaci%C3%B3n-mundial-de-la-salud/ar-AA2jovw4",
       "fuente": "Euronews on MSN"
+     },
+     {
+      "titulo": "Cuídate de la gripe: Cinco medidas sencillas de la OMS para protegerse en temporada invernal",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcjJ3NzllQmpnQ2JjNWNPRmtyX3BpY1dhMmZqc2NEUXlKV1V2c0VNNzNGQlJkTDlkcUdmdWtQMU42SGltd0EyNXZrM25yb3RxX3JaQVU5YWFKTFMxQ1FGcDVXUjh4WmYtNjVMSlVQR2ZuSkh1b1RPM2JzRXBzQTBua0k4TDVLMVhTZFpzbk85WkNHWUE4OWJ4Z0pWRUZlNGJnVkJ1UW5UX3B5OFVmLVhIQUVYbENwN2RUTHhwYU9NNWpTVVBSZzFOU2NycDU3cjAxRmp2NlllY2xKVGvSAeABQVVfeXFMUC1IcWRqVFBzZ3NSbDBUVGt4bnJXQW9xeGhjZnRmYVBoVDJfWGgyRFdoUFlNc1ZQZUplaWtzSGcyWGFub21pbVFGUnF1SXdSWGh2emQxTncyRWtSWTJLOU5lUnpqbWpoWGJIVzhpRWYzZUs1aDhueVVYVDlJdjdfQU1SaWU5LS1reV85OW9CNVNCZkYxSmg0d3phNVlrcDZMYkstbVNhLXBobndJMFZHbFNRckpYbmRGOG1pZXJfenAwTW42TTI5ZmY0NEF5cVdBUk14Y1lCd2c3Tnh5Nmk1MjE?oc=5",
+      "fuente": "Luz Noticias"
+     },
+     {
+      "titulo": "CBIB UNAB explora colaboración en laboratorios autónomos",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRmFWYWRvUWs4WW5PbjRvRHllbThKOWpPYUUtUER5LWRKLWNCdGdTa2g1cjRkTFlCS2wtbU5oOGpHT05zUzdrNlJ2Z1JqV002bENVcFBRbnJUdThfcC16LWlGYkc1ekFTeFRYRHh2RElycUlERmVwRDhBV2ZreTh5aTFELVJVN29GRTdxUVlUcHd3RlBLc0ZvcWNkNkkwZ05WUTRSWkJPVWFWRGxXbHgxVm9nRDNrMkFEOGozZjhsYmtLSWJ2Zl9TTFhUdjQ?oc=5",
+      "fuente": "Noticias UNAB"
+     },
+     {
+      "titulo": "Estas fechas son propicias para valorar vida, salud y familia: Rector de la UATx",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZk82LUprRkxsVldVVWhNVUdIdjBUbG0yb21YTEs2WnBYVk9nSEhxd0hLbUdWOUVVdld4ak96MzFpOWt2aXBhZ1hqT0laRXYtOFVQdWdQV0R6QnBlLTRydm1lQTYzSVo5UFoxY05jNE1EOEhYd3dGbzRxcV9kaFJPU2FtUXlPdFpWaFR5VW9udk9SbU14STVGa1lJWUtmeEw5NVZDazNmRDdZejlZWHRV?oc=5",
+      "fuente": "Periódico Síntesis"
+     },
+     {
+      "titulo": "Jefe de OMS visita Congo para impulsar tregua en conflicto rebelde que frena respuesta al ébola",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMkozUjVISjRxaFBnWDlBZURjZzZrTkI5WmFLNHFMUDhhOG1fLXB4NVktTnZ6M2xaQ00tNzFZZFFNLTBLNU9WZmVNTkprcENsdGlmTXZieDlQdWtkOUd2dzNHbExHcTNrVXRxLVI4SXBvWjducnZxa212OVU4a0JrN0lQOWF6TVdWUFkyVWh0Q1g3RG1JNmdfUkUzQ2tZNVZRZ0wxT0t4Mk5SWXZZY21zYWctNUdfMFV1RjQ0Z3A4N252bUVTMmZFdEh3NnhIcHFWbWt5bHkzd24?oc=5",
+      "fuente": "El Diario de Coahuila"
+     },
+     {
+      "titulo": "Llega a Estados Unidos nuevo análisis para detectar cáncer",
+      "link": "https://espanol.almayadeen.net/noticias/salud/2280070/llega-a-estados-unidos-nuevo-analisis-para-detectar-cancer",
+      "fuente": "Al Mayadeen Español"
+     },
+     {
+      "titulo": "El envejecimiento mundial plantea un nuevo desafío para la salud mental",
+      "link": "https://www.msn.com/es-xl/noticias/otras/el-envejecimiento-mundial-plantea-un-nuevo-desaf%C3%ADo-para-la-salud-mental/ar-AA2jTVqS",
+      "fuente": "Metro Ecuador on MSN"
+     },
+     {
+      "titulo": "China desarrolla implante cerebral contra la depresión resistente con resultados prometedores",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNzM4XzNtVkJwdF91UDlIeFM3MERrdWNqMWpJcDk5dHJtYlBvT2VRelQ3SE9jRXlGSThSaXVsY3hVU3BkNm9XYlJETk9wbUVGM1U0MGxRX2ZMeDhsZHNpWVZWdzU5NUZTakdDLV9tSXJTWEdWNWZyT3F6eGJlb0tsQ3BFYzMyS2E1ZThSeEpFVC1LVmVoNHBwTk1UM1bSAZwBQVVfeXFMTTczOF8zbVZCcHRfdVA5SHhTNzBEa3VjajFqSXA5OXRybWJQb09lUXpUN0hPY0V5Rkk4Uml1bGN4VVNwZDZvV2JSRE5PcG1FRjNVNDBsUV9mTHg4bGRzaVlWVnc1OTVGU2pHQy1fbUlyU1hHVjVmck9xenhiZW9LbENwRWMzMkthNWU4UnhKRVQtS1ZlaDRwcE5NVDNW?oc=5",
+      "fuente": "Emprendedor | El medio líder de Emprendimiento y Negocios"
+     },
+     {
+      "titulo": "Las 14 tendencias tecnológicas que marcarán 2026",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdGZZTERrbTBzcWdoSVlvNEFUMFJDS1dJSUhVYUtwZkQtREJMQk1JSms2N1lNRGp6cG1aTTN5cDV1ejFIUUIzUjFpVVFrREF3WW1iOE1aSmFXdk1VYW5wOEFUMXF2MHhoR2kzVzNVRzY3a28yVmU0Ty1WWmRSNmhVSHZMUnk5SFFD0gGXAUFVX3lxTE5mTzNORlRwNnBfUjhZN2ltTldVNFNyS2U2ZXltMERybzVQMU9qNEdkeXVmaUp3U3VidnpNWkc5MXEwal9rSkhUcXlxTXV2NWRXMWQ0Rl9WazFYSTlSS2xqeWsyUXZZRlBPWjBNamNwN3ZwSmptQkFGc2pzb1Jfbm80MFI4WVVleGhmNzd6OUFncjY3ZHdEcUk?oc=5",
+      "fuente": "InfoNegocios Uruguay"
      }
     ],
     "entregas": {
@@ -16954,7 +17154,7 @@
       "20:00"
      ]
     },
-    "ultimoChequeo": "2026-12-19T01:43:51.131Z",
+    "ultimoChequeo": "2026-12-19T02:41:48.021Z",
     "semana": [
      {
       "titulo": "La UE registra un aumento de las principales zoonosis en los últimos cinco años y más muertes por brotes alimentarios en 2025",
@@ -18590,7 +18790,7 @@
   },
   "noticias_tec": {
    "estado": "listo",
-   "corridas": 1128,
+   "corridas": 1129,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -18599,12 +18799,22 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-19T01:43:51.131Z",
+   "ultimaCorrida": "2026-12-19T02:41:48.021Z",
    "resumen": "💻 Lo último en tecnología\n\n• Emerson amplía las herramientas de planificación industrial con análisis de incertidumbre y automatización low-code (Industria Química)\n  https://news.google.com/rss/articles/CBMi6AFBVV95cUx",
    "informe": "data/informes/noticias_tec/2026-12-18-2124.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "google lanza gemini titanium para ciberseguridad",
+     "el esquiú estrena contexto ia, una sección para entender la inteligencia artificial en cat",
+     "donald trump autoriza a amazon y microsoft a sumarse al acuerdo de la casa blanca sobre in",
+     "anthropic bloquea a claude la investigación de llm",
+     "llega gemini helium al precio de hydrogen y no es el flash-lite que esperábamos",
+     "blackfrost: the long dark 2 - gameplay y novedades",
+     "intervienen el samco de arroyo seco por presuntas irregularidades",
+     "mistral 5 nano y flash: ia abierta que corre en 1 gpu",
+     "los centros de datos de ia recurren a motores de gas que disparan las emisiones de metano",
+     "donald trump autoriza a amazon y microsoft a incorporarse al acuerdo de la casa blanca sob",
      "chatgpt voice ahora puede ver, escuchar y hablar al mismo tiempo",
      "google presenta el modelo de ia gemini helium para flujos de trabajo de alto volumen",
      "colossal, la startup de desextinción, y sus 5 ediciones",
@@ -19194,17 +19404,7 @@
      "empresa rusa utilizó ia para reclutar a soldados extranjeros; detectada por meta, anthropi",
      "lyria 4 vs elevenlabs music: edición de stems vs pistas de 10 minutos",
      "lingx-tts 2.0 debuta en el puesto n.º 4 en mandarín a $19 por 1 millón de caracteres",
-     "¿puede la inteligencia artificial revolucionar el futuro de la ganadería?",
-     "bps renovó su sitio web: los cambios para realizar trámites y el nuevo buscador con inteli",
-     "airbus detectó 65 fallos críticos mientras crecía el uso de ia en ciberseguridad",
-     "canadá en alerta máxima: ciberataques con ia amenazan infraestructuras críticas",
-     "apple lanza la primera beta de ios 27.4 para el iphone con estas novedades",
-     "huawei freebuds 7 llegan a chile: cuánto dura su batería con y sin cancelación de ruido",
-     "daniel vogel, director de epic games: “gta vi es una obra maestra, pero no está fuera del ",
-     "siri ai cambia tu iphone para siempre: todo lo que puedes hacer (y antes no) con la nueva ",
-     "openai retrasa su primer dispositivo de hardware",
-     "motín y fuga de 12 internos de un instituto de menores de pablo nogués",
-     "sorli inaugura en vallromanes (barcelona) su primera tienda digitalizada"
+     "¿puede la inteligencia artificial revolucionar el futuro de la ganadería?"
     ],
     "bandeja": [
      {
@@ -19256,6 +19456,56 @@
       "titulo": "Desarrollan aplicación para conocer en tiempo real dónde vienen los autobuses",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeEw3VFpwdW42TjdVaHdzTDZ1QmV0b3h2NHdBUl9XMlQ0dWNnckJZZi1HU0hJczN0TEZWOC1Xa05ZdUZCTXFwNGxkU1gzY195NHlibDJPa2VoNEJBOE9XOTlaTWNSc2FvZnU5V0p3Mk5tYXZSQUZQbnBXSWN1c1VjWW9YSFNjTFRSd0p1Smg5YTZ5Rnpnc3FJSklFVHpWQXU0UG1YQWd5WU1DZktqd0xOWdIBuAFBVV95cUxOMWh3Nklwd1RZTE14UTEybm5mbUJSalZ6MjhkQXdUWTA4OUJ4SExjeWZEQUxmWjYtYzZWdGdsenVRYmVNRUlES3c4ME5MYVBDbDZlVlNBTVFtMUozalAyUFNDdURFdC12VXhpQ3poZnpiTHZFR0MwNVROMUI1SDlpMnJZQTRpTUFNaExONTF5MVpudVpGSUlXMTVkMEZoUUk5bTE5OGw2TGVrZlJmdTBJanhhVmQ2b2tT?oc=5",
       "fuente": "Noticias SIN"
+     },
+     {
+      "titulo": "Google lanza Gemini Titanium para ciberseguridad",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMmRkblhsZ1FRWFFJQV95RjktS2ViV3lpZ3VSOUhBX1B3aFdSeW16cTAwMWc3ZjJxMXhZUURZRFdJQUNGbXFMbWljZlBKT29QMzVOT2wwR1RoVFhveDBQdUJJVUZ5QWhCX0J4X1FPMXRLejBjLWtVYkxuZXhQQUtEZWQ1YjQ2WlpuTzBoU3pTbmdEb2ExSzlEQg?oc=5",
+      "fuente": "Diario Primicia"
+     },
+     {
+      "titulo": "El Esquiú estrena Contexto IA, una sección para entender la inteligencia artificial en Catamarca y el NOA",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVkozaThzeEp3VHRDMEFRMXRtNGhKV0RkQkVRdVplMVVHb1pKZDNPcmdzWU00ZmEyVjBDcGxXLUhpdGo4OVdxRzMzRXNNb3I2dEFkSGRYT2pxVy1ZNnU3bDZxYWthWHZXNmF0TFBBZFpOZTcwNV82WkFYZUwtajMzS0lmWnk4Z2lTVUlNb1VTMWF5c1BNR3Q4dWQ1Q19MYTFQc1VqX3BRYS10bVZiN3FIS0t2SjI5ZGNjajgxSWEzbHpVWkxSd2hxWUIzQTlyMEJyTXNuUUNvZUI3THNkaUF6LU04OF9hc21ZTGxyejRsSm5QSkk?oc=5",
+      "fuente": "El Esquiu"
+     },
+     {
+      "titulo": "Donald Trump autoriza a Amazon y Microsoft a sumarse al Acuerdo de la Casa Blanca sobre Inteligencia Artificial",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcWdpc1BhZnVySTRBTlVVZ19zZTdnbEo2N1ZrTVRRTE42OWxSVjczd2J6VERfWTdFYnAwRlItaWVSWlJKS2JwRHZtVGxPX3ZWdXF5VWVWckJiaDFJMzFIRVVDaXgwelpxQU4yaVhKZFEyeGhzOUt0aS1BX1BITUZXQlJlS1pIMnNSNGo0Q2M5Z0VNekV2MUNuYnAwUjNfU1h1a1hDQUtTbno4N1BWcWhrZ0ZuQjlQeHNYUUJfb3Z6NlcxVjBELWFMQXA1emp1NVdBM1N5UDJoTl9jS0VKU3c?oc=5",
+      "fuente": "Noticias24hrs.com.ve"
+     },
+     {
+      "titulo": "Anthropic bloquea a Claude la investigación de LLM",
+      "link": "https://ecosistemastartup.com/anthropic-bloquea-a-claude-la-investigacion-de-llm/",
+      "fuente": "ecosistemastartup"
+     },
+     {
+      "titulo": "Llega Gemini Helium al precio de Hydrogen y no es el Flash-Lite que esperábamos",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa2g3ZVFETFBpYkZoQ1VNX1FmMGdJVGJlMnZjMUdFUUFJRkU1SGltYWs3Rkl1NXpNcl9tODl2R3RWLWF5NjMxZGI1cVlmYVRJVEk2anZPdEtlRHVCRzY4amRqY2JFZnpRRGV3R05nUXctbmZtQXI3OHlJbGNia1l0SXBYVFQ4TjJMQWtKUmRYWnR5cWlKaW9zUEFHZzZuZFdW?oc=5",
+      "fuente": "Pasquale Pillitteri"
+     },
+     {
+      "titulo": "Blackfrost: The Long Dark 2 - gameplay y novedades",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOakotWWdaQTl1RjZtTmJfbHpNdzB3MkFncXFtNjNGS2lrTTl1UHhVdmstMU9qcTl2ZTFaUlNwaTFRTllqanlPTGV2WmtlUE5wOUtmclV2cXZPVl9KSEhURS1rNlF1ZENDNFk3WFdVNUdwa00yVFNhZ2N0LWNmdXJLaG5IMHg5bjE3V19YYXozaVJWazdpQzBNdzFpXzhuVkxNSzJMR05rcFJGRFR0SWRmVGktbDFQVVZPeHozd2N3?oc=5",
+      "fuente": "KarloBag.eu"
+     },
+     {
+      "titulo": "Intervienen el Samco de Arroyo Seco por presuntas irregularidades",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX0t2ODY5YWEwemRPZ1VEeVRZTFJGRlU0OTB5blZGOXVJcGJkUHFmdXByZmIxMnkzOUpua0stMlpmLWF6TzdVZklrT2FLX19rUkRmem1mQzVLYzA5Z1AxUUE2d0JObEtGaGpVb0dZZGJFNlEzLVRyS1RBLUl1M3hlV1Iyd0tDeVNwUTZVc3Y2di0yTkVyX0pvQ2V6Z3FPMVRvYmRXZDJ2NmFKdzVWR0ZBSEd30gGqAUFVX3lxTFB5dlI1SW5LcFh1QmdfbUFKNlp2WTY5UmtVWktfckdhUG5nRXlJdFZreW1OS1ZhMzlzMFpJdW51YWJJZU5Cald3WTJLM0FEeVl1MWgzS0taQjNZQWpiMHZVVW5fS25SUlZFenlaTWtsXzlGWmQxaTRaR3BJSkU4d3ZuNXNYSHh2MkNocGhXbHVWSXJIQ3JxVmNRZ2dENndtUUlkN09ucG5QNC1B?oc=5",
+      "fuente": "Novedades del Sur"
+     },
+     {
+      "titulo": "Mistral 5 Nano y Flash: IA abierta que corre en 1 GPU",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb3hnTm9QS3VXdDlLNEpsUUE3cEZpS1o0djhKS09fOXJRWFBQVEh3N0pGSmswTTVqNDQtc0FwdmJadzE5dFBZb0RITFBfZEREakt2aEVKTmhnWjhWWTNkemMtb1l2TlUtemkxczBTcUV3cDVSZ2NJM1YwYTR0S1hkcUNmQlBtRGo3U2dJ?oc=5",
+      "fuente": "El Ecosistema Startup"
+     },
+     {
+      "titulo": "Los centros de datos de IA recurren a motores de gas que disparan las emisiones de metano",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOME43NGJhVTlHRHNybVVqLVVUZ0FhLUU1eTBmZ3NraVpxenVnQmFobHRyY2xiT0R6WGF0M2c4emE0M1BtVlkzMjNJT19TNVVIWHY3Qm1PRDZ6MkhFcFBwVDRQbVBMT2h0RXpabEdGSWRDdXZMeWJseU8xUnJ2N2E3WmI0a2VZYVdHSC1aRDdkUU5jNGNwU19vVkxZb0hkYVFxQmUtRVUyZEFWQTdjS1hUaUVqdWtUeW9RVG45dFNwRHNwYmlRMTlpVA?oc=5",
+      "fuente": "MIT Technology Review en español"
+     },
+     {
+      "titulo": "Donald Trump autoriza a Amazon y Microsoft a incorporarse al Acuerdo de la Casa Blanca sobre Superinteligencia",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMU9iN09nQVhBOWtDMDBTdHVxQmtyemRqYzdJcGZfOUxNQnJ6UkZqWjlXWTU4NGc4M0swd29YM2xLTzRXMHptSm9OaUNmY01NTDhWTXlFNmFldUs4TVc2NmpiU2V0YTRVRXFqNWRqdFZNWmxDdHdEWW03M3N2RC1kQ2V3U2RkLTdQTHVmT1FiOUo0QWtRNEkzMWR2N0hCQnpKWkNLVkhsMGUtZ2FkZGxUN3BTLS1kN3dMSFFfeXJjdklobFlJZmhsTUJGS254dw?oc=5",
+      "fuente": "Ñanduti"
      }
     ],
     "entregas": {
@@ -19267,7 +19517,7 @@
       "21:00"
      ]
     },
-    "ultimoChequeo": "2026-12-19T01:43:51.131Z",
+    "ultimoChequeo": "2026-12-19T02:41:48.021Z",
     "semana": [
      {
       "titulo": "Meta bloquea Instinct en WhatsApp el 14 de diciembre, salvo en Europa y Turquía",
@@ -21334,7 +21584,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 2224,
+   "corridas": 2225,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21343,13 +21593,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-19T02:12:48.284Z",
+   "ultimaCorrida": "2026-12-19T02:41:48.021Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-18",
-    "ultimoChequeo": "2026-12-19T02:12:48.284Z"
+    "ultimoChequeo": "2026-12-19T02:41:48.021Z"
    }
   },
   "feriados": {
@@ -21541,6 +21791,16 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-19T02:41:48.021Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-19T02:41:48.021Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-19T02:12:48.284Z",
    "quien": "Aumentos de servicios",
@@ -23030,16 +23290,6 @@
    "t": "2026-12-17T13:37:38.192Z",
    "quien": "Clientes y licitaciones",
    "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-17T13:37:38.192Z",
-   "quien": "Dólar",
-   "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-17T13:37:38.192Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
   }
  ],
  "pendientes": [],
@@ -23561,7 +23811,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-19T02:12:48.284Z",
+ "actualizado": "2026-12-19T02:41:48.021Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
