@@ -6520,7 +6520,7 @@
    "nivel": 1,
    "ultimaFecha": "2026-12-19",
    "ultimaCorrida": "2026-12-20T01:29:28.944Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 855 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
+   "resumen": "📱 Celu bot · 🔴 no responde hace 877 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
@@ -18809,7 +18809,7 @@
   },
   "comidas": {
    "estado": "listo",
-   "corridas": 202,
+   "corridas": 203,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -18818,7 +18818,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-20",
-   "ultimaCorrida": "2026-12-20T11:45:44.098Z",
+   "ultimaCorrida": "2026-12-20T16:06:11.646Z",
    "resumen": "🔒 Privado: te lo mandó por Telegram.",
    "informe": null,
    "pausado": false,
@@ -18826,10 +18826,11 @@
     "horas": {
      "fecha": "2026-12-20",
      "hechas": [
-      "08:30"
+      "08:30",
+      "13:00"
      ]
     },
-    "ultimoChequeo": "2026-12-20T11:45:44.098Z"
+    "ultimoChequeo": "2026-12-20T16:06:11.646Z"
    }
   },
   "ejercicio": {
@@ -22019,6 +22020,21 @@
  },
  "log": [
   {
+   "t": "2026-12-20T16:06:11.646Z",
+   "quien": "¿Qué comiste?",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-12-20T16:06:11.646Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-20T16:06:11.646Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
+  {
    "t": "2026-12-20T15:44:47.176Z",
    "quien": "Mundo: tecnología",
    "que": "no pude leer «Estados Unidos tecnología»: respondió 429"
@@ -23502,26 +23518,10 @@
    "t": "2026-12-18T18:51:45.207Z",
    "quien": "Mundo: salud y ciencia",
    "que": "no pude leer «OMS salud mundial»: respondió 429"
-  },
-  {
-   "t": "2026-12-18T18:51:45.207Z",
-   "quien": "Clientes y licitaciones",
-   "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-18T18:51:45.207Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-12-18T18:51:45.207Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
   }
  ],
  "pendientes": [],
  "mensajes": {
-  "3888": "ejercicio",
   "3889": "noticias_tec",
   "3890": "salud_oficina",
   "3891": "comidas",
@@ -24020,7 +24020,8 @@
   "4481": "licitaciones",
   "4482": "vencimientos",
   "4483": "tarifas",
-  "4484": "licitaciones"
+  "4484": "licitaciones",
+  "4485": "comidas"
  },
  "tgOffset": 196508534,
  "hechos": {
@@ -24038,7 +24039,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-20T15:44:47.176Z",
+ "actualizado": "2026-12-20T16:06:11.646Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
