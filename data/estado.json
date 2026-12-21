@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 2333,
+   "corridas": 2334,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-20",
-   "ultimaCorrida": "2026-12-21T03:38:53.723Z",
+   "ultimaCorrida": "2026-12-21T04:09:15.214Z",
    "resumen": "💵 Dólar hoy (10:44 hs)\n• Oficial: compra $1600 · venta $1650\n• Blue: compra $1670 · venta $1690\n• Bolsa: compra $1655.5 · venta $1661.3\n• Contado con liquidación: compra $1746.3 · venta $1748.2\n• Mayorista: compra $1616",
    "informe": "data/informes/dolar/2026-12-20-1044.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1748.64,
      "tarjeta": 2145
     },
-    "ultimoChequeo": "2026-12-21T03:38:53.723Z",
+    "ultimoChequeo": "2026-12-21T04:09:15.214Z",
     "resumenFecha": "2026-12-20",
     "hist": {
      "2026-10-30": {
@@ -6307,7 +6307,7 @@
    "nivel": 1,
    "ultimaFecha": "2026-12-19",
    "ultimaCorrida": "2026-12-20T01:29:28.944Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 1569 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
+   "resumen": "📱 Celu bot · 🔴 no responde hace 1600 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
@@ -7194,7 +7194,7 @@
   },
   "vencimientos": {
    "estado": "listo",
-   "corridas": 397,
+   "corridas": 398,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -7203,12 +7203,14 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-21T01:09:21.802Z",
-   "resumen": "🧾 Vencimientos e impuestos\n\n• Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este viernes 18 de diciembre (Ámbito Financiero)\n  https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto",
-   "informe": "data/informes/vencimientos/2026-12-20-2209.md",
+   "ultimaCorrida": "2026-12-21T04:09:15.214Z",
+   "resumen": "🧾 Vencimientos e impuestos\n\n• El agujero negro de la Aduana y la extraña calma de los tribunales platenses (Diario Hoy En la noticia)\n  https://diariohoy.net/politica/el-agujero-negro-de-la-aduana-y-la-extrana-calma-de-",
+   "informe": "data/informes/vencimientos/2026-12-21-0109.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "el agujero negro de la aduana y la extraña calma de los tribunales platenses",
+     "fal: arca aclara qué hacer si el id fal informado es incorrecto",
      "dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este viernes 18 de diciembre",
      "[ia y ciberseguridad lideran inversiones en argentina para 2027]",
      "el gobierno busca blindar al dólar de cara a las elecciones 2027",
@@ -7806,11 +7808,9 @@
      "entra en vigencia una nueva opción de arca para financiar deudas pyme",
      "ley de discapacidad: el senado busca la sanción definitiva con un acuerdo que reúne a ofic",
      "las claves de la semana: vence la ddjj de ganancias 2025",
-     "a partir de hoy se pueden sumar nuevas deudas al plan de pagos para mipymes de arca",
-     "el “día d” inédito para ganancias y el futuro que se juegan los dólares del colchón",
-     "llaryora presenta hoy el presupuesto 2027"
+     "a partir de hoy se pueden sumar nuevas deudas al plan de pagos para mipymes de arca"
     ],
-    "ultimoChequeo": "2026-12-21T01:09:21.802Z",
+    "ultimoChequeo": "2026-12-21T04:09:15.214Z",
     "semana": [
      {
       "titulo": "Agenda de la mañana",
@@ -8459,13 +8459,25 @@
       "link": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-viernes-18-diciembre-n6357261",
       "fuente": "Ámbito Financiero",
       "t": 1797815389543
+     },
+     {
+      "titulo": "El agujero negro de la Aduana y la extraña calma de los tribunales platenses",
+      "link": "https://diariohoy.net/politica/el-agujero-negro-de-la-aduana-y-la-extrana-calma-de-los-tribunales-platenses-291512",
+      "fuente": "Diario Hoy En la noticia",
+      "t": 1797826159916
+     },
+     {
+      "titulo": "FAL: ARCA aclara qué hacer si el ID FAL informado es incorrecto",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oZ3NZRk1VVEVQOEItUlFQejdWSjhjWk0yODlhTTYtbTVteURWcDQ3ZmVqQ0NaM3hYMEN6RWxXWjJRbjR6all0dGVtUGZka2Y5b3AyWWQyRFlqQzFVcXR1Y21McE5Iajc3T2RMVVR3OHdnd0tFU2c?oc=5",
+      "fuente": "Ignacio online",
+      "t": 1797826159916
      }
     ]
    }
   },
   "tarifas": {
    "estado": "listo",
-   "corridas": 398,
+   "corridas": 399,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -8474,12 +8486,16 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-21T01:09:21.802Z",
-   "resumen": "🧾 Aumentos de servicios\n\n• Ingresos. Los salarios privados no lograron recuperar poder adquisitivo en el último año (La Voz del Interior)\n  https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX3FsekQ0VGt3ZEdGb1lpUm1sWG",
-   "informe": "data/informes/tarifas/2026-12-20-2209.md",
+   "ultimaCorrida": "2026-12-21T04:09:15.214Z",
+   "resumen": "🧾 Aumentos de servicios\n\n• Lluvias en Lima Este: Senamhi confirma inicio de precipitaciones en Chaclacayo, SJL, Ñaña y Santa Clara (La República)\n  https://larepublica.pe/sociedad/2026/12/20/lluvias-en-lima-este-senamhi",
+   "informe": "data/informes/tarifas/2026-12-21-0109.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "lluvias en lima este: senamhi confirma inicio de precipitaciones en chaclacayo, sjl, ñaña ",
+     "mes de marzo",
+     "auh en enero de 2027: qué dato define el próximo aumento y cuánto se cobra en diciembre",
+     "la canasta de servicios públicos en el amba aumentó más del 1.000% en el gobierno de javie",
      "ingresos. los salarios privados no lograron recuperar poder adquisitivo en el último año",
      "pequeño comercio de córdoba enfrenta costos laborales 30% mayores, bajas ventas y riesgo d",
      "chau al agua estancada: avanza la megaobra pluvial en tres barrios",
@@ -9075,38 +9091,10 @@
      "las tarifas eléctricas tendrán un leve aumento a partir de diciembre",
      "aumentos de diciembre 2026: cuánto más cuesta viajar y alquilar en el amba",
      "las galerías del centro de córdoba registran hasta un 45% de vacancia | 2 de diciembre de ",
-     "pettovello reglamentó una tarjeta prepaga con saldo mensual para desempleados desde los 18",
-     "transportistas cuestionan aumento a peajes por deterioro e inseguridad en autopistas de ve",
-     "tras dos años, el gobierno aumentó los fondos para los comedores en 137 pesos por persona",
-     "paritarias de diciembre: qué trabajadores cobrarán aumentos y bonos",
-     "córdoba perdió más de 5.000 empresas desde la asunción de javier milei"
+     "pettovello reglamentó una tarjeta prepaga con saldo mensual para desempleados desde los 18"
     ],
-    "ultimoChequeo": "2026-12-21T01:09:21.802Z",
+    "ultimoChequeo": "2026-12-21T04:09:15.214Z",
     "semana": [
-     {
-      "titulo": "“El crecimiento de la provincia debe ir de la mano de la educación superior\", afirmó el rector de la UNER",
-      "link": "https://plazaweb.com.ar/el-crecimiento-de-la-provincia-debe-ir-de-la-mano-de-la-educacion-superior-afirmo-el-rector-de-la-uner/",
-      "fuente": "Plaza Web",
-      "t": 1797171260221
-     },
-     {
-      "titulo": "Sturzenegger creó una caja para gastos \"urgentes\"",
-      "link": "https://www.laarena.com.ar/el-pais/sturzenegger-creo-una-caja-para-gastos-urgentes-2026121310360",
-      "fuente": "La Arena",
-      "t": 1797171260221
-     },
-     {
-      "titulo": "Federico Sturzenegger: una caja chica para gastos urgentes registró $2,4 millones en restaurantes",
-      "link": "https://617.news/federico-sturzenegger-caja-chica-gastos-restaurantes/",
-      "fuente": "617",
-      "t": 1797171260221
-     },
-     {
-      "titulo": "MEC habilita 51 instituciones educativas como albergues temporales tras el temporal",
-      "link": "https://www.hoy.com.py/nacionales/2026/12/13/mec-habilita-51-instituciones-educativas-como-albergues-temporales-tras-el-temporal",
-      "fuente": "Diario HOY",
-      "t": 1797171260221
-     },
      {
       "titulo": "Federico Sturzenegger creó una caja para gastos urgentes que pagó $2,4 millones en restaurantes",
       "link": "https://www.sitioandino.com.ar/politica/federico-sturzenegger-creo-una-caja-gastos-urgentes-que-pago-24-millones-restaurantes-n5735489",
@@ -10882,6 +10870,30 @@
       "link": "https://villamariavivo.com/chau-al-agua-estancada-avanza-la-megaobra-pluvial-en-tres-barrios/",
       "fuente": "villamariavivo",
       "t": 1797815391920
+     },
+     {
+      "titulo": "Lluvias en Lima Este: Senamhi confirma inicio de precipitaciones en Chaclacayo, SJL, Ñaña y Santa Clara",
+      "link": "https://larepublica.pe/sociedad/2026/12/20/lluvias-en-lima-este-senamhi-confirma-inicio-de-precipitaciones-en-chaclacayo-sjl-nana-y-santa-clara-427760",
+      "fuente": "La República",
+      "t": 1797826162436
+     },
+     {
+      "titulo": "mes de marzo",
+      "link": "https://www.radiodos.com.ar/t17179-mes-de-marzo",
+      "fuente": "Radio Dos",
+      "t": 1797826162436
+     },
+     {
+      "titulo": "AUH en enero de 2027: qué dato define el próximo aumento y cuánto se cobra en diciembre",
+      "link": "https://flipr.com.ar/buenos-aires/conurbano/norte-informa/auh-en-enero-de-2027-que-dato-define-el-proximo-aumento-y-cuanto-se-cobra-en-diciembre-2/",
+      "fuente": "flipr",
+      "t": 1797826162436
+     },
+     {
+      "titulo": "La canasta de servicios públicos en el AMBA aumentó más del 1.000% en el gobierno de Javier Milei",
+      "link": "https://www.diariopopular.com.ar/economia/la-canasta-servicios-publicos-el-amba-aumento-mas-del-1000-el-gobierno-javier-milei-n934920",
+      "fuente": "Diario Popular",
+      "t": 1797826162436
      }
     ]
    }
@@ -10939,7 +10951,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 2333,
+   "corridas": 2334,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -10948,7 +10960,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-21T03:38:53.723Z",
+   "ultimaCorrida": "2026-12-21T04:09:15.214Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -10958,7 +10970,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-21T03:38:53.723Z",
+    "ultimoChequeo": "2026-12-21T04:09:15.214Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-22": {
@@ -11369,16 +11381,16 @@
      },
      "2026-12-21": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       2,
-       2
+       3,
+       3
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       2,
-       2
+       3,
+       3
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       2,
-       2
+       3,
+       3
       ]
      }
     }
@@ -11405,7 +11417,7 @@
   },
   "precio_mmo": {
    "estado": "listo",
-   "corridas": 396,
+   "corridas": 397,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -11414,12 +11426,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-21T01:09:21.802Z",
-   "resumen": "🧱 Valor m² del Colegio de MMO\n\n• El costo de la construcción subió 1,6% en noviembre y la mano de obra acumula un aumento del 41% en el año (Todo Noticias)\n  https://tn.com.ar/economia/2026/12/20/el-costo-de-la-construc",
-   "informe": "data/informes/precio_mmo/2026-12-20-2209.md",
+   "ultimaCorrida": "2026-12-21T04:09:15.214Z",
+   "resumen": "🧱 Valor m² del Colegio de MMO\n\n• Ladrillos de plástico reciclado que se encastran sobre acero: cómo funciona el sistema de construcción en seco sin cemento (Diario Río Negro)\n  https://www.rionegro.com.ar/sociedad/ladri",
+   "informe": "data/informes/precio_mmo/2026-12-21-0109.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "ladrillos de plástico reciclado que se encastran sobre acero: cómo funciona el sistema de ",
      "el costo de la construcción subió 1,6% en noviembre y la mano de obra acumula un aumento d",
      "cuánto cuesta el metro cuadrado en buenos aires y cómo se ubica frente a las principales c",
      "ya están actualizados los precios de la construcción vigentes el mes de diciembre del 2026",
@@ -11584,7 +11597,7 @@
      "construir en córdoba cuesta más de un millón de pesos por metro cuadrado",
      "el costo de construir se desacelera en córdoba: aumentó un 1,2% en septiembre y el metro c"
     ],
-    "ultimoChequeo": "2026-12-21T01:09:21.802Z",
+    "ultimoChequeo": "2026-12-21T04:09:15.214Z",
     "semana": [
      {
       "titulo": "Comparación. La obra tradicional acumuló un aumento interanual de casi el 33% hasta noviembre pasado",
@@ -11753,6 +11766,12 @@
       "link": "https://tn.com.ar/economia/2026/12/20/el-costo-de-la-construccion-subio-16-en-noviembre-y-la-mano-de-obra-acumula-un-aumento-del-41-en-el-ano/",
       "fuente": "Todo Noticias",
       "t": 1797815370343
+     },
+     {
+      "titulo": "Ladrillos de plástico reciclado que se encastran sobre acero: cómo funciona el sistema de construcción en seco sin cemento",
+      "link": "https://www.rionegro.com.ar/sociedad/ladrillos-de-plastico-reciclado-que-se-encastran-sobre-acero-como-funciona-el-sistema-de-construccion-en-seco-sin-cemento/",
+      "fuente": "Diario Río Negro",
+      "t": 1797826158404
      }
     ]
    }
@@ -21318,7 +21337,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 2315,
+   "corridas": 2316,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21327,13 +21346,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-21T03:38:53.723Z",
+   "ultimaCorrida": "2026-12-21T04:09:15.214Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-20",
-    "ultimoChequeo": "2026-12-21T03:38:53.723Z"
+    "ultimoChequeo": "2026-12-21T04:09:15.214Z"
    }
   },
   "feriados": {
@@ -21521,6 +21540,31 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-21T04:09:15.214Z",
+   "quien": "Aumentos de servicios",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-12-21T04:09:15.214Z",
+   "quien": "Vencimientos e impuestos",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-12-21T04:09:15.214Z",
+   "quien": "Valor m² del Colegio de MMO",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-12-21T04:09:15.214Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-21T04:09:15.214Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-21T03:38:53.723Z",
    "quien": "Mundo: economía",
@@ -22995,38 +23039,10 @@
    "t": "2026-12-19T11:22:40.291Z",
    "quien": "Mesa de entrada",
    "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-12-19T11:22:40.291Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-12-19T10:53:31.691Z",
-   "quien": "Argentina: economía y obra pública",
-   "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-19T10:53:31.691Z",
-   "quien": "Noticias de Villa María",
-   "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-19T10:53:31.691Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-12-19T10:53:31.691Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
   }
  ],
  "pendientes": [],
  "mensajes": {
-  "3931": "vencimientos",
-  "3932": "tarifas",
-  "3933": "noticias_tec",
   "3934": "noticias_tec",
   "3935": "comidas",
   "3936": "editor",
@@ -23523,7 +23539,10 @@
   "4525": "vencimientos",
   "4526": "tarifas",
   "4527": "noticias_tec",
-  "4528": "salud_oficina"
+  "4528": "salud_oficina",
+  "4529": "precio_mmo",
+  "4530": "vencimientos",
+  "4531": "tarifas"
  },
  "tgOffset": 196508534,
  "hechos": {
@@ -23541,7 +23560,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-21T03:38:53.723Z",
+ "actualizado": "2026-12-21T04:09:15.214Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
