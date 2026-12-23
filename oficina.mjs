@@ -1674,4 +1674,6 @@ async function main() {
   escribir(path.join(DATA, "organigrama.json"), { oficina: CFG.oficina, dueno: CFG.dueno, gerente: CFG.gerente, areas: CFG.areas, bots: CFG.bots.map(b => ({ ...b, tipoTxt: tipoTxt(b), horarioTxt: horarioTxt(b) })), limites: CFG.limites });
   console.log(`Listo. Consultas de IA en esta corrida: ${consultasCorrida}. Hoy: ${est.consumo.consultas}.`);
 }
+// (Claude 23/12) PAUSA CON VENCIMIENTO: si pausa_hasta.txt tiene una fecha futura, la oficina no hace nada; cuando vence, sigue sola.
+{ let h = 0; try { h = Date.parse(fs.readFileSync("pausa_hasta.txt", "utf8").trim()); } catch {} if (h > Date.now()) { console.log("⏸ Oficina en pausa hasta " + new Date(h).toISOString()); process.exit(0); } }
 main().catch(async e => { console.error(e); try { await guardarConv(); } catch {} log("Oficina", "error general: " + e.message); est.actualizado = NOW.toISOString(); try { if (est.pendientes && est.pendientes.length) { escribirPriv("pendientes", est.pendientes); est.pendientes = []; } } catch {} escribir(FEST, est); });
