@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 2518,
+   "corridas": 2519,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-24",
-   "ultimaCorrida": "2026-12-25T05:13:31.868Z",
+   "ultimaCorrida": "2026-12-25T05:42:55.937Z",
    "resumen": "🚨 Movimiento fuerte del dólar\nBolsa: subió 16.0% → $1928.8\n\n💵 Dólar hoy (15:54 hs)\n• Oficial: compra $1605 · venta $1655\n• Blue: compra $1685 · venta $1705\n• Bolsa: compra $1597 · venta $1928.8 (+16.0%)\n• Contado con l",
    "informe": "data/informes/dolar/2026-12-24-1554.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1749.86,
      "tarjeta": 2151.5
     },
-    "ultimoChequeo": "2026-12-25T05:13:31.868Z",
+    "ultimoChequeo": "2026-12-25T05:42:55.937Z",
     "resumenFecha": "2026-12-24",
     "hist": {
      "2026-10-30": {
@@ -6452,13 +6452,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-25",
-   "ultimaCorrida": "2026-12-25T04:55:32.226Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 18 min (revisá la depuración inalámbrica) · Bot de Instagram: ⏸ en pausa · ",
+   "ultimaCorrida": "2026-12-25T05:41:52.972Z",
+   "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: ⏸ en pausa · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
     "celu": {
-     "t": 1798174532226,
+     "t": 1798177312972,
      "redes_hoy": {
       "publicaciones": 0,
       "historias": 0,
@@ -11339,7 +11339,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 2518,
+   "corridas": 2519,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -11348,7 +11348,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-25T05:13:31.868Z",
+   "ultimaCorrida": "2026-12-25T05:42:55.937Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -11358,7 +11358,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-25T05:13:31.868Z",
+    "ultimoChequeo": "2026-12-25T05:42:55.937Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-11-26": {
@@ -11769,16 +11769,16 @@
      },
      "2026-12-25": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       5,
-       5
+       6,
+       6
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       5,
-       5
+       6,
+       6
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       5,
-       5
+       6,
+       6
       ]
      }
     }
@@ -21779,7 +21779,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 2500,
+   "corridas": 2501,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21788,13 +21788,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-25T05:13:31.868Z",
+   "ultimaCorrida": "2026-12-25T05:42:55.937Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-24",
-    "ultimoChequeo": "2026-12-25T05:13:31.868Z"
+    "ultimoChequeo": "2026-12-25T05:42:55.937Z"
    }
   },
   "feriados": {
@@ -21986,6 +21986,16 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-25T05:42:55.937Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-25T05:42:55.937Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-25T05:13:31.868Z",
    "quien": "Aumentos de servicios",
@@ -23475,16 +23485,6 @@
    "t": "2026-12-23T12:03:43.324Z",
    "quien": "Argentina: economía y obra pública",
    "que": "no pude leer «créditos hipotecarios Argentina»: respondió 429"
-  },
-  {
-   "t": "2026-12-23T12:03:43.324Z",
-   "quien": "Argentina: economía y obra pública",
-   "que": "no pude leer «obra pública Córdoba»: respondió 429"
-  },
-  {
-   "t": "2026-12-23T12:03:43.324Z",
-   "quien": "Valor m² del Colegio de MMO",
-   "que": "entregó (sin IA)"
   }
  ],
  "pendientes": [],
@@ -24006,7 +24006,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-25T05:13:31.868Z",
+ "actualizado": "2026-12-25T05:42:55.937Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
