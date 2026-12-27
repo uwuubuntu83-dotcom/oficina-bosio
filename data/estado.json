@@ -6325,7 +6325,7 @@
    "nivel": 1,
    "ultimaFecha": "2026-12-25",
    "ultimaCorrida": "2026-12-25T10:56:26.032Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 3540 min (revisá la depuración inalámbrica) · Bot de Instagram: ⏸ en pausa · ",
+   "resumen": "📱 Celu bot · 🔴 no responde hace 3553 min (revisá la depuración inalámbrica) · Bot de Instagram: ⏸ en pausa · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
@@ -21228,7 +21228,7 @@
   },
   "editor": {
    "estado": "listo",
-   "corridas": 8,
+   "corridas": 9,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21236,17 +21236,19 @@
    "likes": 0,
    "dislikes": 0,
    "nivel": 1,
-   "ultimaFecha": "2026-12-20",
-   "ultimaCorrida": "2026-12-20T22:29:38.949Z",
-   "resumen": "📰 Lo más importante de la semana · 20/12\n\n🏙️ Villa María\n• Clima en Córdoba: el SMN prevé tormentas fuertes y alerta amarilla y naranja para este viernes 18 de diciembre (La Voz del Interior)\n  https://news.google.com/",
-   "informe": "data/informes/editor/2026-12-20-1929.md",
+   "ultimaFecha": "2026-12-27",
+   "ultimaCorrida": "2026-12-27T22:09:16.411Z",
+   "resumen": "📰 Lo más importante de la semana · 27/12\n\n🏙️ Villa María\n• Clima en Córdoba: dónde rige alerta por tormentas este sábado 19 de diciembre (Vía País)\n  https://viapais.com.ar/cordoba/clima-cordoba-rige-alerta-tormentas-s",
+   "informe": "data/informes/editor/2026-12-27-1909.md",
    "pausado": false,
    "memoria": {
     "horas": {
      "fecha": "2026-12-27",
-     "hechas": []
+     "hechas": [
+      "19:00"
+     ]
     },
-    "ultimoChequeo": "2026-12-20T22:29:38.949Z"
+    "ultimoChequeo": "2026-12-27T22:09:16.411Z"
    }
   },
   "lista_gringo": {
@@ -21531,6 +21533,21 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-27T22:09:16.411Z",
+   "quien": "Editor de la semana",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-12-27T22:09:16.411Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-27T22:09:16.411Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-27T21:56:40.808Z",
    "quien": "Mesa de entrada",
@@ -23015,27 +23032,10 @@
    "t": "2026-12-26T10:04:06.578Z",
    "quien": "Mundo: salud y ciencia",
    "que": "no pude leer «Rusia salud»: respondió 503"
-  },
-  {
-   "t": "2026-12-26T10:04:06.578Z",
-   "quien": "Mundo: salud y ciencia",
-   "que": "no pude leer «Estados Unidos salud avance médico»: respondió 503"
-  },
-  {
-   "t": "2026-12-26T10:04:06.578Z",
-   "quien": "Mundo: salud y ciencia",
-   "que": "no pude leer «Japón salud ciencia»: respondió 503"
-  },
-  {
-   "t": "2026-12-26T10:04:06.578Z",
-   "quien": "Mundo: salud y ciencia",
-   "que": "no pude leer «China salud avance médico»: respondió 503"
   }
  ],
  "pendientes": [],
  "mensajes": {
-  "4436": "vencimientos",
-  "4437": "tarifas",
   "4440": "licitaciones",
   "4442": "licitaciones",
   "4443": "noticias_vm",
@@ -23533,7 +23533,9 @@
   "5044": "noticias_tec",
   "5045": "comidas",
   "5046": "vencimientos",
-  "5047": "tarifas"
+  "5047": "tarifas",
+  "5048": "editor",
+  "5049": "editor"
  },
  "tgOffset": 196508534,
  "hechos": {
@@ -23551,7 +23553,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-27T21:56:40.808Z",
+ "actualizado": "2026-12-27T22:09:16.411Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
