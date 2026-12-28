@@ -6332,7 +6332,7 @@
    "nivel": 1,
    "ultimaFecha": "2026-12-25",
    "ultimaCorrida": "2026-12-25T10:56:26.032Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 4441 min (revisá la depuración inalámbrica) · Bot de Instagram: ⏸ en pausa · ",
+   "resumen": "📱 Celu bot · 🔴 no responde hace 4462 min (revisá la depuración inalámbrica) · Bot de Instagram: ⏸ en pausa · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
@@ -21129,7 +21129,7 @@
   },
   "lista_gringo": {
    "estado": "listo",
-   "corridas": 62,
+   "corridas": 63,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21137,17 +21137,19 @@
    "likes": 0,
    "dislikes": 0,
    "nivel": 1,
-   "ultimaFecha": "2026-12-27",
-   "ultimaCorrida": "2026-12-27T13:04:50.541Z",
+   "ultimaFecha": "2026-12-28",
+   "ultimaCorrida": "2026-12-28T13:18:40.883Z",
    "resumen": "Le pedí al celu: «lista». Te contesta en un minuto.",
    "informe": "data/informes/lista_gringo/2026-11-16-1419.md",
    "pausado": false,
    "memoria": {
     "horas": {
      "fecha": "2026-12-28",
-     "hechas": []
+     "hechas": [
+      "10:00"
+     ]
     },
-    "ultimoChequeo": "2026-12-27T13:04:50.541Z"
+    "ultimoChequeo": "2026-12-28T13:18:40.883Z"
    }
   },
   "community": {
@@ -21297,7 +21299,7 @@
   },
   "soporte": {
    "estado": "listo",
-   "corridas": 8,
+   "corridas": 9,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21305,17 +21307,19 @@
    "likes": 0,
    "dislikes": 0,
    "nivel": 1,
-   "ultimaFecha": "2026-12-21",
-   "ultimaCorrida": "2026-12-21T13:23:45.208Z",
+   "ultimaFecha": "2026-12-28",
+   "ultimaCorrida": "2026-12-28T13:18:40.883Z",
    "resumen": "💻 Soporte · disponibilidad de tus páginas (últimos 7 días)\n🟢 uwuubuntu83-dotcom.github.io/oficina-bosio: 100.0% arriba\n🟢 uwuubuntu83-dotcom.github.io/bosio-app-studio: 100.0% arriba\n🟢 bosio-central.uwuubuntu83.worker",
-   "informe": "data/informes/soporte/2026-12-21-1023.md",
+   "informe": "data/informes/soporte/2026-12-28-1018.md",
    "pausado": false,
    "memoria": {
     "horas": {
      "fecha": "2026-12-28",
-     "hechas": []
+     "hechas": [
+      "10:00"
+     ]
     },
-    "ultimoChequeo": "2026-12-21T13:23:45.208Z"
+    "ultimoChequeo": "2026-12-28T13:18:40.883Z"
    }
   },
   "dev_analista": {
@@ -21407,6 +21411,21 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-28T13:18:40.883Z",
+   "quien": "Soporte de páginas",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2026-12-28T13:18:40.883Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-28T13:18:40.883Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-28T12:57:52.260Z",
    "quien": "Lo último en tecnología",
@@ -22891,26 +22910,10 @@
    "t": "2026-12-27T00:07:49.609Z",
    "quien": "Lo último en tecnología",
    "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-27T00:07:49.609Z",
-   "quien": "Aumentos de servicios",
-   "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-27T00:07:49.609Z",
-   "quien": "Vencimientos e impuestos",
-   "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-27T00:07:49.609Z",
-   "quien": "Mundo: salud y ciencia",
-   "que": "no pude leer «OMS salud mundial»: respondió 429"
   }
  ],
  "pendientes": [],
  "mensajes": {
-  "4488": "noticias_ar",
   "4489": "noticias_ar",
   "4490": "mundo_economia",
   "4491": "mundo_economia",
@@ -23409,7 +23412,8 @@
   "5092": "community",
   "5093": "vencimientos",
   "5094": "tarifas",
-  "5095": "noticias_tec"
+  "5095": "noticias_tec",
+  "5096": "soporte"
  },
  "tgOffset": 196508534,
  "hechos": {
@@ -23427,7 +23431,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-28T12:57:52.260Z",
+ "actualizado": "2026-12-28T13:18:40.883Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
