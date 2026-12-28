@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 2655,
+   "corridas": 2656,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-27",
-   "ultimaCorrida": "2026-12-28T02:52:42.489Z",
+   "ultimaCorrida": "2026-12-28T03:22:51.278Z",
    "resumen": "🚨 Movimiento fuerte del dólar\nBolsa: bajó 13.7% → $1664.79\n\n💵 Dólar hoy (21:36 hs)\n• Oficial: compra $1605 · venta $1655\n• Blue: compra $1685 · venta $1705\n• Bolsa: compra $1664.79 · venta $1664.79 (-13.7%)\n• Contado c",
    "informe": "data/informes/dolar/2026-12-27-2136.md",
    "pausado": false,
@@ -20,23 +20,23 @@
     "dolarBase": {
      "oficial": 1655,
      "blue": 1705,
-     "bolsa": 1928.8,
+     "bolsa": 1664.79,
      "contadoconliqui": 1751.3,
      "mayorista": 1629,
      "cripto": 1749.86,
      "tarjeta": 2151.5
     },
-    "dolarFecha": "2026-12-27",
+    "dolarFecha": "2026-12-28",
     "dolar": {
      "oficial": 1655,
      "blue": 1705,
-     "bolsa": 1928.8,
+     "bolsa": 1664.79,
      "contadoconliqui": 1751.3,
      "mayorista": 1629,
      "cripto": 1749.86,
      "tarjeta": 2151.5
     },
-    "ultimoChequeo": "2026-12-28T02:52:42.489Z",
+    "ultimoChequeo": "2026-12-28T03:22:51.278Z",
     "resumenFecha": "2026-12-27",
     "hist": {
      "2026-10-30": {
@@ -562,6 +562,15 @@
       "tarjeta": 2151.5
      },
      "2026-12-27": {
+      "oficial": 1655,
+      "blue": 1705,
+      "bolsa": 1664.79,
+      "contadoconliqui": 1751.3,
+      "mayorista": 1629,
+      "cripto": 1749.86,
+      "tarjeta": 2151.5
+     },
+     "2026-12-28": {
       "oficial": 1655,
       "blue": 1705,
       "bolsa": 1664.79,
@@ -6312,7 +6321,7 @@
    "nivel": 1,
    "ultimaFecha": "2026-12-25",
    "ultimaCorrida": "2026-12-25T10:56:26.032Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 3836 min (revisá la depuración inalámbrica) · Bot de Instagram: ⏸ en pausa · ",
+   "resumen": "📱 Celu bot · 🔴 no responde hace 3866 min (revisá la depuración inalámbrica) · Bot de Instagram: ⏸ en pausa · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
@@ -11058,7 +11067,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 2655,
+   "corridas": 2656,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -11067,7 +11076,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-28T02:52:42.489Z",
+   "ultimaCorrida": "2026-12-28T03:22:51.278Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -11077,23 +11086,9 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-28T02:52:42.489Z",
+    "ultimoChequeo": "2026-12-28T03:22:51.278Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
-     "2026-11-28": {
-      "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       46,
-       46
-      ],
-      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       46,
-       46
-      ],
-      "https://bosio-central.uwuubuntu83.workers.dev/": [
-       46,
-       46
-      ]
-     },
      "2026-11-29": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
        46,
@@ -11498,6 +11493,20 @@
       "https://bosio-central.uwuubuntu83.workers.dev/": [
        47,
        47
+      ]
+     },
+     "2026-12-28": {
+      "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
+       1,
+       1
+      ],
+      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
+       1,
+       1
+      ],
+      "https://bosio-central.uwuubuntu83.workers.dev/": [
+       1,
+       1
       ]
      }
     }
@@ -18525,13 +18534,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-27",
-     "hechas": [
-      "08:30",
-      "13:00",
-      "17:30",
-      "21:30"
-     ]
+     "fecha": "2026-12-28",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-28T00:36:55.644Z"
    }
@@ -18553,10 +18557,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-27",
-     "hechas": [
-      "20:30"
-     ]
+     "fecha": "2026-12-28",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-27T23:36:45.502Z"
    }
@@ -18663,10 +18665,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-27",
-     "hechas": [
-      "09:00"
-     ]
+     "fecha": "2026-12-28",
+     "hechas": []
     },
     "instruido": true,
     "ultimoChequeo": "2026-12-27T12:11:14.272Z"
@@ -18689,10 +18689,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-27",
-     "hechas": [
-      "21:45"
-     ]
+     "fecha": "2026-12-28",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-28T01:05:37.331Z"
    }
@@ -21248,10 +21246,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-27",
-     "hechas": [
-      "22:00"
-     ]
+     "fecha": "2026-12-28",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-28T01:05:37.331Z"
    }
@@ -21358,10 +21354,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-21",
-     "hechas": [
-      "09:00"
-     ]
+     "fecha": "2026-12-28",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-21T12:24:46.870Z"
    }
@@ -21383,10 +21377,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-26",
-     "hechas": [
-      "06:50"
-     ]
+     "fecha": "2026-12-28",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-26T10:04:06.578Z"
    }
@@ -21433,10 +21425,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-27",
-     "hechas": [
-      "10:00"
-     ]
+     "fecha": "2026-12-28",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-27T13:04:50.541Z"
    }
@@ -21458,10 +21448,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-21",
-     "hechas": [
-      "09:30"
-     ]
+     "fecha": "2026-12-28",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-21T12:53:55.837Z"
    }
@@ -21493,7 +21481,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 2637,
+   "corridas": 2638,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21502,13 +21490,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-28T02:52:42.489Z",
+   "ultimaCorrida": "2026-12-28T03:22:51.278Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-27",
-    "ultimoChequeo": "2026-12-28T02:52:42.489Z"
+    "ultimoChequeo": "2026-12-28T03:22:51.278Z"
    }
   },
   "feriados": {
@@ -21528,10 +21516,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-21",
-     "hechas": [
-      "08:00"
-     ]
+     "fecha": "2026-12-28",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-21T11:25:17.006Z"
    }
@@ -21603,10 +21589,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-21",
-     "hechas": [
-      "10:00"
-     ]
+     "fecha": "2026-12-28",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-21T13:23:45.208Z"
    }
@@ -21700,6 +21684,16 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-28T03:22:51.278Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-28T03:22:51.278Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-28T02:52:42.489Z",
    "quien": "Mesa de entrada",
@@ -23189,16 +23183,6 @@
    "t": "2026-12-26T16:15:45.973Z",
    "quien": "Mundo: economía",
    "que": "no pude leer «Japón economía»: respondió 503"
-  },
-  {
-   "t": "2026-12-26T16:15:45.973Z",
-   "quien": "Mundo: economía",
-   "que": "no pude leer «China economía»: respondió 503"
-  },
-  {
-   "t": "2026-12-26T16:15:45.973Z",
-   "quien": "Argentina: economía y obra pública",
-   "que": "entregó (sin IA)"
   }
  ],
  "pendientes": [],
@@ -23714,13 +23698,13 @@
   "buenDia": "2026-12-27"
  },
  "consumo": {
-  "fecha": "2026-12-27",
+  "fecha": "2026-12-28",
   "consultas": 0,
   "busquedas": 0,
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-28T02:52:42.489Z",
+ "actualizado": "2026-12-28T03:22:51.278Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
@@ -23745,7 +23729,7 @@
   ]
  },
  "ia": {
-  "fecha": "2026-12-27",
+  "fecha": "2026-12-28",
   "agotado": {},
   "huella": "bYGgOLG154bb71e4xMYw2k9maac9xEj4gWYuAxYAmg0=sVt3"
  },
