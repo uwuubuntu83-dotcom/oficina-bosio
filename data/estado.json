@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 2700,
+   "corridas": 2701,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,31 +12,31 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-28",
-   "ultimaCorrida": "2026-12-29T02:34:46.586Z",
+   "ultimaCorrida": "2026-12-29T03:04:44.541Z",
    "resumen": "💵 Dólar hoy (10:48 hs)\n• Oficial: compra $1605 · venta $1655\n• Blue: compra $1685 · venta $1705\n• Bolsa: compra $1664.79 · venta $1664.79\n• Contado con liquidación: compra $1748.8 · venta $1751.3\n• Mayorista: compra $16",
    "informe": "data/informes/dolar/2026-12-28-1048.md",
    "pausado": false,
    "memoria": {
     "dolarBase": {
      "oficial": 1655,
-     "blue": 1705,
-     "bolsa": 1664.79,
-     "contadoconliqui": 1751.3,
+     "blue": 1720,
+     "bolsa": 1652,
+     "contadoconliqui": 1743.5,
      "mayorista": 1630,
-     "cripto": 1764.94,
+     "cripto": 1748.74,
      "tarjeta": 2151.5
     },
-    "dolarFecha": "2026-12-28",
+    "dolarFecha": "2026-12-29",
     "dolar": {
      "oficial": 1655,
-     "blue": 1705,
-     "bolsa": 1664.79,
-     "contadoconliqui": 1751.3,
+     "blue": 1720,
+     "bolsa": 1652,
+     "contadoconliqui": 1743.5,
      "mayorista": 1630,
-     "cripto": 1764.94,
+     "cripto": 1748.74,
      "tarjeta": 2151.5
     },
-    "ultimoChequeo": "2026-12-29T02:34:46.586Z",
+    "ultimoChequeo": "2026-12-29T03:04:44.541Z",
     "resumenFecha": "2026-12-28",
     "hist": {
      "2026-10-30": {
@@ -571,6 +571,15 @@
       "tarjeta": 2151.5
      },
      "2026-12-28": {
+      "oficial": 1655,
+      "blue": 1720,
+      "bolsa": 1652,
+      "contadoconliqui": 1743.5,
+      "mayorista": 1630,
+      "cripto": 1748.74,
+      "tarjeta": 2151.5
+     },
+     "2026-12-29": {
       "oficial": 1655,
       "blue": 1720,
       "bolsa": 1652,
@@ -6396,7 +6405,7 @@
    "nivel": 1,
    "ultimaFecha": "2026-12-25",
    "ultimaCorrida": "2026-12-25T10:56:26.032Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 5258 min (revisá la depuración inalámbrica) · Bot de Instagram: ⏸ en pausa · ",
+   "resumen": "📱 Celu bot · 🔴 no responde hace 5288 min (revisá la depuración inalámbrica) · Bot de Instagram: ⏸ en pausa · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
@@ -11472,7 +11481,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 2700,
+   "corridas": 2701,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -11481,7 +11490,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-29T02:34:46.586Z",
+   "ultimaCorrida": "2026-12-29T03:04:44.541Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -11491,23 +11500,9 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-29T02:34:46.586Z",
+    "ultimoChequeo": "2026-12-29T03:04:44.541Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
-     "2026-11-29": {
-      "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       46,
-       46
-      ],
-      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       46,
-       46
-      ],
-      "https://bosio-central.uwuubuntu83.workers.dev/": [
-       46,
-       46
-      ]
-     },
      "2026-11-30": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
        47,
@@ -11912,6 +11907,20 @@
       "https://bosio-central.uwuubuntu83.workers.dev/": [
        45,
        45
+      ]
+     },
+     "2026-12-29": {
+      "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
+       1,
+       1
+      ],
+      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
+       1,
+       1
+      ],
+      "https://bosio-central.uwuubuntu83.workers.dev/": [
+       1,
+       1
       ]
      }
     }
@@ -19014,13 +19023,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-28",
-     "hechas": [
-      "08:30",
-      "13:00",
-      "17:30",
-      "21:30"
-     ]
+     "fecha": "2026-12-29",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-29T00:36:02.436Z"
    }
@@ -19042,10 +19046,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-28",
-     "hechas": [
-      "20:30"
-     ]
+     "fecha": "2026-12-29",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-28T23:35:53.851Z"
    }
@@ -19152,10 +19154,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-28",
-     "hechas": [
-      "09:00"
-     ]
+     "fecha": "2026-12-29",
+     "hechas": []
     },
     "instruido": true,
     "ultimoChequeo": "2026-12-28T12:19:50.335Z"
@@ -19178,10 +19178,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-28",
-     "hechas": [
-      "21:45"
-     ]
+     "fecha": "2026-12-29",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-29T01:18:45.097Z"
    }
@@ -21737,10 +21735,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-28",
-     "hechas": [
-      "22:00"
-     ]
+     "fecha": "2026-12-29",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-29T01:18:45.097Z"
    }
@@ -21872,10 +21868,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-28",
-     "hechas": [
-      "06:50"
-     ]
+     "fecha": "2026-12-29",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-28T10:14:17.809Z"
    }
@@ -21922,10 +21916,8 @@
    "pausado": false,
    "memoria": {
     "horas": {
-     "fecha": "2026-12-28",
-     "hechas": [
-      "10:00"
-     ]
+     "fecha": "2026-12-29",
+     "hechas": []
     },
     "ultimoChequeo": "2026-12-28T13:18:40.883Z"
    }
@@ -21982,7 +21974,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 2682,
+   "corridas": 2683,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21991,13 +21983,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-29T02:34:46.586Z",
+   "ultimaCorrida": "2026-12-29T03:04:44.541Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-28",
-    "ultimoChequeo": "2026-12-29T02:34:46.586Z"
+    "ultimoChequeo": "2026-12-29T03:04:44.541Z"
    }
   },
   "feriados": {
@@ -22189,6 +22181,16 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-29T03:04:44.541Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-29T03:04:44.541Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-29T02:34:46.586Z",
    "quien": "Mesa de entrada",
@@ -23678,16 +23680,6 @@
    "t": "2026-12-27T17:03:44.196Z",
    "quien": "Mesa de entrada",
    "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-12-27T17:03:44.196Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-12-27T16:34:42.587Z",
-   "quien": "Lo último en tecnología",
-   "que": "entregó (sin IA)"
   }
  ],
  "pendientes": [],
@@ -24203,13 +24195,13 @@
   "buenDia": "2026-12-28"
  },
  "consumo": {
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "consultas": 0,
   "busquedas": 0,
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-29T02:34:46.586Z",
+ "actualizado": "2026-12-29T03:04:44.541Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
@@ -24234,7 +24226,7 @@
   ]
  },
  "ia": {
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "agotado": {},
   "huella": "bYGgOLG154bb71e4xMYw2k9maac9xEj4gWYuAxYAmg0=sVt3"
  },
