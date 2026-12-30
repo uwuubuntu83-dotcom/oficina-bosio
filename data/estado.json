@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 2776,
+   "corridas": 2777,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-30",
-   "ultimaCorrida": "2026-12-30T17:27:40.837Z",
+   "ultimaCorrida": "2026-12-30T17:57:02.976Z",
    "resumen": "💵 Dólar hoy (10:36 hs)\n• Oficial: compra $1605 · venta $1655\n• Blue: compra $1700 · venta $1720\n• Bolsa: compra $1630.5 · venta $1652.7\n• Contado con liquidación: compra $1735 · venta $1741.1\n• Mayorista: compra $1621 ·",
    "informe": "data/informes/dolar/2026-12-30-1036.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1744.58,
      "tarjeta": 2151.5
     },
-    "ultimoChequeo": "2026-12-30T17:27:40.837Z",
+    "ultimoChequeo": "2026-12-30T17:57:02.976Z",
     "resumenFecha": "2026-12-30",
     "hist": {
      "2026-10-30": {
@@ -6299,7 +6299,7 @@
    "modelo": "Google Gemini · gemini-3.6-flash"
   },
   "celular_bot": {
-   "estado": "sin señal",
+   "estado": "listo",
    "corridas": 1,
    "fallas": 0,
    "fallasSeguidas": 0,
@@ -6315,32 +6315,32 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-30",
-   "ultimaCorrida": "2026-12-30T16:57:30.505Z",
-   "resumen": "📱 Celu bot · 🔴 no responde hace 30 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
+   "ultimaCorrida": "2026-12-30T17:54:09.373Z",
+   "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: trabajando · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
     "celu": {
-     "t": 1798649850505,
+     "t": 1798653249373,
      "redes_hoy": {
-      "publicaciones": 2,
+      "publicaciones": 3,
       "historias": 9,
-      "reels": 8,
-      "seguidos": 45,
+      "reels": 9,
+      "seguidos": 57,
       "gringo": 0,
-      "errores": 9,
+      "errores": 10,
       "reinicios": 0,
       "ultimas": [
-       "13:43 Memes: tocado 'Descargar', esperando que baje el video...",
-       "13:44 Memes: reel descargado (21029 KB) de @residuoja",
-       "13:44 Memes: descripción lista (5 hashtags)",
-       "13:46 Permiso aceptado: Permitir",
-       "13:47 Memes: video elegido de la galería (    seleccionado imagen en miniatura de video creado(a) el 3)",
-       "13:53 ✔ Memes: reel descargado y resubido en @soycordobes.jpg",
-       "13:53 Memes: video borrado del celular (ya estaba subido)",
-       "13:53 Instagram de cero (antes de pasar a @maestromayordeobrasjb)",
-       "13:55 Instagram: ahora en @maestromayordeobrasjb",
-       "13:56 LOTE: IA guía (cloudflare:@cf/meta/llama-4-scout-17b-16e-instruct) para «pasar al perfil personal de Jonathan Bos»: {'numero': 5, 'listo': False, 'p"
+       "14:49 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «pasar al perfil personal de Jonathan Bos»: {'numero': 1, 'listo': False, 'por_que': 'Tocar el nom",
+       "14:51 LOTE: Facebook vuelve a quedar en la Página",
+       "14:51 LOTE capturas: subidas 4 a GitHub (capturas/20261230_1451)",
+       "14:51 LOTE: turno: no pude confirmar el perfil personal: no sigo",
+       "14:51 LOTE: no pude confirmar el perfil personal: no sigo",
+       "14:52 Error en fb_historia: {'code': -32002, 'data': \"Selector [description='Reel de Super Albañil ,Hace 44\\\\xa0sem,Ingenioso albañil #reels #virals #alba",
+       "14:52 Guardado debug/pantalla_145215.png y .xml",
+       "14:52 adb connect 127.0.0.1:5555: already connected to 127.0.0.1:5555",
+       "14:52 Celular conectado: SM-A515F | pantalla 1080x2400",
+       "14:52 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «pasar al perfil personal de Jonathan Bos»: {'numero': 1, 'listo': False, 'por_que': 'Para pasar a"
       ]
      }
     },
@@ -7191,24 +7191,24 @@
       ]
      },
      "2026-12-30": {
-      "publicaciones": 2,
+      "publicaciones": 3,
       "historias": 9,
-      "reels": 8,
-      "seguidos": 45,
+      "reels": 9,
+      "seguidos": 57,
       "gringo": 0,
-      "errores": 9,
+      "errores": 10,
       "reinicios": 0,
       "ultimas": [
-       "13:43 Memes: tocado 'Descargar', esperando que baje el video...",
-       "13:44 Memes: reel descargado (21029 KB) de @residuoja",
-       "13:44 Memes: descripción lista (5 hashtags)",
-       "13:46 Permiso aceptado: Permitir",
-       "13:47 Memes: video elegido de la galería (    seleccionado imagen en miniatura de video creado(a) el 3)",
-       "13:53 ✔ Memes: reel descargado y resubido en @soycordobes.jpg",
-       "13:53 Memes: video borrado del celular (ya estaba subido)",
-       "13:53 Instagram de cero (antes de pasar a @maestromayordeobrasjb)",
-       "13:55 Instagram: ahora en @maestromayordeobrasjb",
-       "13:56 LOTE: IA guía (cloudflare:@cf/meta/llama-4-scout-17b-16e-instruct) para «pasar al perfil personal de Jonathan Bos»: {'numero': 5, 'listo': False, 'p"
+       "14:49 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «pasar al perfil personal de Jonathan Bos»: {'numero': 1, 'listo': False, 'por_que': 'Tocar el nom",
+       "14:51 LOTE: Facebook vuelve a quedar en la Página",
+       "14:51 LOTE capturas: subidas 4 a GitHub (capturas/20261230_1451)",
+       "14:51 LOTE: turno: no pude confirmar el perfil personal: no sigo",
+       "14:51 LOTE: no pude confirmar el perfil personal: no sigo",
+       "14:52 Error en fb_historia: {'code': -32002, 'data': \"Selector [description='Reel de Super Albañil ,Hace 44\\\\xa0sem,Ingenioso albañil #reels #virals #alba",
+       "14:52 Guardado debug/pantalla_145215.png y .xml",
+       "14:52 adb connect 127.0.0.1:5555: already connected to 127.0.0.1:5555",
+       "14:52 Celular conectado: SM-A515F | pantalla 1080x2400",
+       "14:52 LOTE: IA guía (gemini:gemini-3.5-flash-lite) para «pasar al perfil personal de Jonathan Bos»: {'numero': 1, 'listo': False, 'por_que': 'Para pasar a"
       ]
      }
     }
@@ -11533,7 +11533,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 2776,
+   "corridas": 2777,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -11542,7 +11542,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-30T17:27:40.837Z",
+   "ultimaCorrida": "2026-12-30T17:57:02.976Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -11552,7 +11552,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-30T17:27:40.837Z",
+    "ultimoChequeo": "2026-12-30T17:57:02.976Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-12-01": {
@@ -11963,16 +11963,16 @@
      },
      "2026-12-30": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       29,
-       29
+       30,
+       30
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       29,
-       29
+       30,
+       30
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       29,
-       29
+       30,
+       30
       ]
      }
     }
@@ -21421,7 +21421,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 2758,
+   "corridas": 2759,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21430,13 +21430,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-30T17:27:40.837Z",
+   "ultimaCorrida": "2026-12-30T17:57:02.976Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-30",
-    "ultimoChequeo": "2026-12-30T17:27:40.837Z"
+    "ultimoChequeo": "2026-12-30T17:57:02.976Z"
    }
   },
   "feriados": {
@@ -21618,8 +21618,8 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-30",
-   "ultimaCorrida": "2026-12-30T16:35:00.000Z",
-   "resumen": "Publicando · hoy: 0 · error 13:35: no pude confirmar el perfil personal: no sigo · grupos: Clasificados Villa Nueva, TRATO HECHO VILLA MARIA 3, TRATO HECHO VILLA NUEVA 1, CORDOBA_VENDE",
+   "ultimaCorrida": "2026-12-30T17:51:00.000Z",
+   "resumen": "Publicando · hoy: 0 · error 14:51: no pude confirmar el perfil personal: no sigo · grupos: Clasificados Villa Nueva, TRATO HECHO VILLA MARIA 3, TRATO HECHO VILLA NUEVA 1, CORDOBA_VENDE",
    "informe": null,
    "pausado": false,
    "memoria": {
@@ -21628,6 +21628,16 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-30T17:57:02.976Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-30T17:57:02.976Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-30T17:27:40.837Z",
    "quien": "Aumentos de servicios",
@@ -23117,16 +23127,6 @@
    "t": "2026-12-29T08:38:45.718Z",
    "quien": "Mundo: salud y ciencia",
    "que": "no pude leer «Estados Unidos salud avance médico»: respondió 429"
-  },
-  {
-   "t": "2026-12-29T08:38:45.718Z",
-   "quien": "Clientes y licitaciones",
-   "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-29T08:38:45.718Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
   }
  ],
  "pendientes": [],
@@ -23648,7 +23648,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-30T17:27:40.837Z",
+ "actualizado": "2026-12-30T17:57:02.976Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
