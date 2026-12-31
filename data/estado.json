@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 2796,
+   "corridas": 2797,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-30",
-   "ultimaCorrida": "2026-12-31T03:42:35.358Z",
+   "ultimaCorrida": "2026-12-31T04:10:35.965Z",
    "resumen": "💵 Dólar hoy (10:36 hs)\n• Oficial: compra $1605 · venta $1655\n• Blue: compra $1700 · venta $1720\n• Bolsa: compra $1630.5 · venta $1652.7\n• Contado con liquidación: compra $1735 · venta $1741.1\n• Mayorista: compra $1621 ·",
    "informe": "data/informes/dolar/2026-12-30-1036.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1756.6,
      "tarjeta": 2151.5
     },
-    "ultimoChequeo": "2026-12-31T03:42:35.358Z",
+    "ultimoChequeo": "2026-12-31T04:10:35.965Z",
     "resumenFecha": "2026-12-30",
     "hist": {
      "2026-10-30": {
@@ -6281,32 +6281,32 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-31",
-   "ultimaCorrida": "2026-12-31T03:42:06.244Z",
+   "ultimaCorrida": "2026-12-31T04:08:06.004Z",
    "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: trabajando · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
     "celu": {
-     "t": 1798688526244,
+     "t": 1798690086004,
      "redes_hoy": {
       "publicaciones": 0,
       "historias": 0,
       "reels": 0,
       "seguidos": 5,
       "gringo": 0,
-      "errores": 1,
+      "errores": 3,
       "reinicios": 0,
       "ultimas": [
-       "00:25 Guardado debug/pantalla_002505.png y .xml",
-       "00:25 adb connect 127.0.0.1:5555: already connected to 127.0.0.1:5555",
-       "00:25 Celular conectado: SM-A515F | pantalla 1080x2400",
-       "00:25 Instagram de cero (antes de pasar a @maestromayordeobrasjb)",
-       "00:30 No encontré un post adecuado para la historia",
-       "00:31 Instagram de cero (antes de pasar a @soycordobes.jpg)",
-       "00:33 Instagram: ahora en @soycordobes.jpg",
-       "00:34 Guardado debug/pantalla_003440.png y .xml",
-       "00:34 Chat: 0 reels en el chat, 0 sin subir",
-       "00:41 Memes: los filtros descartaron todo; ultima pasada sin filtro de humor (solo hashtags de la cuenta)"
+       "00:51 adb connect 127.0.0.1:5555: already connected to 127.0.0.1:5555",
+       "00:51 Celular conectado: SM-A515F | pantalla 1080x2400",
+       "00:51 Instagram de cero (antes de pasar a @maestromayordeobrasjb)",
+       "00:53 Instagram: ahora en @maestromayordeobrasjb",
+       "00:58 No encontré un post adecuado para la historia",
+       "00:58 Instagram de cero (antes de pasar a @maestromayordeobrasjb)",
+       "00:59 Instagram de cero (antes de pasar a @soycordobes.jpg)",
+       "01:01 Instagram: ahora en @soycordobes.jpg",
+       "01:07 No encontré un post adecuado para la historia",
+       "01:07 Instagram de cero (antes de pasar a @maestromayordeobrasjb)"
       ]
      }
     },
@@ -7183,19 +7183,19 @@
       "reels": 0,
       "seguidos": 5,
       "gringo": 0,
-      "errores": 1,
+      "errores": 3,
       "reinicios": 0,
       "ultimas": [
-       "00:25 Guardado debug/pantalla_002505.png y .xml",
-       "00:25 adb connect 127.0.0.1:5555: already connected to 127.0.0.1:5555",
-       "00:25 Celular conectado: SM-A515F | pantalla 1080x2400",
-       "00:25 Instagram de cero (antes de pasar a @maestromayordeobrasjb)",
-       "00:30 No encontré un post adecuado para la historia",
-       "00:31 Instagram de cero (antes de pasar a @soycordobes.jpg)",
-       "00:33 Instagram: ahora en @soycordobes.jpg",
-       "00:34 Guardado debug/pantalla_003440.png y .xml",
-       "00:34 Chat: 0 reels en el chat, 0 sin subir",
-       "00:41 Memes: los filtros descartaron todo; ultima pasada sin filtro de humor (solo hashtags de la cuenta)"
+       "00:51 adb connect 127.0.0.1:5555: already connected to 127.0.0.1:5555",
+       "00:51 Celular conectado: SM-A515F | pantalla 1080x2400",
+       "00:51 Instagram de cero (antes de pasar a @maestromayordeobrasjb)",
+       "00:53 Instagram: ahora en @maestromayordeobrasjb",
+       "00:58 No encontré un post adecuado para la historia",
+       "00:58 Instagram de cero (antes de pasar a @maestromayordeobrasjb)",
+       "00:59 Instagram de cero (antes de pasar a @soycordobes.jpg)",
+       "01:01 Instagram: ahora en @soycordobes.jpg",
+       "01:07 No encontré un post adecuado para la historia",
+       "01:07 Instagram de cero (antes de pasar a @maestromayordeobrasjb)"
       ]
      }
     }
@@ -11472,7 +11472,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 2796,
+   "corridas": 2797,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -11481,7 +11481,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-31T03:42:35.358Z",
+   "ultimaCorrida": "2026-12-31T04:10:35.965Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -11491,7 +11491,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-31T03:42:35.358Z",
+    "ultimoChequeo": "2026-12-31T04:10:35.965Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-12-02": {
@@ -11902,16 +11902,16 @@
      },
      "2026-12-31": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       2,
-       2
+       3,
+       3
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       2,
-       2
+       3,
+       3
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       2,
-       2
+       3,
+       3
       ]
      }
     }
@@ -21899,7 +21899,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 2778,
+   "corridas": 2779,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21908,13 +21908,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-31T03:42:35.358Z",
+   "ultimaCorrida": "2026-12-31T04:10:35.965Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-30",
-    "ultimoChequeo": "2026-12-31T03:42:35.358Z"
+    "ultimoChequeo": "2026-12-31T04:10:35.965Z"
    }
   },
   "feriados": {
@@ -22106,6 +22106,16 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-31T04:10:35.965Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2026-12-31T04:10:35.965Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-31T03:42:35.358Z",
    "quien": "Mesa de entrada",
@@ -23595,16 +23605,6 @@
    "t": "2026-12-29T16:50:45.624Z",
    "quien": "Aumentos de servicios",
    "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-29T16:50:45.624Z",
-   "quien": "Aumentos de servicios",
-   "que": "no pude leer «aumentos noviembre Córdoba»: respondió 429"
-  },
-  {
-   "t": "2026-12-29T16:50:45.624Z",
-   "quien": "Vencimientos e impuestos",
-   "que": "entregó (sin IA)"
   }
  ],
  "pendientes": [],
@@ -24126,7 +24126,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-31T03:42:35.358Z",
+ "actualizado": "2026-12-31T04:10:35.965Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
