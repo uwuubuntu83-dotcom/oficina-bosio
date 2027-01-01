@@ -3,7 +3,7 @@
  "bots": {
   "dolar": {
    "estado": "listo",
-   "corridas": 2836,
+   "corridas": 2837,
    "fallas": 1,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -12,7 +12,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-31",
-   "ultimaCorrida": "2026-12-31T23:36:28.290Z",
+   "ultimaCorrida": "2027-01-01T00:06:17.457Z",
    "resumen": "💵 Dólar hoy (10:42 hs)\n• Oficial: compra $1605 · venta $1655\n• Blue: compra $1695 · venta $1715\n• Bolsa: compra $1641.4 · venta $1667.5\n• Contado con liquidación: compra $1742.2 · venta $1750.6\n• Mayorista: compra $1621",
    "informe": "data/informes/dolar/2026-12-31-1042.md",
    "pausado": false,
@@ -36,7 +36,7 @@
      "cripto": 1758.02,
      "tarjeta": 2151.5
     },
-    "ultimoChequeo": "2026-12-31T23:36:28.290Z",
+    "ultimoChequeo": "2027-01-01T00:06:17.457Z",
     "resumenFecha": "2026-12-31",
     "hist": {
      "2026-10-30": {
@@ -6068,13 +6068,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-12-31",
-   "ultimaCorrida": "2026-12-31T23:33:00.361Z",
-   "resumen": "📱 Celu bot · 🟢 andando · Bot de Instagram: trabajando · ",
+   "ultimaCorrida": "2026-12-31T23:38:11.200Z",
+   "resumen": "📱 Celu bot · 🔴 no responde hace 28 min (revisá la depuración inalámbrica) · Bot de Instagram: trabajando · ",
    "informe": "data/informes/celular_bot/2026-11-25-1012.md",
    "pausado": true,
    "memoria": {
     "celu": {
-     "t": 1798759980361,
+     "t": 1798760291200,
      "redes_hoy": {
       "publicaciones": 3,
       "historias": 9,
@@ -6084,16 +6084,16 @@
       "errores": 14,
       "reinicios": 0,
       "ultimas": [
-       "20:12 Buscando el puerto Wi-Fi del celular en 127.0.0.1...",
-       "20:12 adb connect 127.0.0.1:5555: failed to connect to '127.0.0.1:5555': Connection refused",
-       "20:12 Buscando el puerto Wi-Fi del celular en 127.0.0.1...",
        "20:31 adb connect 127.0.0.1:5555: already connected to 127.0.0.1:5555",
        "20:31 Celular conectado: SM-A515F | pantalla 1080x2400",
        "20:31 Reinicio: retomo el plan de hoy con los MISMOS horarios (30 tareas pendientes)",
        "20:31 PLAN DE HOY:",
        "20:32 ⏸ Lo del lote queda para después: estás usando el celu.",
        "20:32 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
-       "20:32 Instagram de cero (antes de pasar a @soycordobes.jpg)"
+       "20:32 Instagram de cero (antes de pasar a @soycordobes.jpg)",
+       "20:34 Guardado debug/pantalla_203409.png y .xml",
+       "20:34 Chat: 0 reels en el chat, 0 sin subir",
+       "20:37 Memes: tocado 'Descargar', esperando que baje el video..."
       ]
      }
     },
@@ -6973,16 +6973,16 @@
       "errores": 14,
       "reinicios": 0,
       "ultimas": [
-       "20:12 Buscando el puerto Wi-Fi del celular en 127.0.0.1...",
-       "20:12 adb connect 127.0.0.1:5555: failed to connect to '127.0.0.1:5555': Connection refused",
-       "20:12 Buscando el puerto Wi-Fi del celular en 127.0.0.1...",
        "20:31 adb connect 127.0.0.1:5555: already connected to 127.0.0.1:5555",
        "20:31 Celular conectado: SM-A515F | pantalla 1080x2400",
        "20:31 Reinicio: retomo el plan de hoy con los MISMOS horarios (30 tareas pendientes)",
        "20:31 PLAN DE HOY:",
        "20:32 ⏸ Lo del lote queda para después: estás usando el celu.",
        "20:32 ⚡ Prioridad: lo de Claude que pediste por Telegram, antes de seguir con la tarea",
-       "20:32 Instagram de cero (antes de pasar a @soycordobes.jpg)"
+       "20:32 Instagram de cero (antes de pasar a @soycordobes.jpg)",
+       "20:34 Guardado debug/pantalla_203409.png y .xml",
+       "20:34 Chat: 0 reels en el chat, 0 sin subir",
+       "20:37 Memes: tocado 'Descargar', esperando que baje el video..."
       ]
      }
     }
@@ -7082,7 +7082,7 @@
   },
   "vencimientos": {
    "estado": "listo",
-   "corridas": 481,
+   "corridas": 482,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -7091,7 +7091,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-31T20:42:12.341Z",
+   "ultimaCorrida": "2027-01-01T00:06:17.457Z",
    "resumen": "🧾 Vencimientos e impuestos\n\n• Desde enero, ARCA aumentará un 32,5% las multas y los montos por evasión (Somos Jujuy)\n  https://news.google.com/rss/articles/CBMiowFBVV95cUxPN0VSSmhtbXNxOVgzdGVZWFJTNE9vOTR5aVZlVms2VmdZdi1",
    "informe": "data/informes/vencimientos/2026-12-31-1742.md",
    "pausado": false,
@@ -7698,7 +7698,7 @@
      "fondo de asistencia laboral: la cnv habilitó 167 productos de inversión y definió las fech",
      "entra en vigencia el fal: qué cambia desde hoy con las indemnizaciones, a quiénes alcanza "
     ],
-    "ultimoChequeo": "2026-12-31T20:42:12.341Z",
+    "ultimoChequeo": "2027-01-01T00:06:17.457Z",
     "semana": [
      {
       "titulo": "Impuestos en Santa Fe: cuándo vencen Ingresos Brutos, el Inmobiliario y las Patentes en 2027",
@@ -8767,7 +8767,7 @@
   },
   "tarifas": {
    "estado": "listo",
-   "corridas": 482,
+   "corridas": 483,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -8776,12 +8776,18 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-31T20:42:12.341Z",
-   "resumen": "🧾 Aumentos de servicios\n\n• Transporte, prepagas, alquileres y servicios: los aumentos que impactarán con el cambio de año (MDZ Online)\n  https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWllCeXpJbi1oZ05RUjdzUkx4TElkR",
-   "informe": "data/informes/tarifas/2026-12-31-1742.md",
+   "ultimaCorrida": "2027-01-01T00:06:17.457Z",
+   "resumen": "🧾 Aumentos de servicios\n\n• El 2027 arranca con aumentos: servicios, transporte, alquileres y prepagas (Diario El Día de La Plata)\n  https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUHB4MnFYOTJUN196N0dXUlQwWkYyc2VBZn",
+   "informe": "data/informes/tarifas/2026-12-31-2106.md",
    "pausado": false,
    "memoria": {
     "vistos": [
+     "el 2027 arranca con aumentos: servicios, transporte, alquileres y prepagas",
+     "los aumentos que se vienen en enero: subte arriba de $2.000, colectivos, prepagas, alquile",
+     "montería cierra el último trimestre móvil de 2026 con desocupación del 9,6%",
+     "los logros de javier milei en 2026: récord de reformas, auge energético y la visita del le",
+     "enero de 2027 arranca con aumentos en alquileres, transporte y prepagas",
+     "aerolíneas argentinas cerró 2026 sin asistencia del estado y con más de 13 millones de pas",
      "transporte, prepagas, alquileres y servicios: los aumentos que impactarán con el cambio de",
      "todos los aumentos de enero 2027: transporte, alquileres, prepagas, peajes y servicios",
      "cuánto aumentan las prepagas, los alquileres y el gas en enero",
@@ -9375,52 +9381,10 @@
      "la inflación fue del 1,5% en noviembre y alcanzó el nivel más bajo de 2026",
      "la inflación de noviembre fue de 1,5%, la más baja del año según el indec",
      "tres regiones tuvieron deflación en alimentos: dónde bajó más la canasta",
-     "por la suba en los servicios, la inflación de noviembre en córdoba fue del 1,5%",
-     "inflación. alimentos: el dato que sorprendió y las perspectivas para diciembre",
-     "la inflación en córdoba fue del 1,5% en noviembre: bajaron los alimentos, pero subieron el",
-     "la inflación en córdoba fue del 1,5% en noviembre: qué rubros aumentaron más",
-     "la inflación de noviembre fue del 1,5% y acumuló un 31,9% en los últimos doce meses",
-     "la inflación de córdoba fue del 1,5% en noviembre",
-     "córdoba: la inflación se desaceleró a 1,5% en noviembre"
+     "por la suba en los servicios, la inflación de noviembre en córdoba fue del 1,5%"
     ],
-    "ultimoChequeo": "2026-12-31T20:42:12.341Z",
+    "ultimoChequeo": "2027-01-01T00:06:17.457Z",
     "semana": [
-     {
-      "titulo": "Para la Universidad Di Tella, la pobreza subió al 33,1% y aumentó 4,6 puntos en un año",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTnVNMWY2OENiNy0tTkt0aFB3NjlzWXFDRXRyemJHb0NFeGNHb3VYeEJ2emJEYkNqOHlsUjhJOEJHSHZ6aGxHdF8yVnFxUmFOb1pXUkJTV2k3eVBBa2d6VmlFUVQyM2VXRHM2VFA1bW80aU9VQlZMSW5qNUNrYlBpekJyTHAycjUtc01sNzVGNjN1MUtJRmNYRlg0NWI4VjFKeGlncmJHMjBRdTZSblBz?oc=5",
-      "fuente": "ENREDACCIÓN",
-      "t": 1798119732083
-     },
-     {
-      "titulo": "Ministro Vinelli: casi 2 millones de personas expuestas a huaicos en Lima por El Niño",
-      "link": "https://ahora.com.pe/cultura/vinelli-dos-millones-expuestos-huaicos-lima",
-      "fuente": "DIARIO AHORA",
-      "t": 1798119732083
-     },
-     {
-      "titulo": "Qué es la Ley de Cabotaje: un «shock de productividad», según el Gobierno",
-      "link": "https://617.news/que-es-la-ley-de-cabotaje-un-shock-de-productividad-segun-el-gobierno/",
-      "fuente": "617",
-      "t": 1798119732083
-     },
-     {
-      "titulo": "Gobierno oficializa el salario mínimo de 2027, que será de $2.222.000 con auxilio de transporte",
-      "link": "https://www.chicanoticias.com/2026/12/24/gobierno-salario-auxilio/",
-      "fuente": "Chicanoticias",
-      "t": 1798119732083
-     },
-     {
-      "titulo": "Ministro Marco Vinelli alertó que cerca de 2 millones de personas están expuestas a huaicos en Lima",
-      "link": "https://www.infobae.com/peru/2026/12/24/ministro-marco-vinelli-alerto-que-cerca-de-2-millones-de-personas-estan-expuestas-a-huaicos-en-lima/",
-      "fuente": "Infobae",
-      "t": 1798119732083
-     },
-     {
-      "titulo": "La provincia de Córdoba recuperó la coparticipación, pero todavía quedó en un nivel por debajo de 2025",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeFNqVGs0UjI3cTFfZzFkcUdxRVZHQzRJMEhaUGR5ZUhEcUUxVkd0OV9IVWFLTWRpQ1dXd180ZXV1cXJLT0pmUnpPY3pza042VlhKcnNIWUlFVzJSSjl6MTR2aE1Hcnc0d2NaeUExQ0VoS1Vub2loSVh3bDZ6XzFnbV9UZk5Pb2NsR2JfNXpoRmt1NWUzRzBERnVacnNEMEdNSnlvVU1jSXhrQ051c3ZFaEhvdlBLd0szcEVqc3NOT2VRcXJBbVp5ZFg4a0N1N2xlT0E0b0tuZkI?oc=5",
-      "fuente": "Página|12",
-      "t": 1798131369980
-     },
      {
       "titulo": "BYD prueba su sistema de almacenamiento con baterías de sodio: resiste 22 horas de fuego a más de 1.300 ºC",
       "link": "https://www.energynews.es/byd-almacenamiento-baterias-sodio-prueba-fuego/",
@@ -11184,6 +11148,42 @@
       "link": "https://www.elespectador.com/judicial/flip-pide-al-gobierno-garantias-de-seguridad-para-periodistas-ante-aumento-de-agresiones/",
       "fuente": "El Espectador",
       "t": 1798749757104
+     },
+     {
+      "titulo": "El 2027 arranca con aumentos: servicios, transporte, alquileres y prepagas",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUHB4MnFYOTJUN196N0dXUlQwWkYyc2VBZnBsUElsM3Y4QWVhOTNyanB5VGxGNmE0cWk3SFpzVUJDRC1qMndfTzAySkNxVHZxWnRlNEFsdXk0WS1IdHM4Z2xQcXN2Vjk2SHZsSHVSc215bnBrSUtuTVRZZV9tMzE3dV91NUZLak5UQk1YblgtNVIyeFlSdjNNdnM2d1ZRYm1GVUxlb3dKY0tUU3RQUnVGSlR6aEdDRUxNTFJMSG5lcTNSbHJXeVhJVkZUdndDak9vakx1WDZvT09ucVpp?oc=5",
+      "fuente": "Diario El Día de La Plata",
+      "t": 1798761988631
+     },
+     {
+      "titulo": "Los aumentos que se vienen en enero: subte arriba de $2.000, colectivos, prepagas, alquileres, peajes y",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU2RnVVVLTi1Qc3VwcUdiTlZ2cEREcF9SNHd2c2RhV0hKTF9oVUx0MmlEVTY5QXBxcTBLeTVONUkzVFdUTzRTajQxelpNbm41b01peU5nSGQ2SVhrUEM2M1p5N2pFN1hiTXluaWltSTdOQnVPak5VWTlETWFCS0E3Q2UxWEZQNEhiaEZORE1kZlgzY2M0V0N3d3lqS1JlTHRDcGZGbkVXMk9wWVd2S3dKTVJ1RkNuaXo0WTJMVUtWNG1pOVBqVlJNSWhZWTgwQ21iT0VpZ3BBRnJ4QdIB3wFBVV95cUxNUzRDRjNBb0xWOWxqSjhRZUY3UzlpS3RVd05zSnBKWnl4Q3d1RXc5TEo4QUxGM3JYWldjajVPSTRuaXJXLXREa243TVhGc3lvSXhCMWdvWWIzbU5hc2pMM3ppUjdYNUNPa3JGNGpaNTdaVTdQc2k1bkVIM2JXZ0hGTDlaVDIwY0VtWEMwSzhETkJ6SHFJaW9icm04ejZVcy1NS1FwaVE4M1dCcG96OVdNU3U4bUphMTRSNzVOTV82QUNXVTViNVdVRHpYV2REQk14djJETVE2TkZBUTFyREZN?oc=5",
+      "fuente": "Tiempo Argentino",
+      "t": 1798761988631
+     },
+     {
+      "titulo": "Montería cierra el último trimestre móvil de 2026 con desocupación del 9,6%",
+      "link": "https://www.elheraldo.co/colombia/2026/12/31/monteria-cierra-el-ultimo-trimestre-movil-de-2026-con-desocupacion-del-96/",
+      "fuente": "El Heraldo",
+      "t": 1798761988631
+     },
+     {
+      "titulo": "Los logros de Javier Milei en 2026: récord de reformas, auge energético y la visita del León XIV",
+      "link": "https://www.mdzol.com/politica/2026/12/31/los-logros-de-javier-milei-en-2026-record-de-reformas-auge-energetico-y-la-visita-del-leon-xiv-2005926.html",
+      "fuente": "MDZ Online",
+      "t": 1798761988631
+     },
+     {
+      "titulo": "Enero de 2027 arranca con aumentos en alquileres, transporte y prepagas",
+      "link": "https://sanluis24.com.ar/enero-de-2027-arranca-con-aumentos-en-alquileres-transporte-y-prepagas/",
+      "fuente": "SanLuis24",
+      "t": 1798761988631
+     },
+     {
+      "titulo": "Aerolíneas Argentinas cerró 2026 sin asistencia del Estado y con más de 13 millones de pasajeros",
+      "link": "https://radiomitre.cienradios.com/sociedad/aerolineas-argentinas-cerro-2026-sin-asistencia-del-estado-y-con-mas-de-13-millones-de-pasajeros/",
+      "fuente": "Radio Mitre",
+      "t": 1798761988631
      }
     ]
    }
@@ -11241,7 +11241,7 @@
   },
   "paginas": {
    "estado": "listo",
-   "corridas": 2836,
+   "corridas": 2837,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -11250,7 +11250,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": "2026-10-29",
-   "ultimaCorrida": "2026-12-31T23:36:28.290Z",
+   "ultimaCorrida": "2027-01-01T00:06:17.457Z",
    "resumen": "✅ Volvió: https://uwuubuntu83-dotcom.github.io/bosio-app-studio/",
    "informe": "data/informes/paginas/2026-12-01-1549.md",
    "pausado": false,
@@ -11260,7 +11260,7 @@
      "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": false,
      "https://bosio-central.uwuubuntu83.workers.dev/": false
     },
-    "ultimoChequeo": "2026-12-31T23:36:28.290Z",
+    "ultimoChequeo": "2027-01-01T00:06:17.457Z",
     "resumenFecha": "2026-10-29",
     "uptime": {
      "2026-12-02": {
@@ -11671,16 +11671,16 @@
      },
      "2026-12-31": {
       "https://uwuubuntu83-dotcom.github.io/oficina-bosio/": [
-       42,
-       42
+       43,
+       43
       ],
       "https://uwuubuntu83-dotcom.github.io/bosio-app-studio/": [
-       42,
-       42
+       43,
+       43
       ],
       "https://bosio-central.uwuubuntu83.workers.dev/": [
-       42,
-       42
+       43,
+       43
       ]
      }
     }
@@ -11688,7 +11688,7 @@
   },
   "salud_oficina": {
    "estado": "listo",
-   "corridas": 63,
+   "corridas": 64,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -11696,18 +11696,18 @@
    "likes": 0,
    "dislikes": 0,
    "nivel": 1,
-   "ultimaFecha": "2026-12-30",
-   "ultimaCorrida": "2026-12-31T00:14:50.778Z",
-   "resumen": "🛠️ Salud de la oficina · 2026-12-30\nBots: 60 · trabajaron hoy: 8\n❌ Fallaron: Venta del lote (Facebook) (Publicando · hoy: 0 · error 21:07: no pude confirmar el perf)\n⏸ En pausa: Clima para la obra, Celular bot (Instagra",
-   "informe": "data/informes/salud_oficina/2026-12-30-2114.md",
+   "ultimaFecha": "2026-12-31",
+   "ultimaCorrida": "2027-01-01T00:06:17.457Z",
+   "resumen": "🛠️ Salud de la oficina · 2026-12-31\nBots: 60 · trabajaron hoy: 7\n⏸ En pausa: Clima para la obra, Celular bot (Instagram). Para reactivar: «activar ID».\n📱 Celular bot (Instagram): última señal 31/12/2026, 08:38:11 (por ",
+   "informe": "data/informes/salud_oficina/2026-12-31-2106.md",
    "pausado": false,
    "memoria": {
-    "ultimoChequeo": "2026-12-31T00:14:50.778Z"
+    "ultimoChequeo": "2027-01-01T00:06:17.457Z"
    }
   },
   "precio_mmo": {
    "estado": "listo",
-   "corridas": 480,
+   "corridas": 481,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -11716,7 +11716,7 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-31T20:42:12.341Z",
+   "ultimaCorrida": "2027-01-01T00:06:17.457Z",
    "resumen": "🧱 Valor m² del Colegio de MMO\n\n• El metro cuadrado superó los $1,08 millones en noviembre y el índice subió 1,34% (marcainformativacba)\n  https://marcainformativacba.com.ar/economia/el-metro-cuadrado-supero-los-108-mill",
    "informe": "data/informes/precio_mmo/2026-12-30-1723.md",
    "pausado": false,
@@ -11903,7 +11903,7 @@
      "construir en córdoba cuesta más de un millón de pesos por metro cuadrado",
      "el costo de construir se desacelera en córdoba: aumentó un 1,2% en septiembre y el metro c"
     ],
-    "ultimoChequeo": "2026-12-31T20:42:12.341Z",
+    "ultimoChequeo": "2027-01-01T00:06:17.457Z",
     "semana": [
      {
       "titulo": "El costo de construir en CABA trepó 1,7% en noviembre",
@@ -21243,7 +21243,7 @@
   },
   "recordatorios": {
    "estado": "listo",
-   "corridas": 2818,
+   "corridas": 2819,
    "fallas": 0,
    "fallasSeguidas": 0,
    "puntaje": null,
@@ -21252,13 +21252,13 @@
    "dislikes": 0,
    "nivel": 1,
    "ultimaFecha": null,
-   "ultimaCorrida": "2026-12-31T23:36:28.290Z",
+   "ultimaCorrida": "2027-01-01T00:06:17.457Z",
    "resumen": "🔒 Privado",
    "informe": null,
    "pausado": false,
    "memoria": {
     "fechasAvisadas": "2026-12-31",
-    "ultimoChequeo": "2026-12-31T23:36:28.290Z"
+    "ultimoChequeo": "2027-01-01T00:06:17.457Z"
    }
   },
   "feriados": {
@@ -21450,6 +21450,31 @@
   }
  },
  "log": [
+  {
+   "t": "2027-01-01T00:06:17.457Z",
+   "quien": "Monitor de salud",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2027-01-01T00:06:17.457Z",
+   "quien": "Aumentos de servicios",
+   "que": "entregó (sin IA)"
+  },
+  {
+   "t": "2027-01-01T00:06:17.457Z",
+   "quien": "Valor m² del Colegio de MMO",
+   "que": "no pude leer «\"Colegio de Maestros Mayores de Obras\" Córdoba»: respondió 429"
+  },
+  {
+   "t": "2027-01-01T00:06:17.457Z",
+   "quien": "Mesa de entrada",
+   "que": "sin mensajes nuevos"
+  },
+  {
+   "t": "2027-01-01T00:06:17.457Z",
+   "quien": "Oficina",
+   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
+  },
   {
    "t": "2026-12-31T23:36:28.290Z",
    "quien": "Seguimiento de ejercicio",
@@ -22924,37 +22949,10 @@
    "t": "2026-12-30T10:07:44.725Z",
    "quien": "Jefe de obra",
    "que": "entregó (sin IA)"
-  },
-  {
-   "t": "2026-12-30T10:07:44.725Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-12-30T10:07:44.725Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-12-30T09:38:44.933Z",
-   "quien": "Mesa de entrada",
-   "que": "sin mensajes nuevos"
-  },
-  {
-   "t": "2026-12-30T09:38:44.933Z",
-   "quien": "Oficina",
-   "que": "abre (auto) · IA conectadas: gemini, github, groq, openrouter, cerebras, sambanova, nvidia, cohere, huggingface, zai, llm7, upstage, local, pollinations, cfai"
-  },
-  {
-   "t": "2026-12-30T09:08:51.822Z",
-   "quien": "Mundo: salud y ciencia",
-   "que": "no pude leer «Japón salud ciencia»: respondió 429"
   }
  ],
  "pendientes": [],
  "mensajes": {
-  "4762": "comidas",
-  "4763": "licitaciones",
   "4764": "informe_redes",
   "4765": "vencimientos",
   "4766": "tarifas",
@@ -23452,7 +23450,9 @@
   "5385": "mundo_economia",
   "5386": "mundo_tecnologia",
   "5387": "mundo_salud",
-  "5388": "ejercicio"
+  "5388": "ejercicio",
+  "5389": "tarifas",
+  "5390": "salud_oficina"
  },
  "tgOffset": 196508534,
  "hechos": {
@@ -23470,7 +23470,7 @@
   "por": {}
  },
  "botUsuario": "GrupoBosiobot",
- "actualizado": "2026-12-31T23:36:28.290Z",
+ "actualizado": "2027-01-01T00:06:17.457Z",
  "modelo": "gemini-3.8-flash",
  "config": {
   "telegram": true,
